@@ -1,0 +1,122 @@
+{
+  "task": "six_label_labeled_se",
+  "source": "C:\\Users\\ASUS\\OneDrive - sad\\Documents\\Han\\DATN\\PhishGuardVN\\PhishGuardVN_TD\\data\\reviewed\\se_gold_labeled.csv",
+  "label_names": [
+    "impersonation",
+    "urgency_fear",
+    "reward_benefit",
+    "sensitive_info",
+    "financial_request",
+    "link_login_install"
+  ],
+  "validation": {
+    "n": 103,
+    "micro_f1": 0.6411483253588517,
+    "macro_f1": 0.23016214664944756,
+    "exact_match_accuracy": 0.46601941747572817,
+    "by_label": {
+      "impersonation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3,
+        "threshold": 0.1
+      },
+      "urgency_fear": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "threshold": 0.1
+      },
+      "reward_benefit": {
+        "precision": 0.6724137931034483,
+        "recall": 0.9069767441860465,
+        "f1": 0.7722772277227723,
+        "support": 43,
+        "threshold": 0.5000000000000001
+      },
+      "sensitive_info": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "threshold": 0.1
+      },
+      "financial_request": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5,
+        "threshold": 0.1
+      },
+      "link_login_install": {
+        "precision": 0.4666666666666667,
+        "recall": 0.875,
+        "f1": 0.6086956521739131,
+        "support": 32,
+        "threshold": 0.30000000000000004
+      }
+    }
+  },
+  "thresholds": [
+    0.1,
+    0.1,
+    0.5000000000000001,
+    0.1,
+    0.1,
+    0.30000000000000004
+  ],
+  "test": {
+    "n": 110,
+    "micro_f1": 0.4818181818181818,
+    "macro_f1": 0.17992009727288516,
+    "exact_match_accuracy": 0.3090909090909091,
+    "by_label": {
+      "impersonation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1,
+        "threshold": 0.1
+      },
+      "urgency_fear": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 10,
+        "threshold": 0.1
+      },
+      "reward_benefit": {
+        "precision": 0.4461538461538462,
+        "recall": 0.8055555555555556,
+        "f1": 0.5742574257425742,
+        "support": 36,
+        "threshold": 0.5000000000000001
+      },
+      "sensitive_info": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4,
+        "threshold": 0.1
+      },
+      "financial_request": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 9,
+        "threshold": 0.1
+      },
+      "link_login_install": {
+        "precision": 0.375,
+        "recall": 0.7741935483870968,
+        "f1": 0.5052631578947369,
+        "support": 31,
+        "threshold": 0.30000000000000004
+      }
+    }
+  },
+  "test_evaluated": true,
+  "model_dir": "research_completion_se\\se_multilabel\\model"
+}

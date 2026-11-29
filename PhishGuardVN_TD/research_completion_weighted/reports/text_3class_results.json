@@ -1,0 +1,109 @@
+{
+  "task": "tri_class_labeled",
+  "source": "C:\\Users\\ASUS\\OneDrive - sad\\Documents\\Han\\DATN\\PhishGuardVN\\PhishGuardVN_TD\\data\\reviewed\\text_3class_labeled.csv",
+  "label_mapping": {
+    "Legitimate": 0,
+    "Spam/Advertisement": 1,
+    "Phishing/Scam": 2
+  },
+  "train_class_counts": {
+    "Legitimate": 661,
+    "Spam/Advertisement": 554,
+    "Phishing/Scam": 32
+  },
+  "loss_type": "weighted",
+  "class_weights": {
+    "Legitimate": 0.8834091702056651,
+    "Spam/Advertisement": 0.9649565324606213,
+    "Phishing/Scam": 4.015019359714721
+  },
+  "validation": {
+    "n": 248,
+    "accuracy": 0.9112903225806451,
+    "macro_f1": 0.6152882205513784,
+    "weighted_f1": 0.9001485568760611,
+    "confusion_matrix": [
+      [
+        122,
+        9,
+        0
+      ],
+      [
+        7,
+        104,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ]
+    ],
+    "by_class": {
+      "Legitimate": {
+        "precision": 0.9037037037037037,
+        "recall": 0.9312977099236641,
+        "f1": 0.9172932330827067,
+        "support": 131
+      },
+      "Spam/Advertisement": {
+        "precision": 0.9203539823008849,
+        "recall": 0.9369369369369369,
+        "f1": 0.9285714285714286,
+        "support": 111
+      },
+      "Phishing/Scam": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 6
+      }
+    }
+  },
+  "test": {
+    "n": 241,
+    "accuracy": 0.8755186721991701,
+    "macro_f1": 0.5862866584056176,
+    "weighted_f1": 0.8702833608415986,
+    "confusion_matrix": [
+      [
+        120,
+        16,
+        0
+      ],
+      [
+        11,
+        91,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "by_class": {
+      "Legitimate": {
+        "precision": 0.9022556390977443,
+        "recall": 0.8823529411764706,
+        "f1": 0.8921933085501859,
+        "support": 136
+      },
+      "Spam/Advertisement": {
+        "precision": 0.8425925925925926,
+        "recall": 0.8921568627450981,
+        "f1": 0.8666666666666667,
+        "support": 102
+      },
+      "Phishing/Scam": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      }
+    }
+  },
+  "test_evaluated": true,
+  "model_dir": "research_completion_weighted\\text_3class\\model",
+  "model_source": "FacebookAI/xlm-roberta-base"
+}
