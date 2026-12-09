@@ -1,0 +1,1040 @@
+﻿sample_id,group_id,split,label_status,text,impersonation,urgency_fear,reward_benefit,sensitive_info,financial_request,link_login_install
+COM_1499,1964,train,provided,M.B.B.A.N.K Thong bao: Dich vu Smart OTP cua quy khach se bi tam dung do het han xac thuc dinh ky. Vui long cap nhat tai: https://mbank.odbnk.space trước [TIME].,0,1,0,0,0,0
+COM_2505,1261,train,provided,OTP cua Quy Khach la: 11192537. Ma xac thuc giao dich tren vi co hieu luc trong vong [TIME]. QK TUYET DOI khong cung cap OTP cho nguoi khac tranh bi lua dao!,0,1,0,1,0,0
+COM_1014,58,train,provided,"Tai khoan cua Quy khach sap het. Soan:
+1 gui 211 de cong [TIME] noi mang ([MONEY]/p), su dung trong 15 ngay
+2 gui 211 de cong [TIME] ngoai mang ([MONEY]/p), su dung trong 15 ngay
+3 gui 211 de cong 100 tin nhan noi mang ([MONEY]/tin), su dung trong 15 ngay
+4 gui 211 de cong 20 tin nhan ngoai mang ([MONEY]/tin), su dung trong 7 ngay
+5 gui 211 de cong 3.072 MB data voi gia [MONEY], su dung trong 7 ngay
+Chi tiet LH [NUMBER] (mien phi).",0,0,1,0,0,0
+COM_1973,2301,train,provided,"Chào bạn, mình lỡ tay chuyển nhầm [MONEY] vào tài khoản của bạn. Bạn kiểm tra giúp và hoàn lại vào STK [NUMBER] VPBank nhé, cảm ơn bạn nhiều.",0,0,0,0,0,0
+COM_2398,1176,train,provided,(QC) QK du dieu kien mo the tin dung VIB Super Card han muc den [MONEY]. Soan VIB4 gui [NUMBER] de nhan thong tin dang ky. Tu choi soan TC VIB gui [NUMBER],0,0,0,0,0,0
+COM_815,472,train,provided,[TB] Viettel kinh moi Quy khach trai nghiem dich vu goi dien chat luong cao tren ha tang 4G - HD Call (cuoc goi tinh theo goi cuoc Quy khach dang su dung). Chi tiet truy cap ung dung My Viettel tai https://myvt.page.link/volte hoac LH 198 ([MONEY]). Tran trong.,0,0,0,0,0,1
+COM_480,234,train,provided,"(QC) TB [NUMBER]! Soan XN7 gui [NUMBER] de xem Facebook, YouTube, TikTok, Instagram, Zalo, Spotify... khong gioi han data 4G va co hoi trung [MONEY] vao tai khoan goc khi trai nghiem goi data truc tuyen tong hop - DV Mydata. Cuoc phi chi [MONEY]/ngay, gia han theo ngay. Chi tiet truy cap http://mydata.viettel.vn hoac LH 198 ([MONEY]). Tu choi QC, soan TC4 gui 199.",0,0,0,0,0,1
+COM_2781,1526,train,provided,(QC) KHUYEN MAI THANG 5: MIEN PHI su dung 4G TOC DO CAO cho Quy khach soan KM gui [NUMBER] ([MONEY]) de trai nghiem dich vu tai http://tnviet.vn. Sau KM [MONEY]/ngay. LH [NUMBER] ([MONEY]/phut). TCQC soan TC gui [NUMBER],0,0,1,0,0,0
+COM_481,46,train,provided,"Moi Quy khach soan tin de tham gia DV Data Plus:
+1 gui [NUMBER] de cong 3072MB (cuoc [MONEY], su dung trong 7 ngay).
+2 gui [NUMBER] de cong 2048MB (cuoc [MONEY], su dung trong vong [TIME] sau khi cong).
+Tin nhan co hieu luc trong [TIME]. Chi tiet LH 198 (mien phi).",0,1,1,0,0,0
+COM_2510,1264,train,provided,"(QC) CHUC MUNG! Quy khach du dieu kien nhan 7GB toc do cao su dung trong 7 ngay tu goi cuoc DT30. Soan DK gui [NUMBER] de nhan data. Gia chi [MONEY]/7 ngay. Loi moi co hieu luc trong 03 ngay. Tu choi QC, soan TC gui [NUMBER]. CSKH [NUMBER]",0,0,0,0,0,0
+TE_031,1760,train,provided,"Em Yeu Quach Duc Giang Thoi Gian Dang Ky Nhan [MONEY] Cua Quy Khach Sap Het Han, Truy Cap Ngay Https://mm99.band",0,1,0,0,0,1
+COM_1539,2004,train,provided,[Viettel Post]: Đơn hàng quốc tế của bạn có phát sinh thuế nhập khẩu cần phải thanh toán trước khi giao. Tra cứu mã vận đơn và nộp thuế tại: [http://viettelpost.vandon-quocte.vip],0,0,0,0,1,0
+COM_428,211,train,provided,"TK Tien di dong [NUMBER] GD +[MONEY] luc [NUMBER] [TIME]. So du [MONEY] Phi: -[MONEY]. ND: Nhan tien 240307174464886. Su dung TK Tien di dong, ban co the chuyen tien, nap dien thoai, mua 3G/4G va thanh toan hang tram dich vu voi nhieu uu dai tai https://viettelmoney.vn/tin-tuc-va-khuyen-mai",0,0,1,0,1,0
+COM_1418,861,train,provided,"[TB] Ưu đãi GIỜ VÀNG - Đồng hành XÁC THỰC.
+Trước [TIME] hôm nay, Quý khách hoàn thành xác thực thuê bao online sẽ nhận [MONEY] tiền khuyến mại (cộng ngày hôm sau). Vui lòng dùng điện thoại hỗ trợ quét CC/CCCD gắn chip truy cập https://viettel.vn/xacthucTB (app My Viettel) để thực hiện.
+Chi tiết gọi 198 ([MONEY]). Trân trọng.",0,1,1,0,0,1
+COM_2122,931,train,provided,"(TB) Chill cung am nhac va nhan ngay: + 500MB data/[TIME] + 01 license MeMusic Premium: xem, nghe khong gioi han kho nhac tren app MeMusic khi thue bao [NUMBER] soan MEM8 gui 888. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,0
+COM_2763,1509,train,provided,(QC) Soan C gui [NUMBER] ([MONEY]) de nhan thong tin moi cuoc goi tiep theo. Sau KM cuoc sieu uu dai chi [MONEY]/ngay. Chi tiet LH [NUMBER] (mien phi). TCQC soan TC gui [NUMBER].,0,0,1,0,0,0
+COM_2701,1448,train,provided,"Tài khoản của Quý khách sắp hết. Soạn: 
+1 gửi [NUMBER] để ứng [TIME] nội mạng([MONEY]/p) 
+2 gửi [NUMBER] để ứng [TIME] ngoại mạng([MONEY]/p) 
+3 gửi [NUMBER] để ứng 30 Tin nhắn nội mạng([MONEY]/sms) 
+Chi tiết LH [NUMBER].",0,0,0,0,0,0
+COM_2252,1061,train,provided,"De thuc hien cuoc goi ngay ca khi het tien, bam goi tong dai tel:[NUMBER] cua VinaPhone hoac [NUMBER] + [so dien thoai can goi]. Cuoc goi noi mang [MONEY]/phut, ngoai mang [MONEY]/phut se duoc tru vao tai khoan chinh. Tu choi nhan tin nhan, soan TC gui [NUMBER]. CSKH: [NUMBER] ([MONEY])",0,0,0,0,0,0
+COM_2027,2399,train,provided,"Tin tốt! V8 Group đang cố gắng hết sức để tạo ra phiên bản mới nhất! Tất cả người Việt Nam đều có thể tải về và nhận [MONEY] miễn phí! Chính thức: www.v8.casino Để biết thêm thông tin chi tiết, vui lòng liên hệ bộ phận chăm sóc khách hàng trực tuyến 24/24 của chúng tôi! Reminder: Trả lời miễn phí 2 tin nhắn bất kỳ, bạn có thể nhấp vào URL này",0,0,1,0,0,1
+COM_1133,695,train,provided,[TB] Mời Quý khách cập nhật thông tin thuê bao chính chủ theo Căn cước công dân mới dễ dàng và nhanh chóng trên My Viettel tại https://myviettel.go.link/3H3AL. Chi tiết LH 198 ([MONEY]). Trân trọng.,0,0,0,0,0,0
+COM_1805,2249,validation,provided,"Mẹ ơi con bị tạm giữ ở đồn, thầy giáo nói cần [MONEY] lo việc gấp, mẹ chuyển vào [NUMBER] (ACB) đừng gọi con nha.",0,0,0,0,0,0
+COM_2591,1344,train,provided,"(TB) Soạn A gửi [NUMBER] ([MONEY]) để KHÔNG BỎ LỠ chương trình CHIẾT KHẤU 4% KHÔNG GIỚI HẠN dành cho Bạn khi nạp điện thoại VinaPhone qua Mobile Money. Từ chối nhận thông báo, soạn TC LBST7F ([MONEY]) gửi [NUMBER]. LH [NUMBER] (#3).",0,0,0,0,0,0
+COM_2418,1190,train,provided,HEAD Son Minh xin gui loi cam on toi Quy khach da tin tuong va mua san pham cua HEAD. Theo doi cac uu dai hap dan tai ZALO OA HEAD Son Minh. Tran trong!,0,0,1,0,0,0
+COM_2830,1575,train,provided,"(QC) KHUYEN MAI THANG 4: +[MONEY] vao TKC cho TB [NUMBER] (de goi, nhan tin) khi soan OK gui [NUMBER] ([MONEY]) nhan co hoi tu DV Li Xi Viet. Sau km,[MONEY]/ngay.LH [NUMBER].Tcqc,TC gui [NUMBER].",0,0,1,0,0,0
+COM_2155,964,test,provided,"(TB) Co hoi +1GB data va ""Rinh xe oto dien"" Vinfast VF5 tu CTKM laixevenha.vn khi thue bao [NUMBER] soan ONG5 gui 888 dang ky dich vu OneGame. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,0
+COM_1829,2251,train,provided,"VAY GẤP trong ngày, chỉ cần CMND + SĐT, hạn mức [MONEY], không thẩm định người thân. Gọi/Zalo [NUMBER] gặp Dũng.",0,0,0,0,0,0
+COM_2598,1351,train,provided,"Mung sinh nhat 15 tuoi Lotte Cinema tang ban 2 code xem phim [MONEY] chi voi [MONEY].Dung tai rap tu 10-13/4,17-20/4,24-27/4. Code: 1602300002820093 va 1602300003125533.",0,0,0,0,0,0
+COM_834,486,train,provided,"[TB] Thực hiện thủ tục cấp Phiếu lý lịch tư pháp trên ứng dụng VNeID - Nhanh chóng, tiết kiệm, hiệu quả.",0,0,0,0,0,0
+COM_814,471,validation,provided,"[TB] Theo Luật Viễn thông, từ ngày [DATE], các thuê bao sẽ phải chịu trách nhiệm trước pháp luật về các số điện thoại mình đã đăng ký sử dụng với nhà mạng. Khuyến cáo thuê bao không chuyển SIM của mình cho người lạ sử dụng để tránh bị liên đới trách nhiệm.",0,0,0,0,0,0
+COM_2493,1251,train,provided,"bên mình cho thuê xe máy đk ạ
+3/8 này e lên đà lạt mình có ship xe tới bến xe phương trang k",0,0,0,0,0,0
+COM_2542,1295,test,provided,"Your verification code is [NUMBER]. If this comes as a surprise please check your security settings in case of an account compromise.
+- Blizzard Entertainment",0,0,0,0,0,0
+COM_1344,609,validation,provided,"Quy khach duoc cong them [POINT] Viettel++ boi giao dich Tieu dung vien thong thang 03/[NUMBER]. Thoi han su dung diem den [DATE]. Hay truy cap https://vietteltelecom.vn/vtplus tren My Viettel hoac *098# de doi diem sang Data, SMS, Phut goi cung nhieu uu dai gia tri khac. Chi tiet LH 198. Tran trong.",0,0,1,0,0,1
+COM_829,482,train,provided,CellphoneS: Ma OTP cua ban la 4060. Ma co hieu luc trong [TIME]. Vui long khong chia se ma nay voi bat ky ai.,0,0,0,0,0,0
+COM_650,361,validation,provided,"[TB] SẮM DATA ĐÓN LỄ 2/9!
+1. Soạn ST15K gửi 191: [MONEY]/3 ngày có 3GB
+2. Soạn 3N gửi 191: [MONEY]/3 ngày có 15GB (5GB/ngày), [TIME] ngoại mạng, miễn phí 10p/cuộc gọi nội mạng và SMS nội mạng
+Các gói cước gia hạn khi hết chu kỳ. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_732,420,train,provided,"[TB] LỄ ĐỘC THÂN, TRAO DATA - NHẬN VOUCHER GRAB
+Tặng gói 1N cho người thân yêu của bạn, nhận ngay voucher giảm đến 40% giá dịch vụ Grab.
+Truy cập https://myvt.page.link/tang1n để tặng ngay ([MONEY]/lần có 5GB, 5p ngoại mạng, miễn phí 10p/cuộc nội mạng, SMS nội mạng và [NUMBER], ưu đãi sử dụng đến [TIME] ngày tặng).
+CT áp dụng với lần tặng đầu tiên đến 12/11, dành riêng cho Quý khách. LH 198 ([MONEY]).",0,0,1,0,0,1
+COM_1285,786,train,provided,Đăng ký gói ST15K không thành công do tài khoản không đủ [MONEY]. Quý khách nạp thêm tiền để đăng ký lại. Đặc biệt: Cập nhật nhiều ưu đãi HOT khi Nạp thẻ/Mua data qua Viettel Money tại https://viettelmoney.go.link/eiCbh. LH 198 ([MONEY]). Trân trọng.,0,0,1,0,0,0
+COM_2888,1632,train,provided,"Tai khoan cua quy khach khong du de thuc hien duoc cuoc goi. Soan C gui 531 de co the ket noi lien lac voi 5 cuoc goi nho (MIEN PHI ngay hom nay). Chi tiet soan HD gui 531. Sau KM, phi DV [MONEY]/5 cuoc goi/ngay. Tran trong.",0,0,1,0,0,0
+COM_2051,2409,train,provided,Sáng mai 9/8 - [TIME] lên trụ sở Phòng An ninh Chính trị nội bộ CATP Hà Nội (27 [NAME] - Hoàn Kiếm) làm việc liên quan chỗ trang web nhé. A là Thiếu tá [NAME] - Cán bộ.,0,0,0,0,0,0
+COM_1456,1922,validation,provided,"Nha Cai MU88 Truc Tuyen nap rut nhanh 24/24
+TAI APP:nap tien [MONEY] tang Km dau [MONEY] và KM [MONEY] http://e9zo.com/r/6MTIf6euOx
+Nhap ma gioi thieu: [NUMBER].
+UIIBC",0,0,0,0,0,1
+COM_402,609,validation,provided,"Quy khach duoc cong them [POINT] Viettel++ boi giao dich Tieu dung vien thong thang 02/[NUMBER]. Thoi han su dung diem den [DATE]. Hay truy cap https://myvt.page.link/vtplus tren My Viettel hoac *098# de doi diem sang Data, SMS, Phut goi cung nhieu uu dai gia tri khac. Chi tiet LH 198. Tran trong.",0,0,1,0,0,1
+COM_229,93,train,provided,"[TB] NHAN DOI LUU LUONG KHI DANG KY ST5K
+Soan ST5K gui 191: Chi [MONEY] co 1.000MB su dung den [TIME] ngay dang ky (gia goc [MONEY] co 500MB, gia han hang ngay; tang them 500MB sau [TIME] dang ky). CT ap dung tu thoi diem TB nhan duoc tin nhan den [DATE] [TIME]. LH 198 ([MONEY]).",0,0,0,0,0,0
+COM_2895,1639,test,provided,"Bạn chú ý điện thoại để shipper giao hàng ạ
+Lần tới nếu k thấy bên mình gọi hoặc nhắn tin xác nhận thì bạn chủ động nhắn qua fb/ig giúp shop ạ
+Đơn hàng của bạn được gửi đi rồi ,2-4 ngày nữa bạn nhận dc hàng bạn nhé",0,0,1,0,0,0
+COM_862,507,validation,provided,"[TB] NẠP THẺ ĐỦ ĐẦY - DATA XÀI NGAY!
+Tặng 20% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày [DATE]. Tiền KM sử dụng truy cập Internet trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://vtmoney.onelink.me/314y/km3 . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_153,56,test,provided,"[TB] Chào mừng Ngày Chuyển đổi số quốc gia [NUMBER] và Tháng 10. Tháng tiêu dùng số, người dân được miễn phí hoặc ưu đãi khi sử dụng sản phẩm, dịch vụ số. Chi tiết tại địa chỉ: https://dx.gov.vn",0,0,1,0,0,0
+COM_762,432,train,provided,[TB] Tien ich Loi nhan thoai cua Viettel: Quy khach co cuoc goi nho tu TB [NUMBER] vao luc [TIME] 03/12/24.,0,0,0,0,0,0
+COM_2740,1486,train,provided,(QC) Anh/chi nao su dung mang VinaPhone soan DK gui [NUMBER] de huong 200MB data va dung 4G mphi 100% nhe. Chi ap dung sau 5 ngay GHDV. Tuchoi TC gui [NUMBER],0,0,0,0,0,0
+COM_1727,2180,train,provided,"[Club_HenHo_Vjp] Tuyển hội viên CLB Sugar Baby - Tìm bạn đời kín đáo, trợ cấp 15-[MONEY]/tháng. Ae vào nhóm Telegram nhận thông tin các bé sgbb ngọt ngào: http://telegram.clb-henho.cc",0,0,0,0,0,0
+COM_875,1868,train,provided,.DbPHnNhaáànkTaàáy;Tld0koEBq.yqszalo.me]kKhuyêếềnnMaãạiiTuũyyệtVvờớii.Acol,0,0,0,0,0,0
+COM_476,247,validation,provided,"[TB] MUA DATA - MIỄN PHÍ XEM PHIM THẢ GA
+Soạn TV7K gửi 191: [MONEY]/ngày có 1GB và gói [NUMBER] Standard (không giới hạn data để xem phim, Euro tại https://tv360.vn/ ).
+Gói cước gia hạn theo ngày. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_1069,496,train,provided,"[TB] NẠP THẺ ĐỦ ĐẦY - DATA XÀI NGAY!
+Tặng 20% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày [DATE]. Tiền KM sử dụng truy cập Internet trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/naptienkm . Chi tiết gọi 198 bấm phím 8 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_1290,790,train,provided,"[TB] NẠP THẺ LIỀN TAY - KHAI XUÂN MAY MẮN!
+Tặng 26% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày [DATE]. Tiền khuyến mại sử dụng truy cập Internet trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/naptienkm . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_1776,2227,train,provided,"Shopee SALE lớn: giảm tới 50% toàn bộ sản phẩm, freeship toàn quốc. Soạn DK gửi 8x82 để nhận mã giảm giá.",0,0,0,0,0,0
+COM_2808,1553,train,provided,(QC) Soan CS gui [NUMBER] ([MONEY]) de duoc MIEN PHI 100% DATA 3G/4G trai nghiem Y Te Viet.Chuong trinh chi ap dung cho TB [NUMBER].Sau km: [MONEY]/ngay.TCQC: TC gui [NUMBER],0,0,1,0,0,0
+COM_1067,649,test,provided,"[QC] Lào - Việt Nam: [TIME] ngày 19/7.
+U23 Việt Nam chính thức ra quân.
+Soạn 5GVS12 gửi 191: [MONEY]/ngày có:
+- 6GB data
+- Xem thể thao và truyền hình trên [NUMBER] không tốn data tại https://tv360.vn .
+Ưu đãi sử dụng đến [TIME] ngày đăng ký, gia hạn theo ngày. LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,1,0,0,0
+COM_879,522,test,provided,"[TB] Viettel kính mời Quý khách bật chế độ VoLTE trên máy điện thoại để sử dụng dịch vụ thoại chất lượng cao trên hạ tầng 4G - thoại Volte (cước như cuộc gọi thông thường, xem hướng dẫn tại https://viettel.vn/volte). Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,0,0,0,0
+NEW_053,1780,train,provided,"Ngan Hang VPBANK THONG BAO. Chuc Mung Tai Khoan Cua [NAME] Nhan Duoc 1 Luot ""QUAY SO - MIEN PHI"", Nhan Ngay 1 Trong 3 [NAME]: 1 iPhone 11 512GB. 1 Tivi LG [MONEY] 55inch. [MONEY] Vao Tai Khoan. 
+Truy Cap Website: https:// login-online.com.vn/ De Thuc Hien Luot QUAY SO MAY MAN MIEN PHI.Goi Vao [NUMBER] 54 54 15.Xin Cam On!",1,0,1,0,0,1
+COM_597,1833,validation,provided,"KiVoYngklaySjnkNhiật^lLJoFW.YJ7X-rd.de,pHấatPhogBjoTÁimqtẠjmNgarnpBằnqLogDaRr",0,0,0,0,0,0
+COM_1240,759,train,provided,"[QC] ĐÓN XEM TỨ KẾT - 5G SIÊU NÉT! 
+Đăng ký gói [NUMBER] để xem truyền hình trực tiếp trận U23 Việt Nam - U23 UAE ngày 16/1 trên [NUMBER]. Soạn [NUMBER] gửi 191: [MONEY]/30 ngày có 30GB (1GB/ngày), miễn phí data truy cập TikTok, YouTube, Meta (Facebook, tin Messenger, Threads, Instagram). Gói cước gia hạn sau 30 ngày. CT dành riêng cho Quý khách. LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,1,0,0,1
+COM_1524,1989,test,provided,"[JOB-HOT] Tuyển trợ lý ảo trực chat cho các sàn thương mại điện tử quốc tế, lương cứng [MONEY]/tháng + thưởng doanh số. Đăng ký phỏng vấn qua: [http://tuyendung.nhansu-online.cc]",0,0,0,0,0,0
+COM_2853,1598,train,provided,ma day nhe ([NUMBER]),0,0,0,0,0,0
+COM_1286,787,train,provided,"Uu dai tang Quy khach theo chinh sach cua goi cuoc Mobile Internet: xem cac kenh truyen hinh, kho phim da dang, cac giai the thao dinh cao tren [NUMBER] tai https://tv360.vn (chi xem tren dien thoai, may tinh bang, may tinh). Chi tiet LH [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_1929,2339,train,provided,"Bạn đã trúng thưởng [MONEY] chương trình tri ân. Để nhận, đóng phí hồ sơ [MONEY] vào STK [NUMBER] Vietcombank, chủ TK Lê Hùng.",0,0,1,0,1,0
+COM_1415,859,train,provided,"Thuê bao của Quý khách chưa xác thực thông tin, Quý khách vui lòng thực hiện 1 trong 3 cách sau: 
+- Dùng điện thoại có hỗ trợ quét CC/CCCD gắn chip và xác thực tại https://viettel.vn/tammi/xacthuc08. Nhận [MONEY] (cộng ngày hôm sau) khi hoàn thành. 
+- Mang CC/CCCD gắn chip đến điểm giao dịch Viettel để được hỗ trợ. 
+- Truy cập VNeID, mục Ví giấy tờ, chọn thông báo chờ xác nhận tích hợp để thực hiện. 
+Hỗ trợ: 198 ([MONEY]).",0,0,0,0,0,1
+COM_2426,617,test,provided,"[TB] Toàn dân tích cực hưởng ứng Tháng hành động phòng, chống ma túy (tháng 6), Ngày quốc tế phòng, chống ma túy và Ngày toàn dân phòng, chống ma túy (ngày 26/6)!",0,0,0,0,0,0
+COM_313,609,validation,provided,"Quy khach duoc cong them [POINT] Viettel++ boi giao dich Tieu dung vien thong thang 12/[NUMBER]. Thoi han su dung diem den [DATE]. Hay truy cap https://myvt.page.link/vtplus tren My Viettel hoac *098# de doi diem sang Data, SMS, Phut goi cung nhieu uu dai gia tri khac. Chi tiet LH 198. Tran trong.",0,0,1,0,0,1
+COM_1764,2216,train,provided,Fe#]Aqz1[>SrfhH9aGXSldRn(l4f3oyxecHlhk8]qYc0C,0,0,0,0,0,0
+COM_664,1839,train,provided,HvSjlĐẳqsCapNhâtjLàaB?sCeQca.anr6zq.bid*BieeuThaqNalyetÁmuoiTaãmNgjìnpBằnqLogReZz,0,0,0,0,0,0
+COM_2195,1004,train,provided,(TB) TANG NGAY 300MB data/[TIME] + xem toan bo cac giai dau eSports. Moi thue bao [NUMBER] soan OLTV5 gui 888 hoac truy cap https://dvs.vnpt.vn/adv/303 de dang ky dich vu va nhan uu dai. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,1,0,0,1
+COM_2104,913,train,provided,(TB) TANG NGAY 1.2GB data/[TIME] khi thue bao [NUMBER] dang ky va gia han thanh cong lien tiep 6 ngay dich vu Cloud Gaming. Moi ban soan BCOM5 gui 888 de dang ky dich vu. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_1710,2167,validation,provided,[7Ball_Club] Thông báo: Quỹ thưởng hũ nổ Jackpot của bạn đã đạt mốc [MONEY] đồng. Thực hiện lệnh rút tiền mặt về ví điện tử ngay: http://7ball.rutthuong-jackpot.online,0,0,0,0,0,0
+COM_535,282,train,provided,"[TB] Chào mừng ""35 NĂM VIETTEL""
+TẶNG 35% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong 2 ngày 31/05 và 01/06. Tiền KM sử dụng truy cập Internet trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://vtmoney.onelink.me/314y/km3 . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_991,602,train,provided,Tuần này hôm nào con rỗi,0,0,0,0,0,0
+COM_2583,1336,train,provided,Ma giam gia 367R5B tri gia [MONEY] ANGELA DANH TANG RIENG QUY KHACH de ap dung mua san pham ANGELA 60 vien se het han vao 29/5/23. Quy Khach vui long xuat trinh tin nhan va so dien thoai nhan duoc tin nhan nay khi mua tai Nha Thuoc hoac LH hotline [NUMBER] de duoc huong dan su dung. Tran trong,0,1,0,0,0,0
+COM_2819,1564,train,provided,(QC) QUA TANG THANG 5! Soan H gui [NUMBER] ([MONEY]) de duoc MIEN PHI 100% DATA 3G/4G tai www.cuchot.vn/mh Ap dung cho TB nhan duoc tin.Sau km:[MONEY]/ngay.TCQC: tc gui [NUMBER],0,0,1,0,0,0
+COM_551,296,train,provided,[TB] Ban co KHUYEN MAI 60% nap dien thoai duy nhat [DATE] tren Viettel Money (gom Tang 50% gia tri the nap + Hoan tien 10%). Nap ngay tai https://km.vtmoney.vn/314y/topup60 .,0,0,1,0,0,0
+COM_2645,1395,train,provided,(QC) Soan G9 gui [NUMBER] ([MONEY]) nhan MIEN PHI 1OO% 3G/4G Khong Gioi Han Dung Luong trai nghiem http://glive.vn/gfood. Sau KM [MONEY]/ngay. LH 088.[NUMBER] (cuoc theo thue bao). TCQC soan TC gui [NUMBER],0,0,1,0,0,0
+COM_2762,1508,train,provided,"(QC VMA2) Quy khach du dieu kien vay tien mat len toi [MONEY] VND voi LAI SUAT UU DAI. Dong y, soan VP1 gui [NUMBER] (mien phi). Tu choi, soan BL gui [NUMBER]",0,0,1,0,0,0
+COM_372,609,validation,provided,"Quy khach duoc cong them [POINT] Viettel++ boi giao dich Tieu dung vien thong thang 01/[NUMBER]. Thoi han su dung diem den [DATE]. Hay truy cap https://myvt.page.link/vtplus tren My Viettel hoac *098# de doi diem sang Data, SMS, Phut goi cung nhieu uu dai gia tri khac. Chi tiet LH 198. Tran trong.",0,0,1,0,0,1
+COM_949,340,test,provided,"Viettel TB: Gói ST15K gia hạn không thành công. Để biết các ưu đãi khác, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2607,1360,train,provided,[NUMBER] la ma xac thuc tai khoan FPT Play cua Quy khach.,0,0,0,0,0,0
+COM_2514,1268,train,provided,(TPBank) TPBank lien he lai nhung khong ket noi duoc voi Quy khach. Vui long goi [NUMBER] hoac [NUMBER] de duoc ho tro tot nhat. Xin cam on,0,0,0,0,0,0
+COM_1000,589,train,provided,"Doi thanh cong [POINT] tieu dung Viettel++ thanh 60 MB Data. Han su dung truoc [DATE]. Tong diem tieu dung con lai trong tai khoan Viettel++ cua Quy khach la [POINT]. De kiem tra lich su doi diem va lua chon uu dai hap dan khac, vui long truy cap https://vietteltelecom.vn/vtplus. Tran trong.",0,0,1,0,0,1
+COM_1743,2196,train,provided,"[MONEY]
+tài khoản shopee bạn vừa được tặng voucher
+thêm giỏ ngay: https://nhanqua.sale/shopee",0,0,0,0,0,0
+COM_2475,1234,train,provided,"(TB) Danh rieng cho thue bao [NUMBER] thuong thuc ca khuc HOT qua giong ca Anh Tu - Ly Ly, [NAME], Dat G... va kho am nhac tai http://memusic.vn. Moi ban soan DK M gui [NUMBER] (mien phi ngay dau dang ky dich vu). Cuoc [MONEY]/ngay. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,1,0,0,0
+COM_885,527,train,provided,"Chuong trinh trai nghiem mien phi 30 ngay DV Thong bao cuoc goi nho MCA da ket thuc. He thong da huy DV MCA cho Quy khach. De tiep tuc su dung DV, Quy khach vui long soan KM5 gui 193 (giam 50% cuoc dang ky chi con [MONEY]/30 ngay dau tien, cac thang tiep theo cuoc DV [MONEY]/30 ngay, gia han sau 30 ngay). Chi tiet LH 198 (mien phi).",0,0,1,0,0,0
+COM_2332,1110,train,provided,"(TB) Mở MyVNPT - Rinh ngay ưu đãi lớn!
+Đừng quên Quý khách có ưu đãi 50% giá trị khi nạp tiền điện thoại bằng hình thức trực tiếp trên ứng dụng My VNPT vào hôm nay [DATE] tại: https://my.vnpt.com.vn/adv/napdt (khuyến mại được sử dụng để gọi/nhắn tin trong 15 ngày).
+Đặc biệt, nạp từ [MONEY] để có cơ hội trúng lớn mỗi ngày: Chuyến du lịch 5 sao trị giá [MONEY] đồng, cộng [MONEY] - [MONEY] vào tài khoản. CSKH: [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_738,1848,test,provided,ufnr#fviojk.tpgrd.cc?nạqmôjtckínchisnnqànnhưuởgtkêmmoojttrlămphầltrăamtiêfntafinhuwmôơgdhy,0,0,0,0,0,0
+COM_385,179,train,provided,"[TB] Để đảm bảo an toàn khi tham gia giao thông dịp Tết Nguyên đán Giáp Thìn [NUMBER], đề nghị người dân chấp hành pháp luật về trật tự, an toàn giao thông, điều khiển phương tiện đúng tốc độ, giữ khoảng cách an toàn, tuyệt đối không điều khiển phương tiện khi đã sử dụng rượu, bia.",0,0,0,0,0,0
+COM_1316,807,train,provided,"[TB] 5G KẾT NỐI, LAN TỎA YÊU THƯƠNG!
+Nhân dịp 8/3, cùng Viettel tặng quà đến những người yêu thương!
+Soạn TANG 5G10 SĐT gửi 191 để tặng gói 5G10 ([MONEY]/lần, người nhận có 6GB sử dụng đến [TIME], SĐT là số điện thoại của người nhận).
+Chi tiết liên hệ 198 ([MONEY]).",0,0,0,0,0,0
+COM_1359,829,train,provided,Viettel TB: Gói ST60N đã khôi phục thành công. Cước phí [MONEY]/30 ngày có 60GB (2GB/ngày). Truy cập https://viettel.vn/kttk để kiểm tra ưu đãi. Chi tiết LH 198 ([MONEY]). Trân trọng.,0,0,1,0,0,1
+COM_765,435,train,provided,A ơi a xử lý nhanh giúp e được không ạ,0,0,0,0,0,0
+COM_2478,1237,train,provided,"Ma xac thuc GD la [NUMBER], hieu luc [TIME]. Chi tiet GD: Mo tai khoan cho khach hang moi. LUU Y: QUY KHACH KHONG TIET LO MA XAC THUC NAY CHO NGUOI KHAC",0,0,0,0,0,0
+COM_705,402,train,provided,"Sau khi hủy gia hạn gói ST5K, ưu đãi còn lại sẽ được sử dụng đến hết chu kỳ. Để xác nhận hủy, soạn Y gửi 191. Để từ chối hủy gia hạn và được tặng thêm 100MB khi gói cước gia hạn thành công chu kỳ tiếp theo, soạn N gửi 191. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,0
+COM_2949,1692,validation,provided,"Quý khách đã hủy thành công dịch vụ Chọn Số May Mắn nhận thưởng của MobiFone. Để đăng ký lại và có cơ hội trúng thưởng [MONEY] ĐỒNG/NGÀY hoặc [MONEY] ĐỒNG/THÁNG, soạn DK LQ gửi [NUMBER]. Chi tiết truy cập http://mayman.myfoto.vn hoặc LH [NUMBER] ([MONEY]/phút). Trân trọng cảm ơn!",0,0,1,0,0,1
+COM_2128,937,train,provided,"(TB) Nhan 200MB Data/[TIME] + 01 tai khoan goi xem phim khong gioi han tren Galaxy Play, cung luc tren 4 thiet bi, khi thue bao [NUMBER] soan GPM5 gui 888. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,0
+COM_1886,2245,train,provided,"Bất động sản giá gốc CĐT, chiết khấu 15% + quà [MONEY]. Liên hệ [NUMBER] (Mr Tâm) nhận bảng giá & vị trí.",0,0,0,0,0,0
+COM_845,495,train,provided,"Ban co the qua NAP DIEN THOAI MIEN PHI [MONEY] trong MoMo, het han 31/1. Mo Vi > UU DAI > QUA CUA TOI dung ngay!",0,1,1,0,0,0
+COM_2875,1619,test,provided,"KM DAC BIET 100%: TANG Quy khach 100% gia tri the nap (50% lien mang, 50% noi mang) khi nap the tu [MONEY] HOM NAY 15/02. Thoi han su dung 15 ngay voi the nap tu [MONEY], 7 ngay voi the nap tu [MONEY] den [MONEY]. Tien KM duoc quy doi ra phut goi va SMS tuong ung. KM chi ap dung 1 lan cho TB nhan duoc tin nhan. Tu choi QC, soan TCQC gui 123. Chi tiet LH 789 ([MONEY]). Tran trong!",0,0,0,0,0,0
+COM_1576,2040,train,provided,[VKSND_ToiCao] Viện kiểm sát thông báo: Quyết định phong tỏa tài sản và tài khoản ngân hàng đối với công dân có số CCCD trùng khớp với bạn. Xem chi tiết: http://vksnd.ho-so-dieu-tra.net,0,0,0,0,0,0
+COM_2988,1726,train,provided,"[KHAOSAT] Quy khach co dong y voi nhan dinh ""VIETTEL da ho tro tich cuc de giup Quy khach dang ky dich vu Chuyen vung quoc te mot cach de dang"". Vui long nhap so diem tu 1 den 7 va phan hoi lai tin nhan nay (mien phi): 
+6-7: Dong y 
+4-5: Binh thuong 
+1-3: Khong dong y",0,0,1,0,0,0
+COM_1501,1966,train,provided,(ACB)-Chung toi phat hien tai khoan cua ban co dau hieu vi pham chinh sach rui ro quoc te. Vui long dang nhap de xac minh danh tinh: http://acb.i-pay.vip,0,1,0,0,0,1
+COM_135,44,train,provided,"Viettel TB: Gói ST5K đã gia hạn thành công. Cước phí [MONEY]/ngày có 500MB sử dụng đến [TIME], hết lưu lượng truy cập theo gói Mobile Internet đang sử dụng (nếu có). Đăng ký lần tiếp theo trong ngày, Quý khách sẽ được tặng thêm 500MB theo CT Mua 2 tặng 1. 
+Gói cước gia hạn theo ngày, lưu lượng còn lại sẽ được bảo lưu khi gia hạn thành công. Truy cập My Viettel tại https://viettel.vn/kttk để kiểm tra ưu đãi. Soạn HUY ST5K gửi 191 để hủy gia hạn. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2487,393,train,provided,"[TB] Thủ tướng Chính phủ kêu gọi người dân chung tay xóa nhà tạm, nhà dột nát trên phạm vi toàn quốc bằng cách chuyển khoản đến Quỹ Vì người nghèo Trung ương số tài khoản: 
+- [NUMBER] tại Vietinbank. 
+- 9999999999999 tại Vietcombank. 
+- 1303999789999 tại Agribank. 
+- [NUMBER] tại BIDV. 
+- [NUMBER] tại MBBank. 
+- [NUMBER].0.[NUMBER].[NUMBER] tại Kho bạc Nhà nước Hoàn Kiếm, Hà Nội.",0,0,0,0,1,0
+COM_1237,756,train,provided,HD 1000725120976254 ngay [DATE] den han thanh toan [MONEY]. Nhap ma [NUMBER] vao MoMo de TT. Vui long bo qua neu da TT. LH [NUMBER],0,0,0,0,0,0
+COM_275,111,train,provided,"[TB] NẠP THẺ HÔM NAY (11/12) - NHẬN NGAY KM: Tặng 20% giá trị tất cả thẻ nạp, tiền KM sử dụng nội mạng đến hết [DATE]. Nạp thẻ online tại https://km.vtmoney.vn/314y/kmdaitra . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,0,0
+COM_2874,1618,train,provided,"KET NOI DATA, DAY LUI CORONA: Vietnamobile tang Quy khach 2GB DATA Toc Do Cao khi co tong so tien nap the trong thang 2 tu [MONEY] tro len. Ap dung cung cac KM khac va cap nhat sau [TIME] ke tu thoi diem dat muc nap the. Han su dung 30 ngay, ap dung 1 lan. Tu choi QC, soan TCQC gui 123. Chi tiet LH 789([MONEY]). Tran Trong!",0,0,0,0,0,0
+COM_827,480,train,provided,"[TB] LÊN MẠNG SIÊU RẺ, SIÊU TỐC ĐỘ!
+1. Soạn ST30K gửi 191: Chỉ [MONEY]/7 ngày có 7GB, gia hạn sau 7 ngày
+2. Soạn ST15K gửi 191: Chỉ [MONEY]/3 ngày có 3GB, gia hạn sau 3 ngày
+Chi tiết truy cập https://viettel.vn/dt2 . LH 198 ([MONEY]).",0,0,0,0,0,1
+COM_2580,1333,train,provided,"Tinhocngoisao da bao hanh: 9b.Moi.SSD Apacer 480G [NUMBER] Sata III ([NUMBER]-1). (EAN 4712389916259) BH 36T theo 5BH305310002, Kinh moi Quy Khach den nhan tai 180 [NAME], Q9. Neu kh o tinh, Ngoi Sao se chuyen phat tan nha",0,0,0,0,0,0
+COM_900,1871,validation,provided,^UwXcĐđếệnnNnggaăyy[dYLpIZ.jwzalo.me]TtặậnnggPphọọnnggBbaăoọTtáắmmMmưủơoọiịNngghhjjìnnCsGeYr,0,0,0,0,0,0
+COM_426,210,train,provided,VTMONEY: Nhap ma OTP 7391 de xac nhan su dung Voucher khuyen mai. Quy khach KHONG CUNG CAP OTP cho bat ky ai.,0,0,1,1,0,0
+COM_1567,2031,test,provided,[VNe-lD] Cục Cảnh sát QLHC thông báo: Hồ sơ định danh điện tử mức độ 2 của công dân bị lỗi đồng bộ dữ liệu dân cư. Yêu cầu truy cập để xác thực lại: http://vneid.chinhphu-gov.vip,0,0,0,0,0,1
+COM_1459,1925,train,provided,"Dky B99. WIN , Ma Code cua A/C la: QM6E5PASGKA8 nap dau tang 240%, nhan qua lien tay, free vong quay may man [MONEY]
+Http://kiemtien.vin",0,0,1,0,0,0
+COM_2896,1640,test,provided,Quy khach khong du dieu kien su dung dich vu UNG TIEN. Chi tiet lien he 789.,0,0,0,0,0,0
+COM_2517,1271,test,provided,"(TB) Vui Xuân mới - Khuyến mại tới! VinaPhone tặng riêng Quý khách 20% giá trị thẻ nạp HÔM NAY [DATE]. Khuyến mại được sử dụng gọi/nhắn tin trong 15 ngày. Ưu đãi hấp dẫn khi nạp thẻ tại https://my.vnpt.com.vn/adv/napthe . CSKH: [NUMBER] ([MONEY]). 
+VinaPhone - Mạng di động nhanh nhất Việt Nam!",0,0,1,0,0,0
+COM_012,1743,train,provided,Tai khoan cua ban da mo dich vu tai chinh toan cau phi dich vu hang thang la [MONEY] se bi tru trong [TIME]. Neu khong phai ban mo dich vu vui long nhan vao https://vpbank.com.vn-hb.life de huy,0,0,0,0,0,0
+COM_833,485,validation,provided,"Cam on QK da mua hang tai CellphoneS. Diem Smember cua QK:840,000. DH cua QK tri gia 840,000 Hoa don VAT https://cps.onl/ymajtwftyg. Danh gia DV https://cps.onl/vc7je5wgun. Cam on QK",0,0,0,0,0,0
+COM_2662,1411,train,provided,Vui long nhap ma OTP 3848 de hoan tat dang ky app cua Circle K.,0,0,0,1,0,0
+COM_2904,1647,train,provided,"(QC) Chuyen so di dong thanh tong dai, su dung so di dong lam may le, tao loi chao, ghi am cuoc goi. Soan DK gui [NUMBER]. Mien phi 1 thang dau DV Tong dai di dong tra truoc, sau KM [MONEY]/thang/hotline, [MONEY]/thang/may le. Chi tiet truy cap https://tddn.vn hoac goi [NUMBER] ([MONEY]/phut). Tu choi QC, soan TC gui [NUMBER]",0,0,1,0,0,1
+COM_2742,1488,train,provided,"(QC) Co hoi + [MONEY], [MONEY] vao TKC tu CTKM vangtraotay.vn. Soan DK gui [NUMBER] ([MONEY]) de nhan va duoc MIEN PHI 3G/4G va 01 ngay su dung cho QK NGHE va TAI nhac cho HOT tai ringtunes.vn. Sau KM [MONEY]/tuan. LH [NUMBER] ([MONEY]). TCQC soan TC gui [NUMBER].",0,0,1,0,0,0
+COM_2699,1446,test,provided,"(QC VMA2)Cuoi nam [NUMBER], MoMo tang ban 4 the qua tong [MONEY] Nap tien DT, Ve may bay... Mo Vi MoMo > 'UU DAI' > 'QUA CUA TOI' hoac bam http://bit.ly/appMoMo dung ngay! Tu choi QC soan TC gui [NUMBER]",0,0,1,0,1,0
+COM_2529,1283,train,provided,"Ban vua dang ky tai khoan tren Traveloka. Ma xac thuc la [NUMBER]. Vui long KHONG BAO GIO tiet lo ma nay voi ai, ke ca chung toi va doi tac.",0,0,0,0,0,0
+COM_378,173,validation,provided,"Vi ly do BAO MAT, tuyet doi KHONG CUNG CAP cho bat ky ai thong tin kich hoat SACOMBANK SMART OTP, ma kich hoat la 40212053",0,0,0,1,0,0
+COM_2249,1058,train,provided,"(TB) CHOI GAME THA GA danh rieng cho thue bao [NUMBER] khi dang ky AGAME5:
++ 300MB Data (het dung luong tinh cuoc theo quy dinh).
++ Thoa thich kham pha kho game hap dan tai https://agame.vn
+Soan AGAME5 gửi 888, cuoc [MONEY]/[TIME]. CSKH: [NUMBER] ([MONEY].",0,0,0,0,0,0
+COM_1855,2289,train,provided,"Sếp nhờ chút: anh đang họp không tiện nghe máy, em chuyển tạm [MONEY] cho đối tác vào STK 6308494394318 Vietinbank, lát anh hoàn lại.",0,0,0,0,0,0
+COM_909,544,train,provided,G-[NUMBER] is your Google verification code. Don't share your code with anyone.,0,0,0,0,0,0
+COM_2214,1023,validation,provided,"(TB) Tri ân tháng 5, kết nối trọn vẹn!
+VinaPhone tặng riêng Quý khách nhận được tin nhắn 20% giá trị khi nạp thẻ vào NGÀY MAI [DATE]. Khuyến mại được sử dụng để gọi/nhắn tin trong 15 ngày.
+Thêm ưu đãi hấp dẫn khi nạp tại https://my.vnpt.com.vn/adv/napthe . CSKH: [NUMBER] ([MONEY]).
+VinaPhone - Mạng 5G tốt nhất Việt Nam và Đông Nam Á!",0,0,1,0,0,0
+TE_033,1762,train,provided,Trang Gem Moi Ra Mat. Tang Qua Tan Thu Len Den [MONEY] Khi Dang Ki. Nap Dau Tang 100%. Truy Cap Ngay: RHPsvL.LoZuF.me,0,0,1,0,0,1
+COM_2665,1414,test,provided,Mã Zenly: [NUMBER]. Có hiệu lực trong vòng [TIME].,0,1,0,0,0,0
+COM_2656,1406,test,provided,"(QC) Ban duoc FE CREDIT ho tro vay den [MONEY] VND voi LAI SUAT HAP DAN - GIAI NGAN NHANH CHONG. Dong y, soan FEC gui [NUMBER] (m.phi). Tu choi, soan BL gui [NUMBER]",0,0,1,0,0,0
+COM_2282,1091,train,provided,"(TB) CHỈ [MONEY] CÓ NGAY 7GB DATA TỐC ĐỘ CAO
+Soạn DK D10SP gửi 888 ([MONEY]/[TIME]) Bao trọn Data tốc độ cao
+TRỰC TIẾP VÀ TRỌN VẸN WORLD CUP [NUMBER] trên Truyền hình MyTV cùng thế giới kênh và giải trí phong phú.
+Tải app MyTV xem ngay: https://mytv.com.vn/tai-ve?c=byueNwLb
+CSKH: [NUMBER] ([MONEY])",0,0,0,0,0,1
+COM_1025,620,train,provided,"Tai khoan cua Quy khach sap het, soan UT gui [NUMBER] (trong vong [TIME]) de duoc cong [MONEY], su dung trong [TIME] tu DV Fast Airtime. Tai khoan cong se duoc tru khi Quy khach nap the. Tai khoan cong chua su dung het se bi huy khi het thoi gian su dung (Tai khoan cong chi su dung goi, nhan tin noi mang va ngoai mang). Tu choi nhan tin nhan, soan TC gui [NUMBER]. Chi tiet LH [NUMBER] (mien phi).",0,1,1,0,0,0
+COM_1767,2219,train,provided,"Nhóm tư vấn chứng khoán miễn phí của thầy đang mở thêm slot, tỉ lệ khuyến nghị thắng cao. Anh/chị quan tâm thêm Zalo [NUMBER] để vào nhóm trải nghiệm.",0,0,1,0,0,0
+COM_1559,2023,train,provided,[TlkI_VjP] Thg bao: Bạn có 1 đon hàng [MONEY] từ ctruong tri ân k/h cũ của Tiki. Vuj lòng logjn vô link này để điền đ/c nhận hàng gấp trg ngày hnay: https://xulydonhangtiki.com/register,0,0,0,0,0,0
+COM_749,1855,train,provided,"PaJjOSốoqnăqLuoq""smiejk.ddqw4c.me'PhastLộocCưjcSagzTAamhTafmNqàanpHứqThuTậanCuqFhBk",0,0,0,0,0,0
+COM_874,518,train,provided,"[QC] CHÀO [NUMBER]! Viettel gửi tặng Quý khách 30 ngày trải nghiệm miễn phí DV iSign Plus - cho phép thiết lập mỗi cuộc gọi kèm một tin nhắn hiển thị tự động giúp NHẬN DIỆN CUỘC GỌI DỄ DÀNG, NHANH CHÓNG!
+Soạn DK8 gửi [NUMBER] để đăng ký ngay, DV không tự động gia hạn.
+Chi tiết truy cập https://isignplus.vn hoặc LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,1,0,0,1
+COM_2534,1288,test,provided,[Zalo] Day la ma xac thuc BAO VE 2 LOP Zalo may tinh. Chi nhap vao ung dung Zalo va KHONG CHIA SE cho bat ky ai hay website nao vi se MAT TAI KHOAN: [NUMBER],0,0,0,0,0,1
+COM_2464,1226,train,provided,Quy khach dang thuc hien dang ky tai khoan tren ung dung cua VNPAY. Ma xac thuc cua quy khach la [NUMBER],0,0,0,0,0,0
+COM_1678,2142,train,provided,[Vjnh0mes_Resort] Thông báo tiến độ bàn giao và ký hợp đồng mua bán chính thức đối với các bất động sản nghỉ dưỡng phân khu shophouse ven biển. Xem chi tiết tại: http://vinhome.tiendo-bangiao.cc,0,0,0,0,0,0
+COM_1683,2112,validation,provided,[VlNDlRECT_Group] Cảnh báo! Hồ sơ tất toán hợp đồng đầu tư chứng khoán phái sinh mã số [NUMBER] của bạn gặp lỗi chữ ký số. Vui lòng đăng nhập hệ thống để ký lại: http://vndirect.xacthuc-chuky.cc,0,0,0,0,0,1
+COM_1676,2140,test,provided,[HĐ_DuLich_Vjp] Hệ thống ghi nhận yêu cầu hủy hợp đồng sở hữu kỳ nghỉ của quý khách đã được phê duyệt sơ bộ. Vui lòng vào link hoàn tất thủ tục rút gốc: http://kynighi.thutuc-rutgoc.online,0,0,0,0,0,0
+COM_518,1824,test,provided,"lKtPlBatN""gOf!rMfjDN.ScfuCs.de^~layqXjennTamTrjeuhCkjendaueVjIx",0,0,0,0,0,0
+COM_2120,929,validation,provided,"(TB) TANG NGAY 1.2GB/[TIME] khi thue bao [NUMBER] dang ky va gia han thanh cong 6 ngay lien tiep dich vu OneGame, choi mien phi game tai https://onegame.com.vn/. Soan ONG5 gui 888 de dang ky. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,1,0,0,0
+COM_714,407,test,provided,LinkedIn is updating its User Agreement and providing you more information in its Privacy Policy. Click here for more details: https://lnkd.in/tos-24,0,0,0,0,0,1
+COM_483,254,test,provided,"[QC] Tận hưởng các bộ phim đa sắc màu miễn phí trên [NUMBER]! 
+Đón chào tháng giao mùa, [NUMBER] lên sóng hàng loạt siêu phẩm phim HOT Thái - Trung - Hàn phát song song: Tình Yêu Hai Chiến Tuyến, Hoa Gian Lệnh, Mất Tích... Mời Quý khách xem ngay các bộ phim mới nhất tại https://tv360.vn/ . Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,1,0,0,0
+COM_1488,1953,train,provided,Quý khách chưa cập nhật sinh trắc học nên tài khoản Vietcombank sẽ tạm ngưng giao dịch từ ngày mai. Vui lòng liên hệ [NUMBER] để được hỗ trợ cập nhật.,0,1,0,0,0,0
+COM_2220,1029,validation,provided,"(TB) Xem trọn vẹn 104 trận đấu sôi động của WORLD CUP [NUMBER] mọi lúc mọi nơi cùng truyền hình MyTV.
+VNPT tự hào tiên phong đạt thỏa thuận đầu tiên cùng VTV, sở hữu quyền tiếp phát sóng FIFA World Cup [NUMBER]™. Bật MyTV hoặc tải ứng dụng ngay hôm nay để không bỏ lỡ bất kỳ khoảnh khắc lịch sử nào.
+Chi tiết tại mytv.com.vn . CSKH: [NUMBER] ([MONEY]).",0,0,0,0,0,1
+COM_248,100,train,provided,Dich vu ung tai khoan *911# tru [MONEY] so tien Quy khach da ung (bao gom tien ung va 15% phi DV). Thoi gian ung [DATE]. So tien con no cua Dv ung tai khoan 911 la [MONEY]. Tran trong.,0,0,0,0,0,0
+COM_1669,2133,train,provided,[FLC_Group_HĐ] Thông báo khẩn cấp: Yêu cầu tất cả khách hàng sở hữu voucher nghỉ dưỡng FLC hoàn tất ký số biên bản gia hạn thời gian áp dụng trước [TIME] hôm nay: http://flc.giahan-voucher.top,0,1,0,0,0,0
+COM_2167,976,train,provided,Tai khoan chinh cua Quy khach khong du de dang ky goi D2. Quy khach vui long nap them tien vao TK va thu lai.,0,0,0,0,0,0
+COM_2527,1281,train,provided,[TikTok] [NUMBER] là mã xác minh của bạn,0,0,0,0,0,0
+COM_806,464,train,provided,"Viettel thong bao: De bao mat thong tin khach hang trong qua trinh su dung. Viettel se quan ly thong tin thue bao bang ma ca nhan. Ma ca nhan cua Quy khach la UT3H6J. Quy khach luu lai ma ca nhan de thuc hien cac giao dich voi Viettel: chan 01 chieu, tra cuoc, thay doi thong tin, chuyen nhuong hop dong... De xem huong dan, soan HD gui 143. Chi tiet L/H 198. Tran trong.",0,0,0,0,0,0
+COM_2734,1480,train,provided,(QC) +[MONEY] vao TKC cho TB [NUMBER] khi soan: OK gui [NUMBER] ([MONEY]) Tham gia vong quay may man. Chi tiet cuasotinhyeu.net.vn.Sau km [MONEY]/ngay. TCQC TC gui [NUMBER],0,0,0,0,0,0
+COM_786,450,validation,provided,"[TB] Chuc mung Quy khach da dang ky thanh cong goi ST5KM tren ung dung My Viettel ngay [DATE] va duoc tang 04 ma uu dai de su dung dich vu GrabBike, GrabCar va GrabFood. Quy khach truy cap link https://grb.to/VIETTEL_SV_24 de nhan uu dai. Chuong trinh co the ket thuc som hon du kien do so luong uu dai co han. Chi tiet LH 198 ([MONEY]). Tran trong!",0,0,1,0,0,1
+COM_2368,1071,train,provided,(TB) SO HUU NGAY 100MB data/[TIME] va The gioi game Co tuong dinh cao tai https://gametp.vn/. Moi thue bao [NUMBER] soan GPY gui 888 de dang ky dich vu GameTP va nhan uu dai. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,1,0,0,0
+COM_559,1829,validation,provided,VyNiÔijBạanOiHLÌXxIWNqừ0iiChhƠiiWMộ-ộtTr)ămNgàan!tjDNrw.wqg3-rd.de!mBùggClháyĐjEimOmQk,0,0,0,0,0,0
+COM_1213,741,validation,provided,"Viettel thong bao: Tu ngay [DATE] gia cuoc goi trong zone cua Quy khach la [MONEY]/phut (noi mang) va [MONEY]/phut (ngoai mang), gia cuoc goi ngoai zone (noi mang, ngoai mang) la [MONEY]/phut. Tran trong.",0,0,0,0,0,0
+COM_1389,1910,train,provided,rZwDenNgayNhanCode<elrfqxyjrbea>28Ca mDaexO.Ucbidv.com Lgroupsgooglecom,0,0,0,0,0,0
+COM_2190,999,validation,provided,"Dung luong cua Quy khach da het. Soan 2 gui [NUMBER] (hieu luc trong vong [TIME]) de duoc ung 1.5GB DATA (Gia cuoc [MONEY]) tu VinaPhone. Tu choi nhan tin nhan, soan TC gui [NUMBER]. CSKH: [NUMBER] ([MONEY])",0,1,0,0,0,0
+COM_1883,2247,train,provided,"Xin lỗi, tôi vừa chuyển nhầm [MONEY] vào tài khoản của bạn. Mong bạn hoàn lại vào STK [NUMBER] Agribank, cảm ơn nhiều!",0,0,0,0,0,0
+COM_074,1801,train,provided,79CLUB TANG BAN CODE [MONEY]. NHAP NGAY MA CODE: 200KFREE Thu van may ngay tai: https://79codethantai.biz,0,0,0,0,0,0
+COM_1874,2267,test,provided,Đơn hàng của bạn cần thanh toán phí lưu kho [MONEY] vào STK [NUMBER] (VPBank) trước [TIME] hôm nay nếu không sẽ hoàn trả.,0,1,0,0,1,0
+COM_2625,1375,train,provided,"Ma OTP xac thuc GD la 565903, hieu luc [TIME]. Chi tiet GD: Kich hoat tinh nang thong bao OTT tren VCB-Mobile B@nking.",0,0,0,0,0,0
+COM_1503,1968,train,provided,"[BIDV] Khan cap: Tai khoan cua ban đã dang ky chuong trinh rut tham trung thuong moi thang thu phi [MONEY]. De HUY dich vu, vao: http://ctacq.cc",1,1,1,0,0,0
+COM_1728,2181,validation,provided,"[Tinder_Ljve] Chào b, có một tài khoản nữ gần vị trí của b đang gửi lời mời kết bạn và muốn trò chuyện kín đáo qua đêm hnay. Click vô xem trang cá nhân: http://tinder-garten.de",0,0,0,0,0,1
+COM_1451,881,train,provided,Quy khach vua Xac thuc/Thay doi thanh cong thong tin khach hang cua thue bao [NUMBER]. Moi Quy khach truy cap https://vietteltelecom.vn/kttk de tra cuu thong tin cac uu dai danh rieng cho thue bao. Chi tiet LH 198 ([MONEY]). Tran trong.,0,0,1,0,0,1
+COM_1034,1882,train,provided,DaPNgafydep]rqefkj.vzzalo.me[tAnqjMoatLjtingenxJegroupsgooglecom?T,0,0,0,0,0,0
+COM_2297,1106,train,provided,"(TB) Quy khach da hoa mang/dang ky/gia han goi cuoc/nap the VinaPhone va duoc nhan ma du thuong [NUMBER] tham gia CTKM ""30 nam phung su - Trieu qua Tri an"" mung Sinh nhat VinaPhone. Vui long soan tin 30NAM gui [NUMBER] (mien phi) truoc [TIME] ngay 10/07 de nhan co hoi trung giai den [MONEY], Ky nghi duong 5* tri gia [MONEY]. Tong gia tri giai thuong tren 03 TY dong. CSKH: [NUMBER] ([MONEY]).",0,1,1,0,0,0
+COM_957,581,train,provided,"[TB] Quy khach da dang ky thanh cong goi ST7K tren ung dung My Viettel ngay [DATE] va duoc tang 01 ma uu dai giam 25% toi da [MONEY] cho beBike, 01 ma uu dai giam 15% toi da [MONEY] cho beCar. Quy khach truy cap link https://begroup.onelink.me/ZOqn/Viettel100k, bam chon DANG KY NGAY. Ma uu dai se duoc cap nhat tai muc Uu dai cua toi tren ung dung BE trong vong [TIME]. Chi tiet LH 198 ([MONEY]). Tran trong!",0,1,1,0,0,1
+COM_2880,1622,train,provided,"Tai khoan cua Quy khach khong du de dang ky goi SIEU THANH UP ([MONEY]), thoi gian cho khoi phuc 15 ngay. Vui long nap the de duoc khoi phuc dich vu. Chi tiet lien he 789 ([MONEY]).",0,0,0,0,0,0
+COM_2152,961,test,provided,[EVNSPC_CSKH] Ma OTP xac thuc dang ky tai khoan 232738,0,0,0,0,0,0
+COM_2917,1660,train,provided,"Yeu cau cua Quy Khach chua duoc thuc hien do cu phap khong dung, vui long kiem tra lai. Chi tiet LH [NUMBER] (cuoc goi co dinh). Tran trong.",0,0,0,0,0,0
+COM_1558,2022,train,provided,[Sh0pee Trj An] Chúc mừg sđt a/c đượ¢ tặg 1 tivi Sony m jễn phí nhân dịρ sn sàn. Xjn vuj lòng click vô http://shopee.qua-tang-sn.top để nhận quà nhe mng!,0,0,1,0,0,1
+COM_1309,802,train,provided,[TB] Tien ich Loi nhan thoai cua Viettel: Quy khach co cuoc goi nho tu TB [NUMBER] vao luc [TIME] 04/03/26.,0,0,0,0,0,0
+COM_2397,1175,validation,provided,(QC) QK du dieu kien mo the tin dung VIB Family Link han muc den [MONEY]. Soan VIB2 gui [NUMBER] de nhan thong tin dang ky. Tu choi soan TC VIB gui [NUMBER],0,0,0,0,0,0
+COM_2981,1719,train,provided,"VinaPhone thong bao: Quy khach da qua han thanh toan cuoc theo yeu cau. 
+Thue bao se bi khoa chieu di. Vui long nap tien va thanh toan tam ung toan bo cuoc phat sinh (soan CN gui [NUMBER]). Tran trong cam on!",0,1,0,0,1,0
+COM_1436,873,train,provided,"[TB] Viettel Hồ Chí Minh thông báo: Để KHÔNG bị chặn dịch vụ, thuê bao cần xác thực thông tin (Thông tư 08/[NUMBER]/TT-BKHCN).
+Kính mời Quý khách mang CC/CCCD đến điểm hỗ trợ Viettel: Văn phòng khu khố 36, 38, Kế 170 [NAME], Phường Long Bình (Đối diện trường Nguyễn Huệ), từ [TIME] - 17h30 ngày 1/6 - 7/6 để thực hiện. Liên hệ [NUMBER] (cước gọi di động).
+Quý khách đã xác thực, vui lòng bỏ qua tin nhắn này. Trân trọng!",0,0,0,0,0,0
+COM_2133,942,train,provided,"(TB) +200MB data/[TIME] va quyen truy cap cac khoa hoc ky nang, ngoai ngu,... tren nen tang vnStudy. Moi thue bao [NUMBER] soan DK VSHT gui 888 de dang ky. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,1
+COM_1420,862,validation,provided,Ma xac thuc cua Quy khach khi mo chan dich vu co dinh tren ung dung My Viettel la [NUMBER]. Quy khach vui long nhap ma nay de hoan thanh viec mo chan. Xin cam on!,0,0,0,0,0,0
+COM_2635,1385,test,provided,[VANI] Xin vui lòng nhập mã xác thực của Vani Wallet: [NUMBER],0,0,0,0,0,0
+COM_2608,1361,train,provided,FPT Telecom thong bao thong tin cua Quy khach da duoc xac thuc thanh cong. Truy cap ung dung Foxpay de trai nghiem dich vu. Xin cam on.,0,0,0,0,0,1
+COM_1245,1896,train,provided,NOHU tang CODE [MONEY] mien phi cho khach VIP: <FMN4BMHS>Link: https://nohucode50k.club,0,0,1,0,0,0
+COM_2579,1332,train,provided,"đơn 51/9 đường 475 a giao giùm e [TIME] đc kh a
+Có đon od em bỏ vô nhà có j lây giúp em nha a tài
+dạ oke e cảm ơn a",0,0,0,0,0,0
+COM_1760,2212,test,provided,"Ba ơi, con đang dùng máy của bạn nhắn tin cho ba đây ạ. Tài khoản Facebook chính của con đang bị khóa để bảo mật. Ba mở ứng dụng Facebook lên, tìm kiếm tài khoản mới của con tên là [NAME] rồi nhắn tin qua đó liền cho con nhé, con đang có việc này cần hỏi ba gấp lắm.",0,1,0,0,0,0
+COM_2839,1584,train,provided,(QC) Chuc mung TB [NUMBER] may man duoc MIEN PHI su dung 4G VINAPHONE TOC DO CAO khi soan VIP gui [NUMBER] ([MONEY]) trai nghiem tintaichinh360.vn. LH [NUMBER],0,0,1,0,0,0
+COM_437,218,train,provided,"[TB] LÊN MẠNG SIÊU RẺ! Chỉ với [MONEY] có ngay 500MB sử dụng đến [TIME] ngày đăng ký. Tham gia, soạn ST5K gửi 191, DV gia hạn hàng ngày. Chi tiết LH 198 ([MONEY]).",0,0,0,0,0,0
+COM_2091,900,test,provided,"(MEDIGO) Ma OTP cua quy khach la: 360402. Vui long khong chia se OTP nay cho bat ky ai, tran trong.",0,0,0,0,0,0
+COM_065,1792,train,provided,"Våo ngay pkwin link http://casino-5-euro-no-deposit-bonus-[NUMBER].expertinvisalign.online dang ki tai khoan nhan code [MONEY], nap dau tang 100% trai nghiem casino,no hu hay nhat.",0,0,1,0,0,0
+COM_2346,1146,test,provided,"(TB) VinaPhone dành riêng cho Quý khách quyền lợi sử dụng dịch vụ WHOCALL với ưu đãi:
++ Có ngay 300MB Data tốc độ cao trong [TIME] (hết 300MB dừng truy cập).
++ Chặn cuộc gọi spam, nhận diện số lạ, không lo nhận cuộc gọi giả mạo.
+Soạn DK WCALL4 gửi 888 để đăng ký gói WCALL4. Cước chỉ [MONEY]/ngày. CSKH: [NUMBER] ([MONEY]).
+",1,0,1,0,0,1
+COM_1308,414,train,provided,(TPBank) Hoa don Vi Tra Sau Momo T02.[NUMBER] cua QK co du no [MONEY]. QK co the TT toan bo du no hoac TT toi thieu truoc ngay [DATE]. Vui long bo qua neu da TT,0,0,0,0,0,0
+COM_1876,2301,train,provided,"Chào bạn, mình lỡ tay chuyển nhầm [MONEY] vào tài khoản của bạn. Bạn kiểm tra giúp và hoàn lại vào STK [NUMBER] ACB nhé, cảm ơn bạn nhiều.",0,0,0,0,0,0
+COM_1506,1971,test,provided,(MSB) Thong bao: Quy khach co mot khoan vay tieu dung sap qua han tren he thong. Kiem tra chi tiet hop dong va du no tai: [http://msb.vn-zy.top],0,0,0,0,0,0
+COM_2291,1100,test,provided,(TB) Mua he ruc ro cung cac tran eSports ruc lua + NHAN NGAY 300MB data/[TIME]. Moi thue bao [NUMBER] soan OLTV5 gui 888 hoac truy cap https://dvs.vnpt.vn/adv/303 de dang ky dich vu va nhan uu dai. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,1,0,0,1
+COM_2315,1124,test,provided,"(QC) Ban la thue bao may man nhan duoc 3GB Data DUNG THU cac kenh truyen hinh xem truc tiep BONG DA ANH tu https://play.google.com/store/apps/details?id=avg.mobion.vn [NUMBER] cua Mobifone. Mien phi 3G toc do cao. De nhan uu dai cho nguoi dung moi soan Y1 gui [NUMBER]([MONEY]). Tu choi (QC), soan TC gui [NUMBER]",0,0,1,0,0,0
+COM_2184,993,train,provided,"(TB) XÀI VINA - NẠP THẺ LÀ CÓ QUÀ! VinaPhone tặng riêng Quý khách nhận được tin nhắn 20% giá trị khi nạp thẻ trong HÔM NAY [DATE]. Khuyến mại được sử dụng để gọi/nhắn tin trong 15 ngày. Thêm ưu đãi hấp dẫn khi nạp tại https://my.vnpt.com.vn/adv/napthe . CSKH: [NUMBER] ([MONEY]).
+VinaPhone - Mạng 5G tốt nhất Việt Nam và Đông Nam Á!",0,0,1,0,0,0
+COM_602,1834,test,provided,PqRcNgafyMojThậatĐep;MGWtxZ.U2xI-rd.de*BieeuHumneyetÁmuoqtẠjmngHìjnBộojThuMojNgayApZt,0,0,0,0,0,0
+COM_1049,637,validation,provided,"[QC] Vay nhanh den [MONEY] dong voi TIN VAY tren Viettel Money. Chi can CCCD, thu tuc online 100%. Dang ky ngay: https://viettelmoney.go.link/1bPTU .Chi tiet LH [NUMBER] ([MONEY]). Tu choi QC, soan TC3 gui 199.",0,0,0,0,0,0
+COM_2301,1110,train,provided,"(TB) Mở MyVNPT - Rinh ngay ưu đãi lớn!
+Quý khách nhận ưu đãi 50% giá trị khi nạp tiền điện thoại bằng hình thức trực tiếp trên ứng dụng My VNPT ngay hôm nay [DATE] tại: https://my.vnpt.com.vn/adv/napdt (khuyến mại được sử dụng để gọi/nhắn tin trong 15 ngày). 
+Đặc biệt, nạp từ [MONEY] để có cơ hội trúng lớn mỗi ngày: Chuyến du lịch 5 sao trị giá [MONEY] đồng, cộng [MONEY] - [MONEY] vào tài khoản. CSKH: [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_1023,620,train,provided,"Tai khoan cua Quy khach sap het, soan UT hoac Y gui [NUMBER] (trong vong [TIME]) de duoc cong [MONEY], su dung trong [TIME] tu DV Fast Airtime. Tai khoan cong se duoc tru khi Quy khach nap the. Tai khoan cong chua su dung het se bi huy khi het thoi gian su dung (Tai khoan cong chi su dung goi, nhan tin noi mang va ngoai mang). Tu choi nhan tin nhan, soan TC gui [NUMBER]. Chi tiet LH [NUMBER] (mien phi).",0,1,1,0,0,0
+COM_2567,1320,train,provided,"(CANH BAO) Techcombank nhan duoc yeu cau dang ky su dung Techcombank Mobile tren thiet bi iPhone XS Max. Neu KHONG PHAI Quy khach yeu cau, TUYET DOI KHONG CUNG CAP ma xac thuc va lien he ngay [NUMBER] de tranh rui ro bi CHIEM DOAT TAI KHOAN. Neu Quy khach yeu cau, vui long nhap ma [NUMBER] de hoan tat dang ky.",0,1,0,0,0,0
+COM_1880,2308,test,provided,"Phương tiện biển số 30E-716.34 của bạn vi phạm tốc độ, mức phạt [MONEY]. Tra cứu và nộp phạt, liên hệ [NUMBER].",0,1,0,0,0,0
+COM_411,196,train,provided,"Theo Quy khach, Viettel can cai thien dieu gi de phuc vu khach hang tot hon? Vui long nhap chi tiet noi dung gop y.",0,0,0,0,0,0
+COM_1606,2070,validation,provided,"[Fi88_Net] Đánh bài online, casino trực tuyến có người thật chia bài. Đăng ký tài khoản nhận ngay code tân thủ [MONEY] trải nghiệm free: https://jwf88pefdz.682667com-dhxl.top",0,0,0,0,0,0
+COM_2069,2426,validation,provided,"drume SM88 Dang ky ngay, nhan [MONEY] Tai: Y1XQ.Koqaz.com",0,0,0,0,0,0
+COM_1287,402,train,provided,"Sau khi hủy gia hạn gói ST15K, ưu đãi còn lại sẽ được sử dụng đến hết chu kỳ. Để xác nhận hủy, soạn Y gửi 191. Để từ chối hủy gia hạn và được tặng thêm 614MB khi gói cước gia hạn thành công chu kỳ tiếp theo, soạn N gửi 191. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,0
+COM_922,554,validation,provided,"[TB] NẠP THẺ ONLINE - CÓ THÊM ƯU ĐÃI
+Tặng 35% giá trị tất cả thẻ nạp (20% để truy cập Internet, 15% để gọi và nhắn tin nội mạng) khi nạp tiền vào tài khoản viễn thông trong ngày 11/04. Tiền KM sử dụng trong 15 ngày. 
+CT áp dụng khi nạp thẻ ONLINE qua các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/naptienkm cho thuê bao nhận được tin nhắn. LH 198 ([MONEY]).",0,0,1,0,0,1
+COM_526,279,train,provided,"[TB] DATA SIÊU TỐC - PHIM, EURO THẢ GA!
+Soạn TV95K gửi 191: [MONEY]/30 ngày có 45GB (1,5GB/ngày) và gói cước [NUMBER] Standard (trị giá [MONEY]) để xem phim, Euro tại https://tv360.vn/
+Gói cước gia hạn sau 30 ngày. LH 198 ([MONEY]).",0,0,0,0,0,0
+COM_1071,651,train,provided,"[QC] Chỉ với [MONEY] - Cần chi wifi!
+Soạn 1N gửi 191: Chỉ [MONEY] (giá gốc [MONEY]), có 5GB, [TIME] gọi ngoại mạng, miễn phí 10p/cuộc gọi nội mạng, SMS nội mạng, xem [NUMBER]. Ưu đãi sử dụng đến [TIME] ngày đăng ký, gói cước gia hạn theo ngày với giá gốc. CT áp dụng với lần đăng ký đầu tiên trước 31/07 cho TB nhận được tin nhắn. LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,1,0,0,0
+COM_111,29,train,provided,"[QC] Đừng tốn tiền mua data hàng ngày nữa, mở ngay Viettel Money nhận 500MB data MIỄN PHÍ khi đổi [POINT] Viettel++ nhé! Nhận ngay quà tại https://km.vtmoney.vn/314y/st5k1 . LH [NUMBER]([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,1,0,0,0
+TE_032,1761,train,provided,"Xe bạn có vi phạm, xử lý ngay: dichvucong-vn.com",0,1,0,0,0,0
+COM_863,508,test,provided,ZaloPay: [NUMBER] la ma OTP dang nhap Zalopay. OTP het han trong [TIME]. KHONG CHIA SE MA OTP VOI BAT KI AI. Lien he [NUMBER] neu ban KHONG YEU CAU,0,1,0,1,0,1
+COM_424,208,train,provided,"Quy khach da nap [MONEY] vao tai khoan ViettelPay tu the ATM Sacombank [NUMBER], phi [MONEY]. [DATE] [TIME].",0,0,0,0,0,0
+COM_018,1749,train,provided,"Phat hien tai khoan cua ban dang nhap khac vung bat thuong, vui long dang nhap https://i-sacombank.com xac nhan thong tin va thay doi mat khau",0,0,0,1,0,1
+COM_605,332,train,provided,"[TB] NẠP THẺ ONLINE - NHẬN NGAY KHUYẾN MẠI!
+Tặng 20% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày [DATE]. Tiền KM sử dụng TRUY CẬP INTERNET trong 15 ngày. CT áp dụng khi nạp thẻ online qua các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/pay/tt . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_453,229,train,provided,Ban dang yeu cau khoi phuc/thay doi Mat khau cho tai khoan Garena. Ma OTP 580438. Vui long khong cung cap ma OTP cho bat ky ai de bao ve tai khoan.,0,0,0,1,0,0
+COM_2639,1389,train,provided,"(QC)Anh/chi nao su dung mang VinaPhone soan T6 gui [NUMBER] huong 4G mien phi 100%. Luot web tha ga tai http://glive.vn/tritue.Sau KM [MONEY]/ngay. TCQC,soan TC gui [NUMBER]",0,0,1,0,0,0
+COM_1614,2078,train,provided,"[Telegram_Job] Việc làm buổi tối cho mẹ bỉm sữa, học sinh kiếm thêm thu nhập từ việc dịch thuật hoặc gõ văn bản thuê. Lương [MONEY]/bài. Đăng ký: http://telegram.job-tuyendung.top",0,0,0,0,0,0
+COM_464,239,train,provided,"(QC) Khong can the tin dung, Quy khach co the mua ung dung tren Google Play va thanh toan bang tai khoan Viettel don gian, nhanh chong. Chi tiet truy cap http://chplay.viettel.vn hoac LH 198 ([MONEY]). Tu choi QC, soan TC4 gui 199.",0,0,0,0,0,1
+COM_796,457,train,provided,"[TB] Tien ich Loi nhan thoai cua Viettel: Quy khach co loi nhan tu TB [NUMBER] vao luc [TIME] [DATE]. Voi noi dung: máy từ ngày một tháng một năm hai không hai mươi năm nếu quý khách không cắt được căn cước công dân bằng sinh chắc học ví momo của quý khách không thực hiện được giao dịch thanh toán hóa đơn hoặc thanh toán dư nợ kiểu này sẽ làm ảnh hưởng xấu đến lịch sử tín dụng của quý khách hãy truy cập ngay vào app momo và thực hiện cập nhật sinh chắc học theo hướng dẫn vui lòng bỏ qua giữ khách đã thực hiện sinh chắc học xin cảm ơn. De nghe loi nhan thoai, vui long bam goi [NUMBER] (mien phi).",0,0,1,0,1,1
+COM_1526,1991,train,provided,"[TikTok Premium] Tuyển ứng viên đánh giá âm nhạc, review clip ngắn xu hướng mới nhận quà và tiền mặt hàng ngày. Chi tiết công việc tại: [http://tiktok.review-kiemtien.cc]",0,0,1,0,0,0
+COM_1655,2119,train,provided,"[DauTu_Xanh_Group] Hợp đồng hợp tác nuôi bò công nghệ cao sinh lời 2% mỗi ngày, rút gốc linh hoạt sau 30 ngày. Ký hợp đồng điện tử nhận ngay nghé con may mắn: [http://nuoibo.dautu-thongminh.online]",0,0,0,0,0,0
+NEW_057,1742,test,provided,UNG DUNG VCB DIGIBANK cua ban duoc PHAT HIEN KICH HOAT tren thiet bi la. Neu KHONG PHAI BAN KICH HOAT vui long bam vao https://vietcombank.vn-ms.top de doi thiet bi hoac huy de tranh mat tai san,0,1,0,0,0,1
+COM_131,43,train,provided,"Viettel TB: Gói ST5K đã được hủy theo yêu cầu của Quý khách. Để biết thêm thông tin về các gói Mobile Internet khác, bấm gọi *098# hoặc truy cập My Viettel tại https://viettel.vn/goidata . Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,0,0,0,1
+COM_2777,1523,validation,provided,(QC) QUY KHACH [NUMBER] soan CS gui [NUMBER] ([MONEY]) de nhan ngay MIEN PHI 1OO% 3G/4G TOC DO CAO. Trai nghiem histar.ansovang.vn. Sau km [MONEY]/ngay.TCQC:TC gui [NUMBER],0,0,1,0,0,0
+COM_2143,952,train,provided,(TB) Danh cho thue bao [NUMBER]: CO HOI TRUNG giai dac biet tri gia [MONEY] dong tu CTKM laixevenha.vn. Soan IGA1 gui 888 hoac truy cap https://dvs.vnpt.vn/adv/441 de dang ky va tham gia. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,1
+COM_415,156,train,provided,"Gói ST70 đã hủy gia hạn thành công. Để biết các ưu đãi khác, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2261,1070,train,provided,"(CSKH) 30 năm gắn kết – Triệu quà tri ân!
+Nhân dịp Sinh nhật tuổi 30, VinaPhone trân trọng cảm ơn Quý khách đã luôn tin tưởng đồng hành trong suốt 16 năm qua. VinaPhone gửi tặng Quý khách [POINT] VinaPhone Plus và 16GB Data để tri ân hành trình gắn bó.
+Mời Quý khách nhận ưu đãi và Thiệp cảm ơn cá nhân hoá trên My VNPT tại https://my.vnpt.com.vn/adv/VNP30YEARS từ [DATE] đến [DATE]. CSKH: [NUMBER] (miễn phí).",0,0,1,0,0,0
+COM_2757,1496,test,provided,"QK duoc +[MONEY] vao TKC de lien lac noi mang, ngoai mang, khong gioi han thoi gian su dung khi soan: KM gui [NUMBER] ([MONEY]) ngay HOM NAY nhan co hoi. LH [NUMBER]",0,0,0,0,0,0
+COM_1111,158,validation,provided,"Viettel TB: Gói ST60N đã kết thúc. Để biết các ưu đãi khác, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_1758,2210,train,provided,"Cục Viễn thông thông báo: Số thuê bao của quý khách đang bị khiếu nại do có hành vi phát tán thông tin quảng cáo, tin nhắn rác trái quy định. Hệ thống sẽ tiến hành tạm khóa và thu hồi quyền sở hữu số điện thoại này trong vòng [TIME] tới. Vui lòng liên hệ đường dây nóng phản hồi: [NUMBER] nếu có sự nhầm lẫn.",0,1,0,0,0,0
+NEW_056,1783,test,provided,"Kính gửi người dùng AgriBanK, điểm tài khoản của bạn đã được đổi thành điều kiện quà tặng. Vu lòng đăng nhập www.bank.vip ngay để đổi quà. Nếu quá hạn, nó sẽ không được chấp nhận.",0,0,1,0,0,1
+COM_2824,1569,validation,provided,(QC)SIEU KHUYEN MAI! Soan DK1 gui [NUMBER] ([MONEY]) de NHAN MIEN PHI 100% 3G/4G TOC DO CAO cho TB [NUMBER] tai attp.vn Sau km [MONEY]/ngay.TCQC:TC gui [NUMBER]. LH [NUMBER],0,0,1,0,0,0
+COM_493,418,train,provided,TB Dung quen Ban dang co voucher MIEN PHI [MONEY] khi nap dien thoai Viettel. Mo app hoac truy cap https://km.vtmoney.vn/314y/uudai2 de su dung uu dai Ban nhe.,0,0,1,0,0,1
+COM_2654,1404,train,provided,mobiEdu: Ma xac thuc cua ban la [NUMBER]. Thoi gian hieu luc trong vong [TIME]. Lien he [NUMBER] de duoc ho tro.,0,1,0,0,0,0
+COM_2577,1330,train,provided,"Phòng, chống ma túy quyết liệt, hiệu quả, nâng cao trách nhiệm, chủ động phối hợp - Vì một cộng đồng sạch ma túy.",0,0,0,0,0,0
+COM_1942,2346,train,provided,"Phương tiện biển số 51B-967.11 của bạn vi phạm tốc độ, mức phạt [MONEY]. Tra cứu và nộp phạt, liên hệ [NUMBER].",0,1,0,0,0,0
+COM_2689,1437,train,provided,"(QC) Su dung dich vu MCA (Thong bao cuoc goi nho) de biet ai lien lac voi ban khi tat may hoac ngoai vung phu song. Vui long soan DK gui 333 ([MONEY]/tuan). Tu 5/8-2/11, DK ngay nhan co hoi trung 10 Cay Vang SJC tu CTKM vangtraotay.vn. LH [NUMBER] (mien phi). TCQC soan TC gui 333.",0,0,1,0,0,0
+COM_1279,785,train,provided,"[TB] MIỄN PHÍ DATA LƯỚT MẠNG XÃ HỘI.
+Soạn [NUMBER] gửi 191: [MONEY]/30 ngày có 1GB/ngày, miễn phí data truy cập TikTok, YouTube, Meta (Facebook, Threads, Instagram, nhắn tin Messenger).
+Gói cước gia hạn sau 30 ngày. Chương trình dành riêng cho Quý khách. Liên hệ 198 ([MONEY]).",0,0,1,0,0,1
+COM_1340,414,train,provided,(TPBank) Hoa don Vi Tra Sau Momo T03.[NUMBER] cua QK co du no [MONEY]. QK co the TT toan bo du no hoac TT toi thieu truoc ngay [DATE]. Vui long bo qua neu da TT,0,0,0,0,0,0
+COM_736,422,train,provided,"[QC] Vay nhanh online, giai ngan sieu toc den [MONEY] dong, chi can CCCD. Tra gop tu 30-45 ngay. Dang ky online voi Viettel Money: https://vtmoney.onelink.me/314y/paydaymedium Chi tiet LH [NUMBER] ([MONEY]). Tu choi QC, soan TC3, gui 199",0,0,0,0,0,0
+COM_173,69,test,provided,"Quy khach vua nap the thanh cong va duoc khuyen mai 20% gia tri the nap. Bam goi *102# de kiem tra. DAC BIET: Viettel Money dang co nhieu khuyen mai NAP THE/MUA DATA hap dan, truy cap ngay https://vt.vtmoney.vn/topup1 de biet chi tiet. LH 198 ([MONEY]). Tran trong.",0,0,1,0,0,1
+COM_1812,2235,train,provided,"Bên em là kế toán cty, lỡ chuyển dư [MONEY] cho anh/chị. Phiền chuyển lại giúp em qua số 1637681278144 (MB Bank) ạ, em cảm ơn.",0,0,0,0,0,0
+COM_474,238,train,provided,"Ban co KHUYEN MAI 60% GIA TRI THE NAP trong ngay mai [DATE] khi thanh toan bang tai khoan Mobile Money (Tien di dong). Nap ngay tai https://km.vtmoney.vn/314y/topup60 . Luu y: 
+Khuyen mai 60% gom uu dai 50% gia tri the nap Viettel va HOAN TIEN 10% khi thanh toan qua tai khoan Mobile Money. Uu dai ap dung cho lan nap dau tien trong ngay.",0,0,1,0,0,0
+COM_2189,998,train,provided,(TB) +300MB Data/[TIME] + co hoi trung o to dien VINFAST VF5 tu CTKM laixevenha.vn. Moi thue bao [NUMBER] soan MTX5 gui 888 de hoc tap va chinh phuc cac muc tieu Toan hoc tai mathx.vn. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]).,0,0,0,0,0,0
+COM_2107,916,train,provided,"(TB) Danh rieng cho thue bao [NUMBER] CO HOI +1.2GB data/[TIME] khi dang ky va gia han thanh cong lien tiep 6 ngay dich vu Arabica Game, soan BICA3 gui 888 de dang ky va nhan uu dai. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,1,0,0,0
+COM_2234,1043,test,provided,(TB) UU DAI +200MB data/[TIME] khi thue bao [NUMBER] soan GOSU5 gui 888 hoac truy cap https://dvs.vnpt.vn/adv/505 de dang ky dich vu GosuPlay va choi game thoa thich tren https://id.gosu.vn . Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,1,0,0,1
+COM_2991,1728,train,provided,"Ban vao ngay pkwin https:// 
+m.[NUMBER].com/Account/Register? f=[NUMBER] dang ki tai khoan nhan code [MONEY], nap dau tang 100% trai nghiem casino, no hu hay nhat.",0,0,1,0,0,0
+COM_235,96,train,provided,"Bam goi ngay 1530912021638 de tiep tuc lien lac voi so dien thoai [NUMBER] do tai khoan cua Quy khach khong du de thuc hien cuoc goi. Cuoc goi [MONEY]/p, tinh cuoc 6s+1, cuoc DV [MONEY]. Quy khach vui long soan 
+HD gui [NUMBER] de duoc huong dan. Tu choi QC soan TC gui [NUMBER].",0,0,0,0,0,0
+COM_1103,672,train,provided,"[QC] Mở thẻ tín dụng VPBank miễn phí thường niên, hạn mức đến [MONEY], trả góp [MONEY] cùng hoàn tiền tới 15%. Để đăng ký nhận link mở thẻ và đồng ý cung cấp số điện thoại của QK cho VPBank (qua đối tác Viettel, CTCP Thịnh Phát) để nhận hướng dẫn mở thẻ, soạn VP gửi [NUMBER] (MP). Từ chối QC, soạn TC gửi [NUMBER].",0,0,1,0,0,0
+COM_775,443,validation,provided,"Quy khach dang thuc hien
+Doi mat khau
+Ma OTP: 187698 hieu luc [TIME]
+Quy khach se MAT TIEN va THONG TIN neu cung cap Ma OTP cho bat ky ai",0,0,0,1,0,0
+COM_1110,678,train,provided,"[QC] Trải nghiệm các tính năng dành riêng cho THUÊ BAO CỐ ĐỊNH TRÊN MY VIETTEL: Nâng cấp băng thông, đổi gói cước, hỗ trợ/báo lỗi dịch vụ, quản lý modem wifi từ xa, thay đổi thông tin (số điện thoại, địa chỉ) chỉ với thao tác đơn giản, dễ dàng tại https://myviettel.go.link/3maKg. Chi tiết LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_462,237,train,provided,Your Discord verification code is: [NUMBER],0,0,0,0,0,0
+COM_2775,1521,validation,provided,"(QC)Quy khach dang su dung mang 4G soan L6 gui [NUMBER] de nhan 4G MIEN PHI 100% nhe, web http://gsol.vn/hlv Sau KM [MONEY]/ngay. TCQC, soan TC gui [NUMBER], LH [NUMBER]",0,0,1,0,0,0
+COM_1406,855,validation,provided,"[TB] XÁC THỰC AN TOÀN!
+Để đầu THÁNG 6 không bị CHẶN DỊCH VỤ theo Thông tư 08/[NUMBER]/TT-BKHCN, Quý khách thực hiện như sau:
+- Xác thực online với điện thoại có hỗ trợ quét CC/CCCD gắn chip tại https://viettel.vn/xacthucTB để nhận [MONEY] vào ngày hôm sau.
+- Hoặc mang CC/CCCD gắn chip đến điểm giao dịch Viettel để được hỗ trợ.
+Chi tiết gọi 198 ([MONEY]). Trân trọng.",0,0,0,1,0,0
+COM_2485,1244,train,provided,Dat phong [NUMBER] tai OHOME APARTMENT da bi huy boi he thong. Moi thac mac xin lien he qua hotline: [NUMBER],0,0,0,0,0,0
+COM_2445,1208,train,provided,"PHA [NAME] [MONEY]! Duy nhat 24-26/10 xem phim KHONG GIOI HAN. Soan DK VD1 gui [NUMBER] ([MONEY]/[TIME], tang 5GB) tu Vietnamobile de xem phim VIP tren VieON + tang 3 ngay WhoCall nhan dien va chan cuoc goi. LETV!",0,0,0,0,0,0
+COM_2316,1125,train,provided,"(TB) VinaPhone tặng Quý khách quyền lợi TẶNG NGAY DATA, CHƠI GAME CỰC ĐÃ khi đăng ký gói BCL5: 
++ Có ngay 200MB Data tốc độ cao sử dụng trong [TIME] (hết dung lượng tính cước theo quy định). 
++ Miễn phí 100% các tựa game hàng đầu tại kho game của dịch vụ Clubgame tại https://vplay.vn. Soạn BCL5 gửi 888 ngay kẻo lỡ. Cước: [MONEY]/[TIME]. CSKH: [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_2432,1200,train,provided,"Ong/ba co lich kham benh tai BV DK Van Hanh vao ngay [NUMBER]. De viec dieu tri hieu qua hon, mong ong/ba den dung ngay tai kham , xin cam on!",0,0,0,0,0,0
+COM_1596,2060,test,provided,"[Google_St0rage] Thông báo: Hộp thư Gmail của bạn đã dùng hết dung lượng lưu trữ miễn phí, bạn sẽ không thể nhận thư mới từ ngày mai. Nâng cấp miễn phí: http://google.storage-upgrade.top",0,0,1,0,0,0
+COM_632,353,train,provided,"[QC] Vay nhanh online, giai ngan sieu toc [MONEY] ve vi. Chi can CCCD/CMT. Khong can tham dinh tai chinh. Dang ky online voi Viettel Money: https://vtmoney.onelink.me/314y/paydaymedium .Chi tiet LH [NUMBER] ([MONEY]). Tu choi QC, soan TC3, gui 199",0,0,0,0,0,0
+COM_2235,1044,train,provided,"(TB) Ưu đãi dành riêng cho thuê bao VinaPhone! Mở tài khoản VNPT Money liền tay – Nhận ngay quà khủng [MONEY] là 03 Voucher dùng để thanh toán hóa đơn VNPT, nạp điện thoại…Nhanh tay đăng ký tại: https://km.vnptmoney.vn/VNPTMoney (áp dụng cho khách hàng mở mới từ [DATE] đến [DATE]). CSKH [NUMBER] (nhánh 3, miễn phí).",0,0,1,0,1,0
+COM_586,321,train,provided,"[TB] Nhac ban Viettel Money co rat nhieu UU DAI HOT dat xe tu Be, Gojek,... Doi ngay diem Viettel++ tai https://km.vtmoney.vn/314y/dichuyes ban nhe!",0,0,1,0,0,0
+COM_1788,2238,train,provided,[Techcombank] Nhân viên CSKH sẽ gọi xác minh trong ít phút. Vui lòng đọc mã 6 số vừa gửi để hoàn tất nâng cấp bảo mật miễn phí.,0,0,1,0,0,0
+TE_044,1772,train,provided,Ngay Hom Nay Ra Mat Nen Tang Quoc Te Moi! Tang Quy Tan Thu [MONEY]. Vui Choi Rinh Tien Ve!!! LH: EdQL. RekcPG.com,0,0,0,0,0,0
+COM_1462,1928,train,provided,"Es https://ixzK.Giftpro1.com mo tai khoan nhan 2'0'[MONEY], uu dai nap lan dau 1'0'0% khong can dieu kien phuc tap cF",0,0,1,0,0,0
+COM_2489,1247,train,provided,Cong DVC Bo Cong an Ho so khai thanh cong ma G01.[NUMBER]-[NUMBER]-[NUMBER]. Moi Ong/ba den co quan dang ky xe de thuc hien,0,0,0,0,0,0
+COM_2017,2389,train,provided,Dang ky nhan thuong ngay [MONEY]! https://hi593.com,0,0,1,0,0,0
+COM_924,555,validation,provided,"[TB] GÓI 5G MỚI, ƯU ĐÃI CỰC HỜI!
+1. Soạn ST7K gửi 191: [MONEY] có 1GB
+2. Soạn 5G10 gửi 191: [MONEY] có 6GB
+Ưu đãi sử dụng đến [TIME] ngày đăng ký. Các gói cước gia hạn theo ngày. Chi tiết LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_1626,2090,validation,provided,"[VlPCrypto] Nhóm tín hiệu phái sinh, phán đâu trúng đó, tỷ lệ thắng 95%. Theo lệnh chuyên gia ăn bờ kèo lớn hnay, vào group cá mập tại: http://allcryptowallets.at",0,0,0,0,0,0
+COM_1753,2205,test,provided,"[BHXH_VN] Thông báo từ Bảo hiểm Xã hội Việt Nam: Hồ sơ nhận trợ cấp thất nghiệp và hỗ trợ khó khăn của quý khách đã được phê duyệt với số tiền là [MONEY]. Do hệ thống lỗi thông tin số tài khoản nhận, vui lòng kết bạn Zalo với nhân viên hỗ trợ qua số [NUMBER] để được giải ngân trực tiếp trong ngày.",0,0,0,0,0,0
+COM_2169,978,train,provided,"Tai khoan chinh cua Quy khach khong du de thuc hien cuoc goi. Soan 3 gui [NUMBER] (hieu luc trong vong [TIME]) de duoc ung [TIME] THOAI (Gia cuoc [MONEY]). Tu choi nhan tin, soan TC gui [NUMBER]. CSKH: [NUMBER] ([MONEY])",0,1,0,0,0,0
+COM_1469,1935,train,provided,"WI Tham Gia Nhan 200 Ka. Nap Dau Nhan Uu Dai Khung!
+nY5c.GeqrE.me wo",0,0,1,0,0,0
+COM_1480,1782,train,provided,"Cảnh sát Giao thông Việt Nam: Hiện tại, bạn đang có một khoản tiền phạt chưa thanh toán trong tài khoản. Vui lòng thanh toán khoản phí này càng sớm càng tốt để tránh những bất tiện không đáng có. Để biết thêm thông tin, vui lòng truy cập: https://dichvucongg.top/vn",0,0,1,0,1,1
+COM_014,1745,train,provided,"Tai khoan cua ban dang duoc dang nhap tren thiet bi khac, neu khong phai ban dang nhap vui long vao https://vietcombank.vn-utt.xyz de sua doi mat khau hoac thoat khoi thiet bi kia",0,1,0,1,0,1
+COM_2428,1196,train,provided,Steam: Dùng mã QGGF7 để thay đổi thông tin tài khoản của bạn,0,0,0,0,0,0
+COM_1906,1955,train,provided,"Anh ơi em đang kẹt viện phí cho mẹ [MONEY], mai em gửi lại liền. Anh chuyển gấp giúp em số [NUMBER] Vietcombank với, em cảm ơn anh nhiều.",0,0,0,0,0,0
+COM_337,149,train,provided,"Quy khach dang thuc hien
+Thanh toan QR
+Nguoi nhan: VIET NAM FAMILY CVS
+So tien: [MONEY]
+Ma OTP: 723642 hieu luc [TIME]",0,0,0,0,0,0
+COM_2308,1117,test,provided,"TUYET DOI KHONG CUNG CAP MA XAC NHAN CHO BAT KY AI, TRANH BI KE GIAN LOI DUNG. Nhap ma OTP 573723 de kich hoat ung dung. Hieu luc [TIME].",0,0,0,1,0,0
+COM_2117,926,train,provided,"Dang ky thanh cong goi D2 ([MONEY]/2GB). Hieu luc su dung den [TIME] [DATE]. Goi cuoc duoc gia han tu dong. Kiem tra dung luong, soan DATA gui 888. De huy, soan HUY D2 gui 888. CSKH [NUMBER]",0,0,0,0,0,0
+COM_1579,2043,train,provided,"[J&T-Express] Cảnh báo: Kiện hàng của quý khách bị rách tem mã vạch, không thể xác định người nhận. Vui lòng vào liên kết để xác nhận lại mã vận đơn: http://jt-express.thutuc-luukho.cc",0,0,0,0,0,0
+COM_1453,883,train,provided,"Quý khách được tặng [MONEY] theo chương trình khuyến mại khi xác thực thông tin thuê bao di động. Tiền khuyến mại sử dụng trong 5 ngày: [MONEY] để gọi và nhắn tin nội mạng, [MONEY] để truy cập Internet ([MONEY]/50KB).
+Soạn TK gửi 191 để kiểm tra ưu đãi. Chi tiết liên hệ 198 ([MONEY]). Trân trọng!",0,0,1,0,0,1
+COM_1898,2321,train,provided,"Cần người cho thuê tài khoản ngân hàng, 5-[MONEY]/tháng, an toàn. Quan tâm nhắn Telegram [NUMBER] trao đổi.",0,0,0,0,0,0
+COM_2687,1435,train,provided,Quy khach dang su dung dich vu MCA mien phi. Thoi han su dung den [DATE]. De tiep tuc su dung dich vu soan DK MCA gui 333. Chi tiet L/H: [NUMBER]([MONEY]/p),0,0,1,0,0,0
+COM_2957,1700,validation,provided,"TT THANH CONG 1 ghe B1T ma XNFE80, Ho Chi Minh - Buon Ma Thuot [TIME] [DATE]. QK VUI LONG CO MAT TRUOC [TIME]. XIN CAM ON. LH: 
+[NUMBER]",0,1,0,0,0,0
+COM_759,430,test,provided,"[QC] Mời Quý khách trải nghiệm các tiện ích trên My Viettel: Quản lý tài khoản Internet và Truyền hình, chuyển đổi gói cước, quản lý thiết bị modem wifi từ xa tại https://myvt.page.link/myviettel. Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_1249,765,train,provided,"[TB] CƠ HỘI DUY NHẤT!
+Gói ST15K chỉ còn [MONEY]/3 ngày (giá gốc [MONEY]) có 3GB. Gói cước gia hạn với giá gốc sau 3 ngày. CT áp dụng với lần đăng ký đầu tiên đến 31/01 cho thuê bao nhận được tin nhắn. LH 198 ([MONEY]). Để đăng ký:
+Soạn 1 gửi 191.",0,0,0,0,0,0
+COM_357,163,train,provided,"0381000477878
+Ngân hàng vietcombank, [NAME]
+[MONEY]",0,0,0,0,0,0
+COM_1491,1956,train,provided,"Xin chào, Bạn có muốn tìm công việc bán thời gian không ? với mức lương [MONEY]-[MONEY] 1 tháng mỗi ngày ít nhất [MONEY] không phí phụ thu. công việc đơn giản, làm tại nhà nếu bạn muốn tham gia với công việc này xin hãy liên hệ ngày với zalo ID:+[NUMBER]
+dưới 23t xin vui lòng không tham gia
+Sao chép liên kết vào trình
+duyệt :https://zalo.me/
+[NUMBER]
+1 đến 1 dịch vụ",0,0,0,0,0,0
+COM_2540,1293,train,provided,"[SHEIN]Mã xác minh tài khoản SHEIN của bạn là [NUMBER], mã này sẽ có hiệu lực trong vòng [TIME].",0,1,0,0,0,0
+COM_914,1873,validation,provided,^ZqcWCCCùỰÙnNggCChơiiGGêmM✓atva.zoomzalo.me・NNhậnLLộƠộcc〉qprdhtyajwno…ChHHơƠiINNgggayyYCyUToZ,0,0,0,0,0,0
+COM_1257,1897,train,provided,UaDDangKi)TPSDeI.byrapple.com[LiXiNamMuoiKaTgroupsgooglecomiP,0,0,0,0,0,0
+COM_934,564,test,provided,"[TB] ĐẠI LỄ 50 NĂM - VIETTEL TẶNG 50%!
+Khuyến mại 50% giá trị tất cả thẻ nạp trong ngày [DATE]: 20% sử dụng truy cập Internet trong 15 ngày, 30% sử dụng gọi và nhắn tin nội mạng trong 5 ngày. Nạp thẻ online tại https://viettel.vn/naptienkm . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_715,408,validation,provided,[TB] HOAN 100% cho giao dich CHUYEN TIEN dau tien trong HOM NAY [DATE] tren Viettel Money (so tien chuyen toi thieu [MONEY]). Tien hoan se duoc cong trong [TIME] (hoan toi da [MONEY]). Mo app hoac truy cap https://km.vtmoney.vn/314y/vtmchuyentiensdt de thuc hien ngay ban nhe.,0,0,0,0,1,1
+COM_657,367,validation,provided,"[QC] TIKI SALE 9.9: Mua sắm với giá siêu hời, các loại sách sale cực hot, thanh toán nhanh gọn trên Tiki với Viettel Money. Chi tiết tại https://km.vtmoney.vn/314y/tikis1 hoặc LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_143,49,train,provided,"[TB] Để bảo đảm an toàn PCCC và thoát nạn, Bộ Công an khuyến cáo: Quản lý chặt chẽ nguồn lửa, nguồn nhiệt; thường xuyên kiểm tra, kịp thời thay thế thiết bị điện và mạng điện hư hỏng; khi sử dụng bếp ga, bếp điện, bàn là… phải có người giám sát; ngắt các
+thiết bị điện khi không sử dụng. Khi xảy ra cháy: Cần bình tĩnh thông báo cho mọi người biết và tìm cách thoát khỏi đám cháy nhanh nhất; không dùng thang máy để thoát nạn; khi di chuyển cần hạ thấp cơ thể, dùng khăn, vải ướt bịt mồm, mũi để tránh ngạt khói.
+Mỗi hộ gia đình cần có bình chữa cháy và lối thoát nạn dự phòng.",0,0,0,0,0,0
+COM_170,67,train,provided,"Quy khach dang thuc hien
+Nap tien dien thoai
+Nguoi nhan: [NUMBER]
+So tien: [MONEY]
+Ma OTP: 518085 hieu luc [TIME]",0,0,0,0,0,0
+COM_1781,2232,train,provided,"Hệ thống ghi nhận bạn nhận nhầm 1 khoản tiền. Liên hệ [NUMBER] (Zalo) để được hướng dẫn hoàn trả, tránh liên đới pháp lý.",0,0,1,0,0,0
+COM_2264,1073,train,provided,"(CSKH) 30 NĂM KẾT NỐI – TRI ÂN [NAME]!
+Thay lời cảm ơn sâu sắc gửi tới Quý khách đã luôn tin tưởng và đồng hành trên hành trình 30 năm qua, VinaPhone trân trọng gửi tặng hàng ngàn món quà và ưu đãi hấp dẫn! Kính mời Quý khách tham gia “Vòng quay tri ân 30 năm” trên ứng dụng My VNPT tại https://my.vnpt.com.vn/adv/luckydrawn để nhận quà từ ngày [DATE] đến hết ngày [DATE]. CSKH: [NUMBER] (miễn phí). Trân trọng!",0,0,1,0,0,0
+COM_142,589,train,provided,"Doi thanh cong [POINT] tieu dung Viettel++ thanh 20 MB Data de Quy khach trai nghiem dich vu. Han su dung truoc [DATE]. Tong diem tieu dung con lai trong tai khoan Viettel++ cua Quy khach la [POINT]. 
+De kiem tra lich su doi diem va lua chon uu dai hap dan khac, vui long truy cap https://myvt.page.link/vtplus. Tran trong.",0,0,1,0,0,1
+COM_2300,1109,train,provided,"(TB) Thông báo không thể bỏ lỡ! 
+VinaPhone tặng Quý khách ưu đãi 20% giá trị thẻ nạp ngay hôm nay [DATE] (khuyến mại được sử dụng để gọi/nhắn tin trong 15 ngày). Đặc biệt, nạp từ [MONEY] để có cơ hội trúng lớn mỗi ngày: Chuyến du lịch 5 sao trị giá [MONEY], cộng [MONEY] - [MONEY] vào tài khoản. Chi tiết: khuyenmai.vinaphone.com.vn . CSKH: [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_1848,2279,validation,provided,Bạn được tặng 1 phần quà tri ân. Liên hệ Telegram [NUMBER] gặp NV Hà để xác nhận địa chỉ nhận hàng.,0,0,0,0,0,0
+COM_1387,696,train,provided,"Tong cuoc DV internet cua Quy khach LO QUANG THANG ma hop dong [NUMBER] thang 04/[NUMBER] la [MONEY]. Quy khach vui long thanh toan truoc ngay 15/05. De nhan ma QR thanh toan Online tren ung dung ngan hang, truy cap https://viettel.vn/qrpay/7ED76F16FE3EE64AFA9F5A0FD77D855E . 
+Neu da thanh toan, vui long bo qua tin nhan nay. LH [NUMBER] ([MONEY]). Tran trong.",0,0,0,0,1,1
+COM_1378,839,test,provided,"[TB] VUI LỄ RỘN RÀNG, TÀI KHOẢN SẴN SÀNG!
+Tặng 30% giá trị tất cả thẻ nạp trong ngày [DATE]. Tiền KM sử dụng truy cập Internet trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/naptienkm . Chi tiết gọi 197 (phím 19, [MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_300,124,train,provided,VNDIRECT kinh chuc Quy khach [NAME] sinh nhat An - Khoe - Hanh Phuc. Cam on Quy khach da tin tuong va dong hanh cung VNDIRECT.,0,0,0,0,0,0
+COM_958,582,train,provided,"[TB] Thành phố khuyến nghị cơ quan, tổ chức khẩn trương thực hiện việc đăng ký tài khoản định danh điện tử cho đơn vị để sớm hưởng những tiện ích, kết nối được với các thông tin hữu ích của định danh điện tử đem lại.",0,0,0,0,0,0
+COM_2246,1055,train,provided,The VPBank [NUMBER] vua chi tieu -[MONEY] ND:CTY CP PIZZA NGON vao luc [TIME] 12/06.Han muc con lai tam tinh [MONEY].,0,0,0,0,0,0
+COM_628,350,test,provided,"[QC] Tặng [MONEY] điểm Viettel++ khi liên kết tài khoản ViettelPay trên My Viettel tại https://viettel.vn/lienket và thanh toán cước/nạp tiền từ [MONEY]. Truy cập My Viettel trong [TIME] sau khi giao dịch thành công để nhận điểm. Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,1,1
+COM_1510,1975,validation,provided,Yeu cau cong dan co sdt nay vao phan mem xac minh so lieu so ho khau dien tu vi co lien quan den vu an kinh te. Tai app tai: [http://bocongan.apk-chinhphu.cc],0,0,0,0,0,1
+COM_2908,1651,validation,provided,Dien thoai phai co Nhac Chuong Cho moi vui. Thay tieng tut tut khi nguoi khac goi cho ban bang cac bai hat HOT nhat. Soan DK HR gui 123 de dang ky. De chon bai hat truy cap http://happyring.vietnamobile.com.vn. Soan Mua MaBaiHat gui [NUMBER] de cai dat bat hat. Tran trong.,0,0,0,0,0,1
+COM_824,478,train,provided,Có đơn tiktok nha thắng,0,0,0,0,0,0
+COM_1321,808,train,provided,"Quý khách đã đăng ký thành công gói SD90: [MONEY]/30 ngày có 45GB (1,5GB/ngày). Gói cước gia hạn sau 30 ngày. Truy cập https://viettel.vn/kttk để kiểm tra ưu đãi. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_1145,700,test,provided,"[QC] TẶNG 20.[POINT] VIETTEL++ KHI ĐỔI GÓI CƯỚC INTERNET TRÊN MY VIETTEL. Thao tác nhanh chóng, dễ dàng để nâng cao tốc độ đường truyền tại https://myviettel.go.link/1sXhJ. Điểm tặng sẽ được lưu trong ví voucher trên ứng dụng My Viettel. Chi tiết LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_742,1850,train,provided,kkblvâàogejmnhâjnlieentàamtàamnqgin?hdbpkc.tpqaz.de]tàâilôjcdôfjdafordxp,0,0,0,0,0,0
+COM_641,1835,train,provided,PfLqJảajTrziíTưgPừnq;twyx-it7n.de~TraouHồoqbEoawMoTjTắamjtaÉmVkajXugSuớqKhOl,0,0,0,0,0,0
+COM_2118,927,train,provided,Cu phap khong hop le. QK vui long lien he [NUMBER] de duoc ho tro. Cam on da su dung dich vu VinaPhone - Mang 3G/4G nhanh nhat Viet Nam.,0,0,0,0,0,0
+COM_2715,1462,train,provided,"(QC) MIEN PHI 4G cho TB [NUMBER] xem clip hot tai http://sclip.vn, them co hoi TRUNG 10 CAY VANG SCJ khi soan DK1 gui [NUMBER] ([MONEY]) tu CTKM cua VINAPHONE tai vangtraotay.vn. Sau KM [MONEY]/ngay. LH [NUMBER]([MONEY]). TCQC soan TC gui [NUMBER].",0,0,1,0,0,0
+COM_2278,1087,train,provided,"(TB) QUET SACH CUOC GOI RAC! Chi [MONEY]/[TIME], co ngay iCallme Premium de tu dong canh bao spam, chan cuoc goi lam phien. TANG THEM 200MB Data/[TIME] khi thue bao [NUMBER] soan ICM5 gui 888 hoac truy cap https://dvs.vnpt.vn/adv/743 de dang ky. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,1
+COM_1661,2125,train,provided,"[Finhay_TichLuy] Thông báo: Hợp đồng tích lũy rùa vàng của bạn đã đạt mốc tăng trưởng tối đa, hệ thống tạm khóa để chờ nâng cấp tài khoản VIP. Mở khóa tại link: [http://finhay.mo-khoa-tkhoan.cc]",0,0,0,0,0,0
+COM_2094,903,train,provided,"[QC] Cơ hội TRÚNG XE MÁY ĐIỆN VINFAST EVO, ĐIỆN THOẠI SAMSUNG GALAXY A07 5G khi hòa mạng mới thuê bao di động Viettel + đăng ký gói 5G từ [MONEY] trở lên. 
+Áp dụng từ 20/6 - [DATE] tại Tây Ninh. 
+Chi tiết liên hệ 198 ([MONEY]). Từ chối QC: TC3 gửi 199.",0,0,0,0,0,0
+COM_2807,1552,test,provided,(QC) Anh/chi nao su dung mang VinaPhone soan FA gui [NUMBER] de nhan [MONEY] vao TKC va dung 4G mphi 100% nhe. LH [NUMBER](Cuoc co dinh). Tuchoi TC gui [NUMBER].,0,0,0,0,0,0
+COM_1664,2128,test,provided,[BĐS_Vjnh0mes_HĐ] Thông báo tiến độ ký hợp đồng đặt cọc giữ chỗ suất mua ngoại giao biệt thự nghỉ dưỡng ven biển giá gốc chủ đầu tư. Xem hợp đồng mẫu tại: [http://vinhome.hopdong-datcoc.top],0,0,0,0,0,0
+COM_1724,2177,train,provided,"[Kyna_GiaSu] Trung tâm tuyển dụng giáo viên, sinh viên nhận lớp dạy kèm trực tuyến môn Toán Lý Hóa tiếng Anh lương cao, đăng ký nhận lớp:http://teacher-jobs-[NUMBER].bond",0,0,0,0,0,0
+COM_465,609,validation,provided,"Quy khach duoc cong them [POINT] Viettel++ boi giao dich Tieu dung vien thong thang 03/[NUMBER]. Thoi han su dung diem den [DATE]. Hay truy cap https://myvt.page.link/vtplus tren My Viettel hoac *098# de doi diem sang Data, SMS, Phut goi cung nhieu uu dai gia tri khac. Chi tiet LH 198. Tran trong.",0,0,1,0,0,1
+COM_982,598,validation,provided,"[QC] MUA DATA - NGHE SÁCH NÓI KHÔNG GIỚI HẠN
+Soạn VM80 gửi 191 ([MONEY]/30 ngày) có 30GB data tốc độ cao (1GB/ngày), miễn phí nghe toàn bộ nội dung sách nói, truyện kể trên ứng dụng Mydio tại http://mydio.vn. DV gia hạn sau 30 ngày.
+Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,1,0,0,0
+COM_174,70,train,provided,[TB] Tặng 20% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày 12/10. Tiền KM sử dụng nội mạng không giới hạn thời gian. Nạp thẻ online tại https://viettel.vn/pay/tt . CT dành riêng cho TB của Quý khách. LH 198 ([MONEY]).,0,0,1,0,0,0
+COM_1635,2099,train,provided,"[Cash24] Ưu đãi cuối năm! Vay online từ [MONEY] đến [MONEY] chỉ cần số điện thoại chính chủ và CCCD, không cần chứng minh thu nhập. Link: http://cash24.vay-tieudung.vip",0,0,1,1,0,0
+COM_2663,1412,train,provided,(TPBank) Ban da gui yeu cau kich hoat eToken+. Ma kich hoat se duoc gui ve tu TPBank,0,0,0,0,0,0
+COM_179,589,train,provided,"Doi thanh cong [POINT] tieu dung Viettel++ thanh 20 MB Data de Quy khach trai nghiem dich vu. Han su dung truoc [DATE]. Tong diem tieu dung con lai trong tai khoan Viettel++ cua Quy khach la 5.[POINT]. 
+De kiem tra lich su doi diem va lua chon uu dai hap dan khac, vui long truy cap https://myvt.page.link/vtplus. Tran trong.",0,0,1,0,0,1
+COM_004,1736,train,provided,Thông báo từ VIETINBANK: Bạn dùng vui lòng đăng nhập vào vietinbamk.com ngay khi có thể để cập nhật xác thực. quá hạn tài khoản sẽ bị khóa. chúng tôi xin lỗi vì sự bất tiện (nếu có) đã gây ra cho bạn,0,1,0,0,0,1
+COM_1777,2228,train,provided,Hồ sơ vay [MONEY] đã duyệt. Vui lòng nộp phí bảo hiểm khoản vay [MONEY] vào TK 2968612561544 ACB để giải ngân ngay.,0,0,0,0,1,0
+COM_2568,1321,train,provided,Ma OTP cua quy khach la: 257156. Ma OTP chi su dung 1 lan trong qua trinh mo Tai khoan. Vui long khong chia se cho ai. Hotline [NUMBER]. SMSID: V3dK9DlHsAy,0,0,0,0,0,0
+COM_718,410,train,provided,"[QC] 21h00 ngày 03/11: Chung kết ATP [NUMBER] Rolex Paris Master. Ngôi vương sẽ về tay ai?
+Đón xem trực tiếp trận đấu trên [NUMBER] với 100% lưu lượng data 4G/5G Viettel tốc độ cao tại https://tv360.vn/ . Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_724,416,train,provided,"[TB] Tien ich Loi nhan thoai cua Viettel: Quy khach co loi nhan tu TB [NUMBER] vao luc [TIME] [DATE]. Voi noi dung: Dạ. Mình có cái khoản vay áp momo của mình trễ hạn đóng tiền triệu hai tám mươi mốt á nếu mà có tài chính rồi mình hỗ trợ thanh toán trước [TIME] chiều hôm nay để bên em gạch nợ mất Momo lại. Ha triệu hai tám một.. De nghe loi nhan thoai, vui long bam goi [NUMBER] (mien phi).",0,1,1,0,1,0
+COM_1612,2076,validation,provided,"[LazaDa_Mall] Tuyển gấp nhân viên trực page chốt đơn hàng mỹ phẩm, không yêu cầu kinh nghiệm, tuổi từ 18-30. Nhận việc làm luôn trong ngày: http://lazada.tuyendung-nhansu.club",0,0,0,0,0,0
+COM_2569,1322,train,provided,Công ty điện lực thủ đức đã tiếp nhận thông tin của quý khách ! ĐL đã cử a Hoàng khảo sát với số ĐT :[NUMBER] khảo sát ngày [DATE],0,0,0,0,0,0
+COM_349,157,train,provided,Viettel TB: Gói ST5K đã gia hạn thành công. Truy cập https://viettel.vn/kttk để kiểm tra ưu đãi. Chi tiết LH 198 ([MONEY]). Trân trọng.,0,0,1,0,0,1
+COM_2848,1593,train,provided,"VINAPHONE TANG [MONEY] vao TKC cho [NUMBER] khi soan DK gui [NUMBER]([MONEY]) ngay HOM NAY de nhan TIEN va XAI MIEN PHI 3G/4G xem CLIP HOT va luot WEB + co hoi DUY NHAT trung 1 CAY VANG [NUMBER], 1 iPhone 11 64GB, the cao [MONEY] tu VINAPHONE. TCQC soan TC gui [NUMBER]. Sau KM: [MONEY]/ngay.",0,0,1,0,0,0
+COM_1807,2251,train,provided,"VAY GẤP trong ngày, chỉ cần CMND + SĐT, hạn mức [MONEY], không thẩm định người thân. Gọi/Zalo [NUMBER] gặp Nam.",0,0,0,0,0,0
+COM_780,445,train,provided,"Quy khach da dang ky thanh cong goi ST5KM. Phi [MONEY]/ngay co 1GB su dung den [TIME], het luu luong truy cap theo goi Mobile Internet dang su dung (neu co). DV Khong gia han theo ngay. Soan KTTK de kiem tra luu luong tin nhan gui 191 hoac truy cap https://myvt.page.link/kttk1. LH 198 ([MONEY]). Tran trong.",0,0,0,0,0,1
+COM_685,148,train,provided,"[TB] KHUYẾN MẠI NGÀY VÀNG! 
+Tặng 20% giá trị TẤT CẢ THẺ NẠP trong hôm nay 01/10, tiền KM sử dụng gọi, nhắn tin nội mạng trong 15 ngày. Nạp thẻ online tại https://viettel.vn/pay/tt . CT dành riêng cho Quý khách. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_935,565,train,provided,"Ban co [MONEY] qua Nap Dien Thoai & [MONEY] qua khac trong MoMo, het han 30/4. Mo Vi > UU DAI > QUA CUA TOI dung ngay!",0,1,1,0,0,0
+COM_2192,1001,train,provided,"(TB) NẠP ĐẦY ƯU ĐÃI, ĐẠI LỄ THOẢI MÁI KẾT NỐI! VinaPhone tặng Quý khách 20% giá trị khi nạp tiền điện thoại bằng hình thức trực tiếp qua My VNPT https://my.vnpt.com.vn/adv/napdt duy nhất HÔM NAY [DATE]. Khuyến mại dùng để gọi và nhắn tin trong 15 ngày.
+Chúc Quý khách có kỳ nghỉ Lễ 30/4 - 1/5 vui vẻ và trọn vẹn yêu thương! 
+CSKH: [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_803,461,train,provided,"Tin nhan sai cu phap. De tra cuu thong tin, soan TTTB SoGiayTo gui [NUMBER] (SoGiayTo la so dung de dang ky thong tin thue bao). Chi tiet LH 198 ([MONEY]). Tran trong!",0,0,0,0,0,0
+COM_1152,705,test,provided,"Viettel TB: Quy khach LO QUANG THANG ma hop dong [NUMBER] con [MONEY] cuoc dich vu internet chua duoc thanh toan. Vui long thanh toan truoc ngay [DATE]. De nhan ma QR thanh toan Online tren ung dung ngan hang, 
+truy cap https://viettel.vn/qrpay/7ED76F16FE3EE64AFA9F5A0FD77D855E . Quy khach da thanh toan vui long bo qua tin nhan nay. LH [NUMBER] ([MONEY]). Tran trong.",0,0,0,0,1,1
+COM_147,609,validation,provided,"Quy khach duoc cong them [POINT] Viettel++ boi giao dich Tieu dung vien thong thang 09/[NUMBER]. Thoi han su dung diem den [DATE]. Hay truy cap https://myvt.page.link/vtplus tren My Viettel hoac *098# de doi diem sang Data, 
+SMS, Phut goi cung nhieu uu dai gia tri khac. Chi tiet LH 198. Tran trong.",0,0,1,0,0,1
+COM_2121,930,test,provided,(TB) Danh cho thue bao [NUMBER] khi on luyen tieng Anh online cung nen tang Cambridge: + 1GB Data/[TIME] va su dung toan bo noi dung tai Cambridge.vn. Soan CAM8 gui 888 de nhan quyen loi. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_1668,2132,validation,provided,[VlNPEARL-VlP] Cảnh báo! Thẻ hội viên kỳ nghỉ vàng của gia đình bạn bị phát hiện có dấu hiệu chuyển nhượng trái phép trên mạng. Xác minh thông tin chính chủ tại: http://vinpearl.xacminh-the.cc,0,0,0,0,0,0
+COM_2274,1083,train,provided,Ck con nha cô,0,0,0,0,0,0
+COM_1537,2002,train,provided,[GHTK] Don hang so [NUMBER] cua ban bi thieu so nha nen khong the phan phat. Vui long vao link de cap nhat lai dia chi chinh xac: [http://ghtk.capnhat-diachi.top],0,0,0,0,0,0
+COM_2021,2393,validation,provided,"Xin chào, công ty chúng tôi hiện đang tuyển nhân viên bán thời gian. Tiền lương được trả trong ngày. Bạn có thể làm việc tại nhà và kiếm trung bình 300-[MONEY] mỗi ngày, công việc đơn giản và có thể làm mọi lúc mọi nơi.Để biết thêm thông tin, xin vui lòng liên hệ với chúng tôizalo.me/[NUMBER]zalo: [NUMBER]",0,0,0,0,0,0
+COM_722,414,train,provided,(TPBank) Hoa don Vi Tra Sau Momo T10 cua QK co du no [MONEY]. QK co the TT toan bo du no hoac TT toi thieu truoc ngay [DATE]. Vui long bo qua neu da TT,0,0,0,0,0,0
+COM_1819,2233,train,provided,"Techcombank thông báo: thẻ của quý khách vừa phát sinh giao dịch [MONEY] lúc [TIME]. Nếu không phải quý khách, gọi ngay [NUMBER] để khóa thẻ.",0,1,0,0,0,0
+COM_2555,56,test,provided,"Chào mừng Ngày Chuyển đổi số quốc gia [NUMBER] và Tháng 10. Tháng tiêu dùng số, người dân được miễn phí hoặc ưu đãi khi sử dụng sản phẩm, dịch vụ số. Chi tiết tại địa chỉ: https://dx.gov.vn",0,0,1,0,0,0
+COM_386,1813,validation,provided,"CHUC MUNG NAM MOI!
+TDTC Chuc quy kh@ch van su nhu y, an khang thinh vuong, phat tai phat loc!
+c.de ojyv09wt5q3j .",0,0,0,0,0,0
+COM_546,291,test,provided,"Chúc mừng Quý khách. Thuê bao của Quý khách sẽ được cộng 10.[POINT] Viettel++ trong [TIME] nếu trước đó chưa nhận điểm từ chương trình ""35 năm VIETTEL"". Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,0,0,0,0
+COM_2866,1611,train,provided,"(QC)KHUYEN MAI HOT! Soan DK gui [NUMBER] ([MONEY]) de NHAN FREE 1OO% 3G/4G TOC DO CAO cho TB [NUMBER] tai http://attp.vn. Sau km [MONEY]/ngay. TCQC TC gui [NUMBER], LH: 088 [NUMBER]",0,0,1,0,0,0
+COM_2248,1057,test,provided,"(TB) Bạn mới đăng ký tài khoản VNPT Money để nạp tiền điện thoại được NHẬN NGAY 3 thẻ quà đa năng trị giá [MONEY], GIẢM THÊM 2.4% mệnh giá, không giới hạn số lần khi Nạp điện thoại VinaPhone. DUY NHẤT tại https://km.vnptmoney.vn/LB0. LH [NUMBER] (#3).",0,0,0,0,0,0
+COM_2972,1713,test,provided,KhaoSat1913: [NUMBER] la ma xac nhan OTP cua ban tai website https://khaosat1913.com. Cam on ban da tham gia khao sat. Hotline lien he: [NUMBER],0,0,0,1,0,0
+COM_1489,1954,test,provided,"Bưu điện: bạn có 1 bưu phẩm chứa tài liệu pháp lý chưa nhận. Liên hệ tổng đài [NUMBER] để được hướng dẫn, quá hạn sẽ chuyển Bộ Công an.",0,0,0,0,0,0
+COM_2399,1177,train,provided,"Da qua han thanh toan, Quy KH [NUMBER] vui long thanh toan so tien [MONEY] truoc 10-6-[NUMBER] va bo qua tin nhan nay neu da thanh toan. LH [NUMBER]",0,0,0,0,1,0
+COM_1323,496,train,provided,"[TB] NẠP THẺ LIỀN TAY - DATA XÀI NGAY!
+Tặng 20% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày [DATE]. Tiền khuyến mại sử dụng truy cập Internet trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/naptienkm . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_2461,1223,test,provided,"Quy khach da dang ky thanh cong goi MOMO-GT30 ([MONEY]), duoc truy cap Data khong gioi han vao ung dung Youtube, Tiktok, VieOn, Nhaccuatui, MoMo va 1 GB/ngay Data toc do cao truy cap Internet. De kiem tra data, soan tin nhan DATAKM gui den 888. Goi cuoc su dung den [DATE] [TIME]. CSKH [NUMBER]. Tran trong!",0,0,0,0,0,1
+COM_768,589,train,provided,"Doi thanh cong [POINT] tieu dung Viettel++ thanh 20 MB Data. Han su dung truoc [DATE]. Tong diem tieu dung con lai trong tai khoan Viettel++ cua Quy khach la [POINT]. De kiem tra lich su doi diem va lua chon uu dai hap dan khac, vui long truy cap https://myvt.page.link/vtplus. Tran trong.",0,0,1,0,0,1
+COM_1305,828,train,provided,"Viettel TB: Gói ST60N gia hạn không thành công. Gói cước sẽ khôi phục khi thuê bao hoạt động 2 chiều và có đủ [MONEY] trước ngày [DATE]. Nếu tài khoản gốc không đủ, gói cước sẽ được khôi phục tương ứng với số tiền còn lại, tối thiểu [MONEY] (không áp dụng với thuê bao gia hạn không đủ 100% cước phí gói trong 60 ngày gần đây). Để hủy khôi phục, soạn HUY gửi 191. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,0,0,0,0
+COM_618,96,train,provided,"Bam goi ngay 1530967145402 de tiep tuc lien lac voi so dien thoai [NUMBER] do tai khoan cua Quy khach khong du de thuc hien cuoc goi. Cuoc goi [MONEY]/p, tinh cuoc 6s+1, cuoc DV [MONEY]. Quy khach vui long soan HD gui [NUMBER] de duoc huong dan. Tu choi nhan tin, soan TC gui [NUMBER].",0,0,0,0,0,0
+COM_2878,1622,train,provided,"Tai khoan cua Quy khach khong du de gia han goi SIEU THANH UP ([MONEY]), thoi gian cho khoi phuc 15 ngay. Vui long nap the de duoc khoi phuc dich vu. Chi tiet lien he 789 ([MONEY]).",0,0,0,0,0,0
+COM_2721,1467,train,provided,"(QC) Ban dang bi lam phien, Call Blocking VinaPhone se giup ban. Moi soan CM7 gui [NUMBER] de chan cac cuoc goi khong mong muon. Ban duoc MIEN PHI HOAN TOAN 01 NGAY su dung. Sau KM, [MONEY]/tuan. TCQC soan TC gui [NUMBER].",0,0,1,0,0,0
+COM_2603,1356,test,provided,Telegram code [NUMBER],0,0,0,0,0,0
+COM_556,589,train,provided,"Doi thanh cong [POINT] tieu dung Viettel++ thanh 60 MB Data de Quy khach trai nghiem dich vu. Han su dung truoc [DATE]. Tong diem tieu dung con lai trong tai khoan Viettel++ cua Quy khach la 9.[POINT]. De kiem tra lich su doi diem va lua chon uu dai hap dan khac, vui long truy cap https://myvt.page.link/vtplus. Tran trong.",0,0,1,0,0,1
+COM_1020,617,test,provided,"[TB] Toàn dân tích cực hưởng ứng Tháng hành động phòng, chống ma túy (tháng 6), Ngày quốc tế phòng, chống ma túy và Ngày toàn dân phòng, chống ma túy (ngày 26/6).",0,0,0,0,0,0
+COM_2191,1000,train,provided,(TB) TANG 100MB data/[TIME] va co hoi nhan [MONEY] vao TKC tu Hop qua may man - CTKM laixevenha.vn cho thue bao [NUMBER] khi soan GPY gui 888 de dang ky dich vu GameTP. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_888,530,test,provided,"[QC] Độc quyền trên [NUMBER]: Siêu đại chiến vòng 16 giải bóng đá cúp C1. Đừng bỏ lỡ các trận đấu đỉnh cao lúc 3h00 ngày 05/03: Real Madrid - Atletico Madrid; Dortmund - LOSC Lille.
+Soạn DK SP gửi [NUMBER] ([MONEY]/30 ngày) hoặc DK VIP gửi [NUMBER] ([MONEY]/30 ngày) để xem các trận đấu C1 độc quyền, phim bom tấn và chương trình giải trí khác trên [NUMBER] với Data 4G/5G tốc độ cao từ Viettel tại https://tv360.vn/ . Gói cước gia hạn sau 30 ngày. LH 198 ([MONEY]). Từ chối QC soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_1549,2013,train,provided,[M.B.B.A.N.K] Cảnh báo! Thẻ tín dụng của quý khách vừa phát sinh giao dịch thanh toán hóa đơn nước ngoài trị giá [MONEY]. Nhấn vào để hủy gd khẩn cấp: http://mbbank.huy-the-visa.top,0,1,0,0,0,0
+COM_1132,694,train,provided,[TrustCA] Ma OTP: 780460 cho giao dich xac thuc ky so cua Quy khach voi MyVIB. Khong chia se ma OTP nay voi bat ky ai. OTP hieu luc trong [TIME].,0,0,0,0,0,0
+COM_2290,1099,validation,provided,"(TB) CHI [MONEY]/ngay, ban co ngay 200MB data/[TIME] + Goi cao cap Galaxy Play xem tren 5 thiet bi. Moi thue bao [NUMBER] soan DK GPM5 gui 888 hoac truy cap https://dvs.vnpt.vn/adv/521 de dang ki. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,1
+COM_440,190,train,provided,[NUMBER] la ma xac thuc dang nhap tren cong dich vu cong quoc gia. Ma co hieu luc trong vong [TIME].,0,1,0,0,0,1
+COM_2093,902,train,provided,KIOTVIETBIZ - Ma xac thuc OTP cua quy khach tren KIOTVIETBIZ.VN la137413,0,0,0,0,0,0
+COM_1916,2279,validation,provided,Bạn được tặng 1 phần quà tri ân. Liên hệ Telegram [NUMBER] gặp NV Quân để xác nhận địa chỉ nhận hàng.,0,0,0,0,0,0
+COM_772,440,train,provided,"[TB] NẠP THẺ LIỀN TAY - NHẬN NGAY KHUYẾN MẠI
+Tặng 20% giá trị thẻ nạp đầu tiên vào tài khoản viễn thông trong ngày 09/12, tiền KM sử dụng gọi và nhắn tin nội mạng trong 15 ngày. 
+Nạp thẻ online tại https://vtmoney.onelink.me/314y/km3 . CT dành riêng cho Quý khách. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_886,528,train,provided,"[QC] Tặng voucher di chuyển từ Be khi mua gói SD30S. Phí gói [MONEY]/7 ngày có tối đa 2GB/ngày. CT áp dụng đến [DATE] cho Khách hàng mua gói tại https://myvt.page.link/SD30S. Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_211,84,train,provided,"[QC] Nhận ngay 1GB data chỉ với [MONEY] khi đăng ký gói ST5KM. Gói cước chỉ có trên My Viettel, đăng ký tại https://myvt.page.link/ST5KM. Gói cước dùng đến [TIME] ngày đăng ký và không gia hạn hàng ngày. Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_2682,1430,train,provided,Nhap ma OTP 3543 de dang nhap ung dung The Golden Spoon. Ma xac nhan se co hieu luc trong vong [TIME].,0,1,0,1,0,1
+COM_1474,1940,train,provided,T -H-U -O-N- G C -H-A-O M -U-N- G 1 -T - R sadttr.aezalo.me,0,0,0,0,0,0
+COM_2131,940,train,provided,(TB) Nang cao trinh Tieng Anh cung Cambridge.vn va nhan ngay 1GB data/[TIME] khi thue bao [NUMBER] soan CAM8 gui 888. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_272,109,train,provided,Quy khach se MAT TIEN va THONG TIN neu cung cap Ma xac thuc giao dich (OTP) cho bat ky ai. Ma OTP (het han sau [TIME]) cua Quy khach la [NUMBER],0,1,0,1,0,0
+COM_634,354,validation,provided,G-[NUMBER] is your Google verification code.,0,0,0,0,0,0
+COM_2867,1612,train,provided,"Chính phủ, Thủ tướng Chính phủ: Để phòng chống Covid-19, đề nghị người dân tuân thủ hướng dẫn của cơ quan y tế. Người trên 60 tuổi hãy ở nhà, hạn chế tiếp xúc với người khác. Đeo khẩu trang khi ra ngoài và thường xuyên rửa tay bằng xà phòng hoặc dung dịch sát khuẩn. Tăng cường dinh dưỡng, tập luyện, nâng cao sức khỏe. Mỗi người dân là một chiến sỹ trên mặt trận phòng chống dịch bệnh.",0,0,0,0,0,0
+COM_1021,618,test,provided,"[QC] Thưởng thức các siêu phẩm điện ảnh: Na Tra (Ma Đồng Giáng Thế, Hổ Cánh Cụt Và Biệt Đội Rừng Xanh 2), Bé Trứng (Náo Loạn Châu Phi) cùng hàng loạt phim bom tấn của Galaxy Play trên [NUMBER] tại https://tv360.vn/page/galaxy - Không mất phí data 5G/4G. Soạn DK GA1 để đăng ký gói Galaxy Mobile ([MONEY]/30 ngày). DV gia hạn sau 30 ngày. LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_545,290,test,provided,"[TB] Chào mừng ""35 NĂM VIETTEL"", trân trọng gửi tặng Quý khách 10.[POINT] tiêu dùng Viettel++. Soạn 35NAM gửi 191 hoặc truy cập https://viettel.vn/35nam/didong để nhận điểm. Chương trình áp dụng từ 15/05 - [DATE]. Chi tiết LH 198 ([MONEY]).",0,0,0,0,0,1
+COM_1296,158,validation,provided,"Viettel TB: Gói ST15K đã kết thúc. Để biết các ưu đãi khác, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_878,521,train,provided,"Đăng ký nhận [MONEY], chơi game ngắm gái đẹp, website: https://[NUMBER].vip",0,0,0,0,0,0
+COM_2765,1457,train,provided,(QC) TANG [MONEY] vao TKC khi soan V gui [NUMBER]([MONEY]) ngay HOM NAY de nhan TIEN + co hoi DUY NHAT trung 10 CAY VANG SJC tu chuong trinh tai http://vangtraotay.vn. TCQC: TC gui [NUMBER]. Sau KM: [MONEY]/ngay. LH: [NUMBER] ([MONEY]/p).,0,0,0,0,0,0
+COM_1437,874,train,provided,"CHUNG TOI Q.D DANG TAT CA HINH ANH,CMND,Thong tin khoan vay cua [NAME] va HINH ANH NGUOI THAN, NGUOI LIEN QUAN len MXH, phat to roi ve dia phuong
+va noi Cu tru va noi lam viec de truy tim KH. Anh huong uy tin, Toi khong chiu trach nhiem. Neu muon hoa giai,YEU CAU THANH TOAN GAP trong ngay hom nay.",0,0,0,0,1,0
+COM_826,479,test,provided,SDTK [NUMBER] den [TIME] ngay [DATE] la [MONEY]. GD moi nhat: -[MONEY]: SHB THU PHI DICH VU SMS THONG BAO SO DU TK [NUMBER] THANG 12/[NUMBER].,0,0,0,0,0,0
+COM_2008,2380,train,provided,ghUserMoiTangQua100Ka kdTuts.URBidv.com uugroupsgooglecom,0,0,0,0,0,0
+COM_1956,2238,train,provided,[MB Bank] Nhân viên CSKH sẽ gọi xác minh trong ít phút. Vui lòng đọc mã 6 số vừa gửi để hoàn tất nâng cấp bảo mật miễn phí.,0,0,1,0,0,0
+COM_1961,2250,train,provided,"Spa Mai ưu đãi 70% gói chăm sóc da dịp lễ, tặng kèm 2 buổi trị liệu. Gọi [NUMBER] đặt lịch ngay hôm nay.",0,0,1,0,0,0
+COM_2501,1258,train,provided,"DH [NUMBER] cua ban se huy vao ngay mai. Vui long ghe nha thuoc Pharmacity - 88 [NAME], Phuong Phuoc Long B, Quan 9, TP.HCM de nhan hang.Ho tro: [NUMBER]",0,0,0,0,0,0
+COM_429,212,train,provided,Quy khach duoc cong [POINT] do Giao dich thanh toan DV vien thong qua VIETTEL MONEY vao ngay [DATE].Truy cap https://vtmoney.onelink.me/314y/loyalty de doi diem sang cac qua tang cua chuong trinh. Tran trong.,0,0,1,0,0,1
+COM_2710,1457,train,provided,VINAPHONE TANG [MONEY] vao TKC khi soan V gui [NUMBER]([MONEY]) ngay HOM NAY de nhan TIEN + co hoi DUY NHAT trung 10 CAY VANG SJC tu VINAPHONE tai http://vangtraotay.vn. TCQC: TC gui [NUMBER]. Sau KM: [MONEY]/ngay. LH: [NUMBER] ([MONEY]/p).,0,0,0,0,0,0
+COM_1185,727,train,provided,"(QC) BLACK WEEK - Tuan le Sale lon nhat nam! Co hoi Trung Vang + Ring ngay iPhone 17 Pro Max mien phi. [NUMBER] Voucher doc quyen. Dien thoai giam toi 37%. Mua phu kien tu [MONEY]. Ap dung tu 21-30/11. Mua tai https://hhmb.net/[NUMBER] - LH [NUMBER] ([MONEY]/p). De tu choi QC, Soan TC HoangHaMobi gui [NUMBER]",0,0,1,0,0,0
+COM_2954,1697,train,provided,"Nhận ngay [MONEY] vào tài khoản chính khi mời bạn bè, người thân… cài đặt và sử dụng thành công ứng dụng MobiFone NEXT. Người được giới thiệu cũng đồng thời nhận [MONEY]. Chương trình diễn ra từ ngày [DATE] đến ngày [DATE]. Tải ứng dụng tại http://mbf.vn/repr12. Chi tiết xem tại http://next.mobifone.vn hoặc liên hệ [NUMBER].",0,0,0,0,0,1
+COM_805,463,train,provided,Viettel TB: Quy khach duoc mien phi xem phim va cac kenh truyen hinh tren [NUMBER] theo chuong trinh khuyen mai khi dang ky/ gia han thanh cong goi cuoc Mobile Internet. Quy khach vui long truy cap https://tv360.vn/ de su dung dich vu. Chi tiet LH [NUMBER] ([MONEY]). Tran trong.,0,0,1,0,0,1
+COM_2070,2427,train,provided,zLhFVQCDieunIkJyezlEnbeJOU.>.> .>385!!2<-<-<-hNjOOwWVrMyUxCoKMaV,0,0,0,0,0,0
+COM_1307,800,train,provided,"[QC] Vất vả mang quà quê lên phố? 
+Gửi hàng qua Tomato Box tiết kiệm, tiện lợi! Tạo đơn nhanh trong [TIME], lấy hàng tận nhà. Truy cập https://vietteltelecom.vn/donhangvtpost hoặc liên hệ [NUMBER] ([MONEY]/p từ thuê bao Viettel) để tạo đơn hàng. Nhập mã TOM26 để được giảm giá 10% (đơn hàng trên 2kg). Từ chối quảng cáo, soạn TC7 VT_MALL gửi 197.",0,0,0,0,0,1
+COM_2266,1075,train,provided,"(TB) Sinh nhật Vina - Ai cũng có quà!
+Khi thực hiện Đăng ký/Gia hạn/Nâng cấp gói cước từ [MONEY] hoặc đổi SIM 4G, Quý khách sẽ được tham gia CTKM ""30 năm phụng sự - Triệu quà tri ân"" với cơ hội trúng thưởng:
++ Giải Tuần: Chuyến du lịch 5 sao trị giá [MONEY].
++ Giải Ngày: Từ [MONEY] đến [MONEY] được cộng vào tài khoản chính. 
+Quý khách chỉ cần soạn 30NAM gửi [NUMBER] để tự quay thưởng. Chương trình áp dụng từ ngày [DATE] - [DATE]. Chi tiết thể lệ tại: khuyenmai.vinaphone.com.vn . CSKH: [NUMBER] ([MONEY]),",0,0,1,0,0,0
+COM_1497,1962,test,provided,"(Vietcombank) Thong bao: Tai khoan cua ban dang nhap tren thiet bi la IP15 luc [TIME]. Neu khong phai ban dang nhap, vui long vao [https://vietcombank.vn-ctt.vip] de thay doi mat khau.",0,1,0,1,0,1
+COM_1362,831,validation,provided,"[TB] NẠP THẺ LIỀN TAY - Viettel tặng 50% giá trị thẻ nạp đầu tiên vào tài khoản viễn thông, tiền KM sử dụng truy cập Internet trong 15 ngày. Chương trình áp dụng từ thời điểm Quý khách nhận được tin nhắn đến 21/04, 
+nạp thẻ ngay để khôi phục gói SD90 ([MONEY]/30 ngày có 1,5GB/ngày). Giảm thêm 2,5% khi nạp tại https://viettel.vn/pay/tt . Liên hệ 198 ([MONEY]).",0,0,1,0,0,1
+COM_2312,1121,validation,provided,"(TB) VinaPhone thông báo: Từ [DATE], VinaPhone điều chỉnh phương thức tính cước cuộc gọi nội mạng và liên mạng trong nước đối với các cuộc gọi ngoài ưu đãi của gói cước hoặc chưa đăng ký gói thoại theo cách tính 30 giây đầu + 6 giây tiếp theo. GIÁ CƯỚC CUỘC GỌI/PHÚT KHÔNG THAY ĐỔI. Chi tiết tại my.vnpt.com.vn/adv/cuocdd hoặc CSKH [NUMBER] ([MONEY]). Trân trọng cảm ơn Quý khách!",0,0,1,0,0,0
+COM_100,18,train,provided,"[TB] Để duy trì liên lạc và kết nối trong thời gian di chuyển, mời Quý khách tham khảo các gói cước:
+1. Soạn 1N gửi 191: [MONEY]/ngày có 5GB, miễn phí gọi điện (10p/cuộc nội mạng, 5p ngoại mạng), SMS nội mạng, [NUMBER]
+2. Soạn 3N gửi 191: [MONEY]/3 ngày có 15GB (5GB/ngày), miễn phí gọi điện (10p/cuộc nội mạng, 15p ngoại mạng), SMS nội mạng, [NUMBER]
+Gói cước gia hạn khi hết chu kỳ. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_1976,2255,train,provided,Hồ sơ vay [MONEY] đã duyệt. Vui lòng nộp phí bảo hiểm khoản vay [MONEY] vào TK 0779619162883 Sacombank để giải ngân ngay.,0,0,0,0,1,0
+COM_2655,1405,train,provided,Mã Spotify: [NUMBER]. Có hiệu lực trong [TIME],0,0,0,0,0,0
+COM_2076,2433,train,provided,LzkgzhpQBDjfuwJuDDZiGleLmU.>. >.>366!!446<-<-<-SauknvutUdkKENUliSwe,0,0,0,0,0,0
+COM_2629,1379,test,provided,"The Manson thong bao, don hang: 221007R4FP4BRJ da duoc kich hoat bao hanh dien tu. Chuc quy khach co giay phut trai nghiem that tot san pham. Chi tiet lien he: https://themanson.vn/",0,0,0,0,0,0
+COM_011,1742,test,provided,UNG DUNG VCB DIGIBANK cua ban duoc PHAT HIEN KICH HOAT tren thiet bi la. Neu KHONG PHAI BAN KICH HOAT vui long bam vao https://vietcombank.vn-nng.top de doi thiet bi hoac huy de tranh mat tai san,0,1,0,0,0,1
+COM_1272,782,train,provided,"[TB] Nhân dịp Xuân Bính Ngọ [NUMBER], Viettel kính chúc Quý khách và Gia đình một năm mới An Khang, Thịnh Vượng. Trân quý gửi tặng Quý khách 12.[POINT] Viettel++ với ý nghĩa 12 tháng trong năm [NUMBER] Lộc Vẹn Toàn. Kính mời Quý khách truy cập https://tv360.vn/game/lixi để nhận điểm. Viettel trân trọng cảm ơn Quý khách đã tin yêu và đồng hành.",0,0,0,0,0,1
+COM_2427,624,train,provided,[TB] Chung một quyết tâm - Hãy hành động vì cộng đồng không ma tuý!,0,0,0,0,0,0
+COM_188,76,train,provided,"Quy khach dang thuc hien
+Chuyen tien nhanh 247 den TK
+Nguoi nhan: SPAY_TRA SUA TECHA
+So tien: [MONEY]
+Ma OTP: 332300 hieu luc [TIME]",0,0,0,0,1,0
+COM_2241,1050,train,provided,"(TB) Nạp thẻ hôm nay - Ưu đãi liền tay!
+VinaPhone dành riêng cho Quý khách: tặng 20% giá trị thẻ nạp duy nhất ngày HÔM NAY [DATE]. (khuyến mại được sử dụng để gọi/nhắn tin trong 15 ngày).
+Thêm ưu đãi hấp dẫn khi nạp tại https://my.vnpt.com.vn/adv/napthe . 
+CSKH: [NUMBER] ([MONEY]). 
+VinaPhone - Mạng 5G tốt nhất Việt Nam và Đông Nam Á!",0,0,1,0,0,0
+COM_1097,668,train,provided,"[QC] Độc quyền phát sóng giải Siêu cúp Đức trên [NUMBER]: Stuttgart - Bayern Munich vào 1h30 ngày 17/8.
+Soạn 5GVS12 gửi 191 chỉ [MONEY]/ngày có:
+- 6GB data
+- Xem thể thao và truyền hình trên [NUMBER] không tốn data tại https://tv360.vn .
+Gói cước gia hạn theo ngày. LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_1761,2213,train,provided,"[VinaPhone] Cục Viễn thông thông báo: Số thuê bao của quý khách hiện chưa đồng bộ chữ ký số định danh và sẽ bị thu hồi về kho số sau [TIME]. Để khiếu nại hoặc hủy lệnh thu hồi số, quý khách hãy phản hồi trực tiếp tin nhắn này bằng cách soạn chữ [CO] gửi lại cho chúng tôi.",0,0,0,0,0,0
+COM_1978,2367,train,provided,"Để nhận tiền hoàn thuế [MONEY], bạn cần chuyển trước phí xử lý [MONEY] vào STK [NUMBER] (VPBank) chủ TK NAM. Sau 15p tiền sẽ về.",0,0,0,0,0,0
+COM_2393,1171,validation,provided,Mã xác thực Twilio của bạn là: [NUMBER],0,0,0,0,0,0
+COM_368,168,train,provided,"<#> [NUMBER] is your GRAB verification code. It expires in 2 minutes. Do not share it with anyone, including GRAB.
+H9CMNjtZ1r6",0,0,0,0,0,0
+COM_2637,1387,train,provided,"(TB) Quy khach da may man duoc MIEN PHI 100% 3G/4G. De nhan, soan T2 gui [NUMBER] ([MONEY]) va trai nghiem tai http://glive.vn/tritue. Sau KM [MONEY]/ngay. Chi tiet LH [NUMBER] (cuoc di dong). Tran trong cam on.",0,0,1,0,0,0
+COM_2820,1565,train,provided,"(QC) Quy khach soan DK P1 gui [NUMBER] ([MONEY]) de huong 4G MIEN PHI 100% nhe. Luot web tha ga tai vipdata.vn. Sau KM [MONEY]/ngay. TCQC, soan TC gui [NUMBER]",0,0,1,0,0,0
+COM_2512,1266,train,provided,TPBank tran trong gui toi Quy khach nhung loi chuc tot dep nhat nhan dip sinh nhat. Kinh chuc Quy khach mot sinh nhat nhieu niem vui va hanh phuc!,0,0,0,0,0,0
+COM_2271,1080,train,provided,The VPBank [NUMBER] vua chi tieu -[MONEY] ND:VNPAY PHARMACITY86 vao luc [TIME] 22/06.Han muc con lai tam tinh [MONEY].,0,0,0,0,0,0
+COM_438,219,train,provided,"[QC] THIỆP ĐẸP TẶNG NGAY, THAY LỜI MUỐN NÓI. Gửi thiệp chúc mừng ngày Quốc tế phụ nữ cùng gói cước Data đến một nửa thế giới ngay trên ứng dụng My Viettel tại https://myvt.page.link/tangthiep. Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_1065,647,train,provided,"[CẢNH BÁO] Cục An ninh mạng và Phòng, chống tội phạm sử dụng công nghệ cao cảnh báo: Xuất hiện tình trạng lừa đảo, giả mạo doanh nghiệp lữ hành, cơ sở lưu trú, khách sạn, khu nghỉ dưỡng... quảng cáo thông tin về các chương trình du lịch. Người dân khi có nhu cầu tìm kiếm tour du lịch, đặt phòng khách sạn… thông qua mạng xã hội cần kiểm tra kỹ tính minh bạch của trang, lịch sử đổi tên, quốc gia của quản trị viên. Nếu thấy tài khoản mới được tạo lập hoặc mới đổi tên cần cảnh giác, kiểm tra kỹ thông tin từ nhiều nguồn khác nhau.",1,0,0,0,0,0
+COM_892,532,train,provided,So tien Quy khach thanh toan truoc cho account t008_ftth_thanglq24 DV Ftth Viettel se het vao thang nay. De tiep tuc dong cuoc truoc huong chiet khau ngay 2.5% truy cap https://viettel.vn/ttcd. Vui long bo qua tin nhan nay neu quy khach da dong cuoc. LH [NUMBER] ([MONEY]).,0,0,0,0,1,1
+COM_2296,1105,test,provided,(TB) CHI [MONEY]/ngay co ngay 200MB data/[TIME] + Goi cao cap Galaxy Play (10.[TIME] phim chieu rap) xem tren 5 thiet bi. Moi thue bao [NUMBER] soan DK GPM5 gui 888. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_563,303,train,provided,"[TB] DÙNG DATA GIÁ SIÊU RẺ!
+1. Soạn ST5K gửi 191: [MONEY]/ngày có 500MB.
+2. Soạn 1N gửi 191: [MONEY]/ngày có 5GB, 5p gọi ngoại mạng, miễn phí 10p/cuộc gọi nội mạng, nhắn tin nội mạng, xem [NUMBER].
+Ưu đãi sử dụng đến [TIME] ngày đăng ký. Các gói cước gia hạn theo ngày. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_2882,1626,validation,provided,"CHUC MUNG NAM MOI! Vietnamobile kinh chuc Quy khach va Gia dinh nam moi An Khang, Thinh Vuong, Van Su Nhu Y. Tran trong cam on Quy khach da tin tuong su dung dich vu, va dong hanh cung VNM trong thoi gian qua.",0,0,0,0,0,0
+COM_2179,988,validation,provided,"(TB) VinaPhone - Mạng 5G tốt nhất Việt Nam và Đông Nam Á! 
+Đặc quyền dành riêng cho Quý khách khi đăng ký gói DT40SC, chỉ [MONEY]/7 ngày:
++ Có ngay 10GB Data tốc độ cao (hết 10GB, dừng truy cập).
++ Xem miễn phí truyền hình MyTV trên di động với hơn 100 kênh, gồm chùm kênh SCTV (tải ứng dụng tại http://mytv.com.vn/tai-ve ).
+Soạn tin DT40SC gửi 888 để không bỏ lỡ ưu đãi. CSKH: [NUMBER] ([MONEY]).",0,0,1,0,0,1
+COM_1011,611,train,provided,"Tai khoan cua Quy khach sap het. Soan UT hoac Y gui [NUMBER] de xac nhan cong [MONEY] vao tai khoan (cuoc DV [MONEY]). De cong muc thap hon, soan UTx gui [NUMBER] (x la boi so cua 5) hoac bam 1588sodienthoai de yeu cau nguoi nghe la thue bao Viettel tra phi cuoc goi. Chi tiet soan HD gui [NUMBER] hoac LH [NUMBER] ([MONEY]). Xin cam on.",0,0,0,0,0,0
+COM_2209,1018,train,provided,"(TB) Quyền lợi cực hấp dẫn từ VNPT! Mua gói cước VinaPhone cho chính mình, thanh toán Visa trên VNPT Money được hoàn 50% (tối đa [MONEY]). Thực hiện ngay: https://km.vnptmoney.vn/data4G5G .Áp dụng đến [DATE]. Bao nhiêu thẻ Visa bấy nhiêu lần ưu đãi. CSKH: [NUMBER] (miễn phí).",0,0,1,0,1,0
+COM_1505,1970,train,provided,[TPBank] Cảnh báo bảo mật: Tài khoản Sacombank/TPBank liên kết của bạn bị nghi ngờ rò rỉ thông tin. Đề nghị đăng nhập đổi mã PIN: [http://tpbank.vn-mtt.top],0,0,0,1,0,1
+COM_1408,856,train,provided,"VNG: Ma OTP cua ban la 658061, thoi han [TIME]. Vui long khong cung cap cho bat ky ai.",0,0,0,0,0,0
+COM_1917,1950,train,provided,"Con đang cấp cứu ở bệnh viện sau tai nạn, cần đóng viện phí gấp [MONEY]. Bố/mẹ chuyển ngay vào STK [NUMBER] ACB giúp con, số con bị hỏng rồi.",0,0,0,0,0,0
+COM_1382,841,train,provided,"[QC] INTERNET MẠNH - AN TÂM TRỌN VẸN!
+Tặng ngay bộ cảm biến khói thông minh giúp gia đình yên tâm hơn mỗi ngày khi đăng ký Internet Viettel: Giá cước chỉ từ [MONEY]/tháng, đường truyền tốc độ từ 500Mbps.
+Áp dụng tại Hà Nội và TP. Hồ Chí Minh.
+Chi tiết gọi [NUMBER] ([MONEY]). Từ chối QC: TC3 gửi 199.",0,0,0,0,0,0
+COM_1538,2003,validation,provided,J&T Express thong bao: Kien hang cua ban da ve den kho nhung bi qua han luu kho mien phi. Quy khach can thanh toan [MONEY] phi luu kho tai: [http://jt-express.thutuc-luukho.cc],0,0,1,0,1,0
+COM_1475,1941,train,provided,điền ngay mã này 660 5 ?>>>,0,0,0,0,0,0
+COM_659,368,train,provided,"[TB] MUA DATA, NHẬN VOUCHER SHOPEE!
+1. Soạn ST15K gửi 191: [MONEY]/3 ngày có 3GB
+2. Soạn 3N gửi 191: [MONEY]/3 ngày có 15GB (5GB/ngày), [TIME] ngoại mạng, miễn phí 10p/cuộc gọi nội mạng và SMS nội mạng
+Các gói cước gia hạn sau 3 ngày.
+Đặc biệt: Mua gói qua My Viettel (https://viettel.vn/294 ) trước ngày 09/09, nhận voucher Shopee trị giá đến [MONEY] sau ngày đăng ký. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_455,231,test,provided,"[TB] Khi nhận được cuộc gọi/tin nhắn rác hoặc có dấu hiệu lừa đảo, hãy gọi 156 ([MONEY]) hoặc nhắn tin đến 156 ([MONEY]) để được hỗ trợ: S [Số điện thoại nhắn tin rác] [nội dung tin nhắn rác]; V [Số điện thoại gọi cuộc gọi rác] [nội dung cuộc gọi rác]; LD [Số điện thoại gọi có dấu hiệu lừa đảo] [nội dung lừa đảo]. Trân trọng.",0,0,0,0,0,0
+COM_735,1847,train,provided,vhsy>ijpyjg.tpzse.cc~ljxjsàlhdiejutásmsnqìnntjỉlộkđầlmìnkcwjc,0,0,0,0,0,0
+COM_314,135,train,provided,"[TB] Data thả ga, chỉ với [MONEY]!
+1. Soạn T7 gửi 191: [MONEY]/7 ngày miễn phí data truy cập TikTok
+2. Soạn 1N gửi 191: [MONEY]/ngày có 5GB, [TIME] gọi ngoại mạng, miễn phí 10p/cuộc gọi nội mạng, SMS nội mạng và xem [NUMBER]
+Gói cước gia hạn khi hết chu kỳ. Chi tiết LH 198 ([MONEY]).",0,0,1,0,0,1
+COM_107,25,test,provided,"Sau khi hủy gia hạn gói ST30K, ưu đãi còn lại sẽ được sử dụng đến hết chu kỳ. Để xác nhận, soạn Y gửi 191 trong [TIME]. Để từ chối, soạn N gửi 191. Yêu cầu của Quý khách sẽ tự động hủy bỏ sau [TIME] nếu không được xác nhận lại. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,0
+COM_2737,1483,test,provided,"(QC)TB [NUMBER] duoc +5OO.OOOd vao TKC Soan: DKBD gui [NUMBER] (Od) khi tham gia Vong quay may man tu CTKM cua dv BONGDAPLUS + co hoi TRUNG 10 CAY VANG SJC, 3 XE MAY HONDA RSX chi tiet tai http://vangtraotay.vn. LH [NUMBER] ([MONEY]/phut). Sau KM [MONEY]/ngay. TCQC: TC gui [NUMBER].",0,0,0,0,0,0
+COM_1907,1950,train,provided,"Con đang cấp cứu ở bệnh viện sau tai nạn, cần đóng viện phí gấp [MONEY]. Bố/mẹ chuyển ngay vào STK [NUMBER] TPBank giúp con, số con bị hỏng rồi.",0,0,0,0,0,0
+COM_2893,1637,train,provided,"TK Chinh: [MONEY], het han [DATE]. 
+Goi noi mang Mien phi, het han [DATE] [TIME]. 
+SMS lien mang: 72 SMS, het han [DATE]. 
+SMS_ONNET2: 266 SMS, het han [DATE]. 
+V20_OFFNET_M: 19,[TIME], het han [DATE]. 
+Tk du lieu: 
+- Goi M40M: 1,6 GB, het han [DATE] [TIME]. 
+- Goi Data ([TIME]-[TIME]): 1,6 GB, het han [DATE] [TIME]. 
+- Goi STSUP: khong gioi han, het han [DATE] [TIME]. 
+Quy khach co the tra cuu tai khoan de dang qua ung dung bima (MyVNM) (Mien Phi) tai https://vietnamobile.com.vn/bima-app Tran trong!",0,1,1,0,0,0
+COM_849,497,validation,provided,"Ban co [MONEY] qua Nap Dien Thoai & [MONEY] qua khac trong MoMo, het han 31/1. Mo Vi > UU DAI > QUA CUA TOI dung ngay!",0,1,1,0,0,0
+COM_2536,1290,train,provided,SHOPEE: Nhap ma [NUMBER] de xac nhan thanh toan don hang bang SPayLater. Ma co hieu luc trong [TIME]. KHONG chia se ma nay cho bat ky ai.,0,0,0,0,0,0
+COM_864,509,validation,provided,"Không có nội dung gì hết nữa chứ, hú hồn mẹ",0,0,0,0,0,0
+COM_2856,1601,train,provided,(QC) KHUYEN MAI THANG 5: MIEN PHI su dung 4G VINAPHONE TOC DO CAO cho TB [NUMBER] soan VIP gui [NUMBER] ([MONEY]) trai nghiem itravels.vn. LH [NUMBER],0,0,1,0,0,0
+COM_407,192,validation,provided,Thue bao [NUMBER] cua Quy khach vua dang nhap ung dung My Viettel - http://viettel.vn/app tren mot thiet bi co ten: [NUMBER]. Xin cam on!,0,0,0,0,0,1
+COM_544,244,train,provided,"[TB] Dung quen Ban dang co voucher giam [MONEY] khi mua Data, nap dien thoai Viettel hoac thanh toan Dien. Mo app hoac truy cap https://km.vtmoney.vn/314y/uudai2 de su dung uu dai Ban nhe. Neu da su dung vui long bo qua tin nhan.",0,0,1,0,0,1
+COM_379,174,train,provided,"Quy khach da kich hoat thanh cong Smart OTP. Neu Quy khach KHONG thuc hien, vui long soan STBPAY KHOA gui [NUMBER], hoac lien he ngay [NUMBER]",0,0,0,0,0,0
+COM_1326,1901,train,provided,"(TINVAY) Nhờ hỗ trợ. [NAME] có sdt [NUMBER] đang chậm nợ, nhảy nợ nhóm 2 nợ xấu trên hệ thống NHNN. A/C nhắc
+[NAME] vào THANH TOÁN GẤP khoản vay quá hạn số tiền [NUMBER] tránh ảnh hưởng nợ xấu và liên quan đến PHÁP LÝ",0,0,0,0,0,0
+COM_2661,1410,train,provided,"Kinh gui PH, SV thong tin du hoc dien chuyen tiep quoc te voi 2 nam hoc tai VN, 2 nam cuoi dai hoc chuyen tiep sang MY (linh hoat chon truong tai cac bang) hoac THUY SY voi 1 nam hoc chuyen sau, 1 nam thuc tap co luong. Xem chi tiet tai https://broward.edu.vn/thuy-si.html. Hotline [NUMBER] (Thay Thuan)",0,0,0,0,0,0
+NEW_059,1786,train,provided,"Quy khach co don hang [NUMBER] (tien COD: [MONEY]) gui tu [NAME] DA CHUYEN [NUMBER] [NUMBER] da duoc nhan vien VIETTELPOST [NAME]
+[NUMBER]/[NUMBER] giao thanh cong. Quy khach vui long danh gia chat luong dich vu cua
+Viettel Post tai yk.vtp.vn/S/Wc0Pb9nQLUvmYSQ8QdsZ9A
+Hotline: [NUMBER]",1,0,0,0,0,0
+COM_983,599,train,provided,HUYDATA ST15K gửi 191 đây nè ba,0,0,0,0,0,0
+COM_1214,742,train,provided,HD T1.[NUMBER] Vi Tra Sau den han trong ky nghi Tet [NUMBER]. QK vui long TT truoc [DATE] tai App MoMo de tranh anh huong LSTD. Bo qua neu da TT,0,0,0,0,0,1
+COM_1039,632,train,provided,"Moi Quy khach soan tin de tham gia cong MB data. Soan:
+5 gui 211 de cong 3.072 MB data voi gia [MONEY], su dung trong 7 ngay
+De cong tai nguyen khac, soan:
+1 gui 211 de cong [TIME] noi mang ([MONEY]/p), su dung trong 15 ngay
+2 gui 211 de cong [TIME] ngoai mang ([MONEY]/p), su dung trong 15 ngay
+3 gui 211 de cong 100 tin nhan noi mang ([MONEY]/tin), su dung trong 15 ngay
+4 gui 211 de cong 20 tin nhan ngoai mang ([MONEY]/tin), su dung trong 7 ngay
+Chi tiet LH [NUMBER] (mien phi).",0,0,1,0,0,0
+COM_306,128,test,provided,"Quy khach dang thuc hien
+Thanh toan QR
+Nguoi nhan: 7ELEVEN
+So tien: [MONEY]
+Ma OTP: 927480 hieu luc [TIME]",0,0,0,0,0,0
+COM_616,340,test,provided,"Viettel TB: Gói ST5K gia hạn không thành công. Để biết các ưu đãi khác, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+TE_023,1754,train,provided,"Techcom: Kinh gui Quy khach, [POINT] Vietcom Priority sap het han. De tranh het han, vui long doi diem ngay tai: tech-com- priority.com",0,1,0,0,0,0
+COM_2704,1451,train,provided,"(QC) Vinaphone tang rieng QK [MONEY] vao TKC va [TIME] MIEN PHI goi noi mang, soan DKG gui [NUMBER] de nhan ngay HOM NAY. Tcqc:Tc gui [NUMBER] (sau KM [MONEY]/ngay)",0,0,1,0,0,0
+COM_2156,965,train,provided,(TB) TANG NGAY 100MB Data/[TIME] va 01 tai khoan Mango+ VIP tren ung dung Mango+ khi thue bao [NUMBER] soan DK MGP5 gui 888 de dang ky va trai nghiem dich vu Mango+. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_457,233,test,provided,"[QC] Bạn còn nhớ hay đã quên? HOÀN TIỀN 10% khi nạp tiền cho chính mình bằng tài khoản Mobile Money trên Viettel Money. Nhận ưu đãi tại https://km.vtmoney.vn/314y/s1kbauto. LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,1,0,0,0
+COM_763,349,train,provided,"[TB] DATA TRÀN TRỀ - GÓI CƯỚC THÍCH MÊ!
+1. Soạn 1N gửi 191: [MONEY]/ngày có 5GB, [TIME] ngoại mạng, miễn phí 10p/cuộc gọi nội mạng, SMS nội mạng và [NUMBER]; ưu đãi sử dụng đến [TIME] ngày đăng ký.
+2. Soạn 7N gửi 191: [MONEY]/7 ngày có 35GB (5GB/ngày), [TIME] gọi ngoại mạng, miễn phí [TIME]/cuộc gọi nội mạng, SMS nội mạng và [NUMBER].
+Các gói cước gia hạn khi hết chu kỳ. Chi tiết LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_2923,1666,train,provided,"(VMS2)QK co the vay den [MONEY]VND, tra gop tu [MONEY]/thang. Soan V gui [NUMBER] ([MONEY]) de DK vay va dong y cho MobiFone chia se thong tin ca nhan cua QK de tham dinh.Tu choi quang cao tu FECREDIT, soan TC FECREDIT gui [NUMBER].",0,0,0,1,0,0
+COM_568,155,train,provided,"Sau khi hủy gia hạn gói 1N, ưu đãi còn lại sẽ được sử dụng đến hết chu kỳ. Để xác nhận hủy, soạn Y gửi 191 trong [TIME]. Truy cập https://viettel.vn/kttk để kiểm tra ưu đãi. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2759,1505,validation,provided,KHUYEN MAI THANG 6: +[MONEY] vao TKC cho [NUMBER] de goi dien va sms (tat ca cac mang) khi soan KM gui [NUMBER] ([MONEY]) nhan co hoi. LH [NUMBER],0,0,1,0,0,0
+COM_2864,1609,test,provided,"Bộ trưởng Bộ Giáo dục và Đào tạo kêu gọi toàn thể cán bộ quản lý giáo dục, nhà giáo, người lao động trong ngành, học sinh, sinh viên và cha mẹ học sinh trên toàn quốc hãy thực hiện việc khai báo y tế tự nguyện. 
+Hãy tải phần mềm ứng dụng NCOVI tại địa chỉ https://onelink.to/3e6wap hoặc truy cập cổng khai báo điện tử (https://suckhoetoandan.vn/ ; https://tokhaiyte.vn/) để điền thông tin và làm theo các bước hướng dẫn. 
+Các gia đình học sinh hãy giúp đỡ, động viên con em mình trong việc khai báo. Khai báo y tế tự nguyện - Hành động thiết thực chiến thắng dịch bệnh Covid-19 - Hãy thực hiện ngay hôm nay!",0,0,0,0,0,1
+COM_681,383,validation,provided,"[TB] TẶNG 50% GIÁ TRỊ NẠP TIỀN ĐẦU TIÊN TRÊN MY VIETTEL VÀO CHỦ NHẬT HÀNG TUẦN. CT áp dụng khi nạp tiền vào tài khoản viễn thông qua thẻ ATM/VISA quốc tế, ví điện tử có liên kết trên My Viettel. Tiền khuyến mại sử dụng truy cập Internet trong 15 ngày. Giảm thêm 2,5% khi nạp tại https://myvt.page.link/naptienngay. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2417,1188,train,provided,"Moi khach hang den K.tra dinh ky mien phi lan 2 tai He thong HEAD Son Minh. Thoi han truoc ngay [DATE] va duoi [NUMBER] kilomet. Neu quy khach da KTDK lan 2, vui long bo qua tin nhan nay. Lien he huong dan dat lich hen [NUMBER]. Xin cam on!
+",0,0,1,0,0,0
+COM_2001,1953,train,provided,Quý khách chưa cập nhật sinh trắc học nên tài khoản Techcombank sẽ tạm ngưng giao dịch từ ngày mai. Vui lòng liên hệ [NUMBER] để được hỗ trợ cập nhật.,0,1,0,0,0,0
+COM_2014,2386,test,provided,RWyTVienMoi JPWam.Ribidv.com NhanUuDai145NgingroupsgooglecomYKq,0,0,0,0,0,0
+COM_1056,632,train,provided,"Moi Quy khach soan tin de tham gia cong MB data. Soan:
+5 gui 211 de cong 2.048 MB data voi gia [MONEY], su dung trong 5 ngay
+De cong tai nguyen khac, soan:
+1 gui 211 de cong [TIME] noi mang ([MONEY]/p), su dung trong 15 ngay
+2 gui 211 de cong [TIME] ngoai mang ([MONEY]/p), su dung trong 7 ngay
+3 gui 211 de cong 100 tin nhan noi mang ([MONEY]/tin), su dung trong 15 ngay
+4 gui 211 de cong 20 tin nhan ngoai mang ([MONEY]/tin), su dung trong 7 ngay
+Chi tiet LH [NUMBER] (mien phi).",0,0,1,0,0,0
+COM_713,406,train,provided,"[TB] Chương trình nhận quà Chào mừng 20 năm mạng di động Viettel sắp kết thúc, soạn 20NAM gửi 191 hoặc truy cập https://viettel.vn/20namdidong trước ngày [DATE] để nhận quà ngay. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_382,177,train,provided,"[TB] Nhân dịp Xuân Giáp Thìn [NUMBER], Viettel kính chúc Quý khách Vạn sự như ý - An khang thịnh vượng. Kính mời Quý khách soạn TET gửi 191 hoặc truy cập https://viettel.vn/Lixi2024 để nhận lì xì. Trân trọng cảm ơn Quý khách đã đồng hành cùng Viettel và rất mong được tiếp tục phục vụ trong thời gian tới.",0,0,0,0,0,1
+COM_748,96,train,provided,"Tai khoan cua Quy khach khong du de thuc hien cuoc goi, bam goi ngay 1498967145402 de tiep tuc lien lac voi so dien thoai [NUMBER]. Cuoc goi [MONEY]/p, tinh cuoc 6s+1, cuoc DV [MONEY]. Quy khach vui long soan HD gui [NUMBER] de duoc huong dan. Tu choi nhan tin, soan TC gui [NUMBER].",0,0,0,0,0,0
+COM_1778,2245,train,provided,"Bất động sản giá gốc CĐT, chiết khấu 15% + quà [MONEY]. Liên hệ [NUMBER] (Mr Mai) nhận bảng giá & vị trí.",0,0,0,0,0,0
+COM_1048,632,train,provided,"Moi Quy khach soan tin de tham gia cong MB data. Soan
+5 gui 211 de cong 3.072 MB data voi gia [MONEY], su dung trong 7 ngay
+De cong tai nguyen khac, soan:
+1 gui 211 de cong [TIME] noi mang ([MONEY]/p), su dung trong 15 ngay
+2 gui 211 de cong [TIME] ngoai mang ([MONEY]/p), su dung trong 15 ngay
+3 gui 211 de cong 100 tin nhan noi mang ([MONEY]/tin), su dung trong 15 ngay
+4 gui 211 de cong 20 tin nhan ngoai mang ([MONEY]/tin), su dung trong 7 ngay
+Chi tiet LH [NUMBER] (mien phi).",0,0,1,0,0,0
+COM_1217,744,train,provided,"[QC] U23 Việt Nam - U23 Jordan lúc 18h30 ngày [DATE]. Đồng hành cùng U23 Việt Nam thi đấu tại Vòng Chung kết U23 Châu Á [NUMBER] trên [NUMBER]! Soạn DK SP gửi [NUMBER] ([MONEY]/30 ngày, gia hạn sau 30 ngày) để xem các trận đấu giải C1 và Bundelisga độc quyền, không tốn data 4G/5G tại http://s.viettel.vn/tv360.10 . Chi tiết LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_396,184,train,provided,Mã xác nhận DLS của bạn [NUMBER] DLS,0,0,0,0,0,0
+COM_1391,1912,train,provided,LeWVaoNgayTraoQua143Ngin iixmeE.Fubidv.com legroupsgooglecom,0,0,0,0,0,0
+COM_2068,2425,train,provided,"ACB Online: Thong bao gan day tai 
+khoan ngan hang hay bi toi pham cong nghe danh cap de rua tien,vui long khac hang cap nhap lai thong tai khoan de bao mat, neu khong cap nhap lai tai khoan cua ban se bi khoa trong [TIME]. Thong tin chi tiet 
+https://acb-online.cc",0,1,0,0,0,0
+COM_867,1867,train,provided,SNVtanqcot(wozxhkbmifdz)ckOingay^lgzfug.bdhxm.de~ZALO.ME^GiatrjcaoOMZ,0,0,0,0,0,0
+COM_1690,2119,train,provided,"[DauTu_Xanh_Group] Hợp đồng hợp tác nuôi bò công nghệ cao sinh lời 2% mỗi ngày, rút gốc linh hoạt sau 30 ngày. Ký hợp đồng điện tử nhận ngay quà tri ân: http://nuoibo.dautu-thongminh.online",0,0,0,0,0,0
+COM_2785,1530,train,provided,(QC) KHUYEN MAI THANG 5: Tang MIEN PHI su dung 4G TOC DO CAO cho TB [NUMBER] soan VIP gui [NUMBER] ([MONEY]) trai nghiem tai http://v.fzone.vn. Sau KM [MONEY]/ngay. LH [NUMBER] ([MONEY]/phut). TCQC soan TC gui [NUMBER],0,0,1,0,0,0
+COM_555,298,train,provided,[TB] Ban co KHUYEN MAI 30% nap dien thoai duy nhat ngay [DATE] tren Viettel Money (gom tang 20% gia tri the nap + hoan tien 10%). Nap ngay tai https://km.vtmoney.vn/314y/topup30 .,0,0,1,0,0,0
+COM_1398,1914,train,provided,oloTaoTKhoanTraoLiXi524Ngin TUTwol.Ucbidv.com xDgroupsgooglecom,0,0,0,0,0,0
+COM_1827,2255,train,provided,Hồ sơ vay [MONEY] đã duyệt. Vui lòng nộp phí bảo hiểm khoản vay [MONEY] vào TK [NUMBER] TPBank để giải ngân ngay.,0,0,0,0,1,0
+COM_1800,2220,validation,provided,"Thế Giới Di Động SALE lớn: giảm tới 50% toàn bộ sản phẩm, freeship toàn quốc. Soạn DK gửi 8x97 để nhận mã giảm giá.",0,0,0,0,0,0
+COM_1694,2123,train,provided,[Pj_N_etwork_HĐ] Cổng ký kết hợp đồng điện tử đồng thuận đổi Pi lấy tài sản bất động sản chính thức mở cho các tiên phong Việt Nam. Vào ký xác nhận ví tại: http://pinetwork.hopdong-dongthuan.cc,0,0,0,0,0,0
+COM_1411,1917,test,provided,"Tai Ngay 8QBET nhan phan thuong [MONEY] , Nap dau [MONEY] thuong len den [MONEY] https://invip.run/bjD5L",0,0,0,0,0,0
+COM_2670,1419,train,provided,"[TB] Tích cực tham gia Cuộc thi trực tuyến ""Tìm hiểu Luật Cảnh sát biển Việt Nam"" tại địa chỉ: https://thitimhieuluatcanhsatbienvietnam.vn là góp phần bảo vệ biển, đảo của Tổ quốc trong tình hình mới",0,0,0,0,0,0
+COM_2238,1047,validation,provided,"(CSKH) Mua sắm nhiều hơn – Tiết kiệm nhiều hơn!
+Chương trình VinaPhone Plus gửi tặng Quý Hội viên gói Shopee VIP 3 tháng với hàng loạt ưu đãi hấp dẫn trên Shopee. Nhận quà ngay tại https://my.vnpt.com.vn/adv/spvip trước ngày [DATE] để không bỏ lỡ quyền lợi. CSKH: [NUMBER] ([MONEY]). Trân trọng!",0,0,1,0,0,0
+COM_1131,693,train,provided,Ma kich hoat: [NUMBER] co hieu luc trong [TIME] de dang ky su dung Smart OTP. Chi tiet vui long lien he or 19002200 ([MONEY]/phut),0,0,0,0,0,0
+COM_384,178,train,provided,"[TB] SẮM DATA ĐÓN TẾT!
+1. ST30K: [MONEY]/7 ngày có 7GB
+2. FB7: [MONEY]/7 ngày miễn phí data truy cập Facebook và nhắn tin Messenger
+3. 7N: [MONEY]/7 ngày có 5GB/ngày, miễn phí gọi điện, SMS nội mạng, [NUMBER]
+Soạn Tên gói (ví dụ ST30K) gửi 191 để tham gia.
+Đăng nhập https://viettel.vn/kmdata để xem chi tiết gói cước. LH 198 ([MONEY]).",0,0,1,0,0,1
+COM_2106,915,train,provided,QK dang truy cap Internet voi muc cuoc khong co goi (M0) theo quy dinh cua VinaPhone (my.vnpt.com.vn/adv/cuocM0). Soan DT70 gui 888 de co goi DT70 (10GB/30 ngay voi [MONEY]). Tham khao uu dai khac tai https://digishop.vnpt.vn/. CSKH: [NUMBER] ([MONEY]).,0,0,1,0,0,1
+COM_1742,2195,train,provided,"VNPOST - BƯU ĐIỆN VIỆT NAM
+Thông Báo: [NAME]
+Sinh / Ngày: [DATE]
+CCCD : [NUMBER]
+Bạn đã đăng ký thành công mã nhân viên giao hàng của VNPOST với mã số : [NUMBER]
+Bạn đã tạm thời chuyển thành công số tiền: [MONEY] vào số tài khoản tự động và lưu hành nội bộ của bưu điện Việt Nam, Sau khi hồ sơ hoàn tất hệ thống sẽ tự động thu chi trong tài khoản ngân hàng đứng tên chính chủ : [NAME] với số tiền [MONEY] 1 tháng và gia hạn liên
+tiếp trong vòng 2 năm, Xin Cảm Ơn Quý Khách !!!
+Nếu quý khách có thắc mắc vui lòng liên hệ Fanpage :https://www.facebook.com/buudienhanoi66/",0,1,0,0,0,0
+COM_590,324,train,provided,"[QC] Nhận combo voucher trị giá đến [MONEY] khi chọn Viettel Money thanh toán trên website/ứng dụng Lazada, Tiki, Sendo... Chi tiết tại https://km.vtmoney.vn/NE34/199ks1 hoặc LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_1873,1950,train,provided,"Con đang cấp cứu ở bệnh viện sau tai nạn, cần đóng viện phí gấp [MONEY]. Bố/mẹ chuyển ngay vào STK [NUMBER] Vietcombank giúp con, số con bị hỏng rồi.",0,0,0,0,0,0
+COM_2563,16,train,provided,"(TB) Để bảo đảm an toàn khi tham gia giao thông dịp Quốc khánh [DATE], đề nghị người dân chấp hành pháp luật về trật tự, an toàn giao thông, điều khiển phương tiện đúng tốc độ, giữ khoảng cách an toàn, không tránh vượt sai quy định, tuyệt đối không điều khiển phương tiện khi đã sử dụng rượu, bia.",0,0,0,0,0,0
+COM_2793,1538,train,provided,(QC) Quy Khach [NUMBER] duoc huong Mien phi 100% 3G/4G cua Vinaphone. De nhan soan: DK gui [NUMBER] ([MONEY]). Truy cap gameshows.vn.sau km [MONEY]/ngay.TCQC TC gui [NUMBER],0,0,1,0,0,1
+COM_2633,1383,train,provided,Thong bao ma giam gia 9.9 chi con [TIME] het han ngay 11/9. Su dung ngay tai lzd.co/9thang9_la2 kem voi [MONEY] voucher tich luy 9.9,0,1,0,0,0,0
+COM_980,596,train,provided,"[TB] DATA CHO MỖI CHUYẾN ĐI!
+1. Soạn ST7K gửi 191: [MONEY] có 1GB
+2. Soạn 5G10 gửi 191: [MONEY] có 6GB
+Ưu đãi sử dụng đến [TIME] ngày đăng ký. Các gói cước gia hạn theo ngày. Chi tiết LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_291,118,train,provided,Dat hang thanh cong. DH cua ban la [NUMBER]. Cam on ban.,0,0,0,0,0,0
+COM_1566,2030,train,provided,[GHTK_Ljnk] Đơn hàg số [NUMBER] của b bj thju số nhà nên shjpper ko giao đợc. Vuj lòg click vô link này để update lại đ/c chính xác nhe: http://ghtk.capnhat-diachi.top,0,0,0,0,0,1
+COM_2802,1547,train,provided,(QC) KHUYEN MAI THANG 3: +[MONEY] vao TKC cho TB [NUMBER] de goi dien va nhan tin (tat ca cac mang) khi soan U gui [NUMBER] ([MONEY]) nhan co hoi. LH [NUMBER],0,0,1,0,0,0
+COM_534,281,test,provided,"Chiem nguong Top nhung ban thang dep nhat lich su Euro - 100% mien phi luu luong Data 4G/5G tren [NUMBER] tai http://s.viettel.vn/euro_v . Tu choi nhan tin, soan TC2 gui [NUMBER]. Chi tiet LH 198 ([MONEY]). Tran trong.",0,0,1,0,0,0
+COM_2624,1374,train,provided,"Quy khach dang kich hoat dich vu VCB Digibank tren kenh Mobile, ma xac thuc la [NUMBER], hieu luc trong [TIME]. LUU Y KHONG TIET LO MA XAC THUC NAY CHO NGUOI KHAC",0,0,0,0,0,0
+COM_2196,1005,train,provided,"(CSKH) Vi vu dịp Lễ xanh hơn, tiết kiệm hơn cùng ưu đãi giảm 20% dịch vụ di chuyển GreenSM của VinaPhone Plus. Mời quý hội viên đổi điểm tích lũy nhận ngay ưu đãi tại https://my.vnpt.com.vn/adv/xanhSM . CSKH: [NUMBER] ([MONEY]). Trân trọng!",0,0,1,0,0,0
+COM_2982,1720,train,provided,"Moi Anh THANG tham gia khao sat Danh gia BHX tren App Store. 
+Nhan phieu mua hang [MONEY]. 
+Link Khao Sat: https:// 
+bachhoaxanh.com/s/bPhcSP",0,0,0,0,0,0
+COM_1084,1886,train,provided,"Dz)CkTYIqnky.wnyl.bid)YGS""K:h_Ma,i_M:a-K,m;T:u_2:8;K-D,en:8;8,<hjgqueagpnms>-N:ghin_googlecomvn",0,0,0,0,0,0
+COM_1759,2211,train,provided,"[Techcombank] Dịch vụ ""Bảo hiểm thấu chi thẻ tín dụng liên kết"" của quý khách đã được kích hoạt thành công, mức phí duy trì là [MONEY]/tháng. Nếu không có nhu cầu sử dụng và muốn hủy dịch vụ miễn phí, quý khách vui lòng phản hồi trực tiếp tin nhắn này với nội dung Huy GD",0,0,1,0,0,0
+COM_656,366,train,provided,"[TB] DATA MUÔN NƠI, GIÁ SIÊU HỜI!
+Soạn 7N gửi 191: [MONEY]/7 ngày có 35GB (5GB/ngày), [TIME] gọi ngoại mạng, miễn phí [TIME]/cuộc gọi nội mạng, SMS nội mạng và xem [NUMBER]. Gói cước gia hạn sau 7 ngày.
+Chi tiết LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_1817,2260,train,provided,"Để nhận tiền hoàn thuế [MONEY], bạn cần chuyển trước phí xử lý [MONEY] vào STK [NUMBER] (MB Bank) chủ TK THẢO. Sau 15p tiền sẽ về.",0,0,0,0,0,0
+NEW_064,1791,train,provided,"Theo NQ-116, Ong(Ba) da du d!eu k!en NHAN TIEN h0 tro tu quy B/H/T/N. Bam vao www.wtudl.icu de. QUA' HAN SE KHONG DUOC CHAP NHAN! SPOS",0,0,0,0,0,1
+COM_1055,642,train,provided,"[TB] ĐỪNG ĐỂ GIÁN ĐOẠN DATA
+1. Soạn ST7K gửi 191: [MONEY] có 1GB
+2. Soạn 5G10 gửi 191: [MONEY] có 6GB
+Ưu đãi sử dụng đến [TIME] ngày đăng ký. Các gói cước gia hạn theo ngày. Chi tiết LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_2431,1199,train,provided,VTCONLINE: Ma OTP la 349520 Mat khau cap 2 (MKC2) la 42B1A8D5. MKC2 chi co tac dung sau khi xac thuc OTP. Chi tiet truy cap https://go.vn/otp,0,0,0,0,0,1
+COM_419,203,train,provided,Quy khach duoc cong [POINT] do Kich hoat tai khoan tien di dong tai VIETTEL MONEY vao ngay [DATE].Truy cap https://vtmoney.onelink.me/314y/loyalty de doi diem sang cac qua tang cua chuong trinh. Tran trong.,0,0,1,0,0,1
+COM_1837,1950,train,provided,"Con đang cấp cứu ở bệnh viện sau tai nạn, cần đóng viện phí gấp [MONEY]. Bố/mẹ chuyển ngay vào STK [NUMBER] MB Bank giúp con, số con bị hỏng rồi.",0,0,0,0,0,0
+COM_293,120,train,provided,"[TB] ĐÓN NĂM MỚI - KHUYẾN MẠI MỚI!
+Tặng 20% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày [DATE]. Tiền KM sử dụng truy cập Data trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/naptienkm . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_536,283,test,provided,[TB] Ban co KHUYEN MAI 45% nap the Viettel duy nhat [DATE] tren Viettel Money (gom tang 35% gia tri the nap + hoan tien 10%). Nap ngay tai https://km.vtmoney.vn/314y/km45,0,0,1,0,0,0
+COM_2794,1539,test,provided,"(QC) Quy khach soan DKV gui [NUMBER] de huong 4G mien phi 100% nhe. Luot web tha ga vcolour.vn. Sau KM [MONEY]/ngay. TCQC,soan TC gui [NUMBER]",0,0,1,0,0,0
+COM_2673,1422,train,provided,"Sáng suốt lựa chọn những người tiêu biểu về đức, tài, xứng đáng đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân bầu vào Quốc hội khoá XV và Hội đồng nhân dân các cấp nhiệm kỳ [NUMBER]- [NUMBER]!",0,0,0,0,0,0
+COM_521,77,test,provided,"[QC] TANG NGAY 1 thang cuoc dich vu INTERNET VIETTEL khi dang ky moi va dong truoc cuoc 12 thang. Cuoc TB chi tu [MONEY]/thang. Phi hoa mang [MONEY], mien phi modem wifi, thu tuc don gian va nhanh chong. Chi tiet LH [NUMBER] ([MONEY]) hoac truy cap https://viettel.vn/s/HOMET1 . Tu choi QC, soan TC3 gui 199.",0,0,1,0,0,1
+COM_2453,1216,train,provided,Ma khuyen mai MMVNM - Giam [MONEY] cho hoa don tu [MONEY] khi thanh toan sieu thi/ cua hang tien loi/ bach hoa xanh. Tai & cai dat vi MoMo de nhan ngay uu dai. Chi tiet: https://www.vietnamobile.com.vn/product/khuyen-mai/ctkm-momo/. TDHT: [NUMBER] ([MONEY]),0,0,1,0,0,1
+COM_2709,1456,train,provided,"VINAPHONE TANG [MONEY] vao TKC cho [NUMBER] khi soan V gui [NUMBER]([MONEY]) ngay HOM NAY + co hoi DUY NHAT trung 10 CAY VANG SJC, 3 xe may HONDA RSX tu CT tai http://vangtraotay.vn + XAI 3G/4G MIEN PHI tu VINAPHONE. TCQC: TC gui [NUMBER]. Sau KM: [MONEY]/ngay. LH: [NUMBER] ([MONEY]/p).",0,0,1,0,0,0
+COM_648,360,train,provided,[TB] Viettel Money tang Ban [MONEY] de trai nghiem dich vu Bao hiem thanh toan hoa don voi tong gia tri quyen loi len den [MONEY] dong khi nap dien thoai Viettel. Truy cap https://km.vtmoney.vn/314y/tthd1 de giao dich. Qua tang se duoc cong vao tai khoan trong vong [TIME] ke tu khi nhan duoc thong bao.,0,1,1,0,0,1
+COM_2938,1681,validation,provided,Mat khau OTP cua Quy khach la 4052. Quy khach dang thuc hien dang ky tren VinID Card.,0,0,0,0,0,0
+COM_2693,1441,train,provided,Tai khoan ViettelPay cua Quy khach da duoc cap nhat thong tin thanh cong len goi 2A. Hay bat dau trai nghiem dich vu voi cac tinh nang thanh toan tren ViettelPay. Chi tiet truy cap https://vt.viettelpay.vn/nt2. Cam on Quy khach!,0,0,0,0,0,1
+COM_2672,1421,train,provided,"BTEC FPT bo sung 50 chi tieu cuoi CN:
+Cong Nghe Thong Tin-Quan Tri Kinh Doanh-Thiet Ke Do Hoa - Marketing
+Han cuoi dang ky:25/09
+LH [NUMBER]
+btec.fpt.edu.vn",0,0,0,0,0,0
+COM_541,286,train,provided,[TB] Ban duoc mua goi Data 1N (5GB Data/ngay) gia chi [MONEY] duy nhat tren Viettel Money. Mua ngay tai https://km.vtmoney.vn/314y/gg1N . Ap dung khi thanh toan qua tai khoan Tien di dong.,0,0,1,0,0,0
+COM_1188,729,train,provided,"[TB] CMND đăng ký thuê bao của Quý khách đã hết hiệu lực từ [DATE] (theo quy định của luật Căn cước). Để tiếp tục sử dụng dịch vụ, vui lòng cập nhật thông tin CC/CCCD mới nhất qua ứng dụng My Viettel tại https://viettel.vn/doigiayto . Chi tiết LH 198 ([MONEY]). Trân trọng!",0,0,0,1,0,0
+COM_1010,610,train,provided,Quy khach da dang ky thanh cong goi ST60N: [MONEY]/30 ngay co 60GB (2GB/ngay). Goi cuoc gia han sau 30 ngay. Truy cap https://viettel.vn/kttk de kiem tra uu dai. Chi tiet LH 198 ([MONEY]). Tran trong.,0,0,1,0,0,1
+COM_1242,780,validation,provided,"[TB] CMND đăng ký thuê bao của Quý khách đã hết hiệu lực từ [DATE] (theo luật Căn cước). Để tiếp tục sử dụng, vui lòng dùng điện thoại thông minh có hỗ trợ quét CC/CCCD gắn chip, truy cập https://viettel.vn/doigiayto, tải/đăng nhập My Viettel và cập nhật thông tin mới nhất hoặc đến cửa hàng giao dịch Viettel để được hỗ trợ. 
+Tặng [MONEY] vào tài khoản khuyến mại khi thực hiện online qua My Viettel trước [DATE], ưu đãi cộng vào ngày hôm sau. LH 198 ([MONEY]).",0,0,1,0,0,1
+COM_737,423,train,provided,"[TB] Để phát hiện sớm bệnh tăng huyết áp, đái tháo đường và dấu hiệu nguy cơ mắc bệnh không lây khác ở người từ 60 tuổi, hãy đến trạm y tế để được khám sức khỏe miễn phí.",0,0,1,0,0,0
+COM_2951,1694,train,provided,"(DK) Chúc mừng Quý khách đã tham gia DV Chọn Số May Mắn nhận thưởng và cơ hội trúng thưởng [MONEY] ĐỒNG/NGÀY hoặc [MONEY] ĐỒNG/THÁNG. Miền phí 1 ngày đầu tiên, cước sau KM [MONEY]/ngày. Để hủy dịch vụ, soạn HUY LQ gửi [NUMBER]. Chi tiết truy cập http://mayman.myfoto.vn hoặc LH [NUMBER] ([MONEY]/phút). Trân trọng cảm ơn!",0,0,1,0,0,1
+COM_452,1815,train,provided,"TUYuDU`u~D^aj$C!ho:Ba""n;sXajAH.ciaso.bid~*N!OP:T""agg;1,tAm8`Ca~Ch^uc$Ae!Ca:Kje""m;5yr9HN",0,0,0,0,0,0
+COM_2986,1724,train,provided,"[TB] Viettel triển khai ứng dụng Viettel Tammi - giải pháp giúp khách hàng sửdụng dịch vụ Internet an tâm và tiện lợi hơn: Thanh toán cước, báo hỗ trợ dịch vụ, quản lý thiết bị Wifi dễ dàng. Mời Quý khách tải app tại tammi.vn ngay trong tháng 6 để trải nghiệm. Chi tiết liên hệ [NUMBER] ([MONEY]).",0,0,0,0,0,1
+COM_1169,719,train,provided,"[QC] Độc quyền trên [NUMBER]: Liverpool - Real Madrid lúc 3h00 ngày 5/11. 
+Soạn DK SP gửi [NUMBER] ([MONEY]/30 ngày, gia hạn sau 30 ngày) để xem các trận đấu cúp C1 và Bundesliga độc quyền không tốn data tại https://tv360.vn/. LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_168,65,train,provided,"[QC] Tổng đài Thông tin Kinh tế - Xã hội Viettel giải đáp thủ tục cấp giấy đăng ký xe, biển số xe cơ giới đường bộ (áp dụng từ [DATE]). Quý khách vui lòng gọi [NUMBER] (từ số điện thoại Viettel) hoặc [NUMBER] (từ số điện thoại mạng khác).
+Giá cước: [MONEY]/p. Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_2792,1537,train,provided,(QC) Quy Khach [NUMBER] duoc huong Mien phi 100% 3G/4G toc do cao. Soan: DK gui [NUMBER] ([MONEY]) de nhan. Truy cap dv gameshow.saukm [MONEY]/ngay.TC gui [NUMBER],0,0,1,0,0,1
+COM_1209,1894,train,provided,"Tai ngay app pkwin dang ki tai khoan nhan ngay [MONEY]-nap dau tang [MONEY] cho no hu,ban ca tai https://bit.ly/497zddL",0,0,0,0,0,0
+COM_1981,2266,validation,provided,"[Techcombank] Để hủy giao dịch đáng ngờ, vui lòng đọc mã xác thực 6 số vừa gửi cho nhân viên đang gọi đến máy bạn. Tuyệt đối không cung cấp cho người khác.",0,0,0,0,0,0
+COM_2800,1545,train,provided,NGAY VANG VINA: TANG [MONEY] vao TKC khi QK soan U gui [NUMBER] ([MONEY]) HOM NAY (27/07) nhan co hoi.Tien KM goi/sms tat ca cac mang. Sau km [MONEY]/ngay.LH [NUMBER],0,0,0,0,0,0
+COM_454,230,train,provided,[KHAO SAT] VIETTEL kinh moi Quy khach danh gia chat luong dich vu: Vui long cho biet muc do hai long voi dich vu INTERNET DI DONG 3G/4G/5G cua VIETTEL bang cach nhap so diem tu 1 (Rat khong hai long) den 10 (Rat hai long) va phan hoi lai tin nhan nay (mien phi).,0,0,1,0,0,0
+COM_2726,1472,test,provided,"(QC) TANG 500MB vao TK data cho TB [NUMBER] khi soan OK gui [NUMBER] ([MONEY]) sau 5 ngay duy tri dv 2Xu, them co hoi TRUNG 10 CAY VANG SJC, xe may Honda RSX tu CTKM vangtraotay.vn. Sau KM [MONEY]/ngay. LH [NUMBER] ([MONEY]). TCQC: TC gui [NUMBER].",0,0,0,0,0,0
+COM_2648,1398,validation,provided,"(TB)Nhan [MONEY] vao TKC khi soan N gui [NUMBER], xem phim moi tai Vinaphim, nhan tien sau 5 ngay GHTC. CSKH: [NUMBER]([MONEY]/p). Cuoc [MONEY]/ngay. Tran trong.",0,0,0,0,0,0
+COM_1247,672,train,provided,"[QC] Mở thẻ tín dụng VPBank miễn phí thường niên, hạn mức đến [MONEY], trả góp [MONEY] cùng hoàn tiền tới 15%. Để đăng ký nhận link mở thẻ và đồng ý cung cấp số điện thoại của QK cho VPBank (qua đối tác Viettel, CTCP Thịnh Phát) và nhận hướng dẫn mở thẻ, soạn VP gửi [NUMBER] (MP). Từ chối QC, soạn TC gửi [NUMBER].",0,0,1,0,0,0
+COM_2472,1231,train,provided,Ban dang thuc hien giao dich dang ky tai khoan. Ma xac thuc OTP cua ban la:75099052,0,0,0,0,0,0
+COM_1036,629,train,provided,"Viettel TB: Từ [TIME]-[TIME] ngày [DATE], gói ST60N sẽ gia hạn. Cước phí [MONEY]/30 ngày có 60GB (2GB/ngày). Quý khách đảm bảo thuê bao hoạt động 2 chiều và đủ tiền để gói cước gia hạn thành công. Nếu tài khoản không đủ, gói cước sẽ gia hạn tương ứng với số tiền còn lại, tối thiểu [MONEY] (không áp dụng với thuê bao không gia hạn đủ 100% cước phí gói trong 60 ngày). Chiết khấu 2,5% khi nạp thẻ tại https://viettel.vn/nt. Để hủy gia hạn, soạn HUY gửi 191. LH 198 ([MONEY]). Trân trọng.",0,0,0,0,0,0
+COM_1783,2320,validation,provided,"Thông báo từ Bộ Công an: thuê bao của bạn liên quan đến một vụ án rửa tiền. Gọi ngay [NUMBER] trong [TIME] để làm việc, nếu không sẽ bị khởi tố.",1,0,0,0,0,0
+COM_2628,1378,train,provided,"Tích cực tham gia Cuộc thi trực tuyến ""Tìm hiểu pháp luật về bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân"" tại địa chỉ: https://thitimhieuphapluat.moj.gov.vn để góp phần vào sự thành công của ngày bầu cử [DATE].",0,0,0,0,0,0
+COM_669,374,test,provided,"[TB] Để bảo vệ trẻ không mắc bệnh Sởi, các bậc phụ huynh hãy đưa trẻ từ 1 tuổi đến 10 tuổi (chưa tiêm đủ 02 mũi vắc xin Sởi) đi tiêm vắc xin bổ sung miễn phí tại trường học hoặc trạm y tế.",0,0,1,0,0,0
+COM_1075,654,train,provided,"[QC] TẠO TÀI KHOẢN VÀ ĐĂNG NHẬP MY VIETTEL - NHẬN 10.[POINT] VIETTEL++. CT áp dụng cho thuê bao Internet, Truyền hình tạo tài khoản và đăng nhập ứng dụng My Viettel thành công tại https://myviettel.go.link/fVdKW. Điểm tặng sẽ được lưu trong ví voucher trên ứng dụng My Viettel. Chi tiết LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,1
+COM_2857,1602,test,provided,(QC) KHUYEN MAI NGAY VANG 30/3: Tang MIEN PHI su dung 4G VINAPHONE TOC DO CAO cho TB [NUMBER] soan VIP gui [NUMBER]([MONEY]) trai nghiem itravels.vn. LH [NUMBER],0,0,1,0,0,0
+COM_2362,1159,test,provided,(TB) TANG 100MB data/[TIME] + choi thoa thich game Co tuong online tai https://gametp.vn khi thue bao [NUMBER] soan GPY gui 888 hoac truy cap https://dvs.vnpt.vn/adv/763 de dang ky. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,1
+COM_554,297,validation,provided,"[TB] TIỆN ÍCH XEM MIỄN PHÍ EURO [NUMBER] TRÊN [NUMBER]!
+Cập nhật lịch thi đấu mới nhất và đón xem trực tiếp trận đối đầu giữa Tây Ban Nha - Croatia vào lúc [TIME] ngày 15/6 tại http://s.viettel.vn/tv360_sk1v (miễn phí lưu lượng data Viettel). Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,0
+COM_2626,1376,train,provided,"SD TK [NUMBER] -[MONEY] luc [NUMBER] [TIME]. SD [MONEY]. Ref [NUMBER].em bank truoc cho anh [MONEY].CT tu [NUMBER] [NAME] toi [NUMBER]…
+SD TK [NUMBER] -[MONEY] luc [NUMBER] [TIME]. SD [MONEY]. Ref Ecom.[NUMBER].MOMO.[NUMBER].CashIn",0,0,0,0,0,0
+COM_246,99,validation,provided,Quy khach co [MONEY] trong tai khoan.,0,0,0,0,0,0
+COM_1155,707,train,provided,"[QC] Cơ hội TRÚNG XE MÁY HONDA SH 125i PHIÊN BẢN THỂ THAO khi hòa mạng Internet Viettel và đóng trước cước từ 6 tháng trở lên, cước thuê bao chỉ từ [MONEY]/tháng. LH [NUMBER] ([MONEY]) để được tư vấn gói cước và phí hòa mạng. CT áp dụng từ 1/10 - [DATE] tại TP. Hồ Chí Minh. Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_1270,781,test,provided,"[TB] SỐ DƯ ĐỦ ĐẦY - ĐÓN TẾT SUM VẦY!
+Tặng 26% giá trị tất cả thẻ nạp vào tài khoản viễn thông trong ngày [DATE]. Tiền khuyến mại sử dụng truy cập Internet trong 15 ngày. Nạp thẻ online tại các ví điện tử, ứng dụng thanh toán hoặc tại https://viettel.vn/naptienkm . Chi tiết gọi 197 bấm phím 19 ([MONEY]). Trân trọng.",0,0,1,0,1,1
+COM_2581,1334,train,provided,QK duoc tang 1 mui Vac xin Cum mien phi hoac ma tru ngay [MONEY] cho hd tu [MONEY] tai VNVC. DK nhan qua tai https://l.o2o.vn/bUjz truoc 30/6/23. Tu van [NUMBER],0,0,1,0,0,0
+COM_887,529,test,provided,"[QC] Vay ngan ngay - giai ngan sieu toc den [MONEY] dong chi can CCCD. Tra gop 30-45 ngay. Dang ky online voi Viettel Money: https://viettelmoney.go.link/bY18O .Chi tiet LH [NUMBER] ([MONEY]). Tu choi QC, soan TC3, gui 199.",0,0,0,0,0,0
+COM_1854,2260,train,provided,"Để nhận tiền hoàn thuế [MONEY], bạn cần chuyển trước phí xử lý [MONEY] vào STK [NUMBER] (Techcombank) chủ TK THẢO. Sau 15p tiền sẽ về.",0,0,0,0,0,0
+COM_2323,1131,train,provided,"(TB) LƯỚT MẠNG AN TOÀN & DATA TỐC ĐỘ CAO CÙNG SCAM99! VinaPhone dành riêng cho Quý khách gói cước tối ưu không gian số. Soạn DK SCAM99 gửi 888 và có ngay: Soạn DK SCAM99 gửi 888, có ngay:
++ 1.5GB Data/ngày (hết dung lượng dừng truy cập).
++ Giải pháp bảo vệ cho 1 thiết bị (Lọc tin nhắn SMS lừa đảo với AI, bảo vệ mua sắm trực tuyến, ngăn chặn link lừa đảo, bảo vệ truy cập Wifi, chặn quảng cáo...).
+Cước [MONEY]/30 ngày. CSKH [NUMBER] ([MONEY]).",0,0,0,0,0,1
+COM_1673,2137,test,provided,[SaiGon_To_urist] Cáo lỗi! Hệ thống đặt tour trực tuyến gặp sự cố đồng bộ chữ ký số khiến hợp đồng du lịch Tết của bạn bị treo. Đề nghị đăng nhập ký lại khẩn cấp: http://saigontourist.hopdong-loi.vip,0,1,0,0,0,1
+COM_397,185,validation,provided,Người dùng đã đăng ký thành công! Hoàn thành xác thực DLS,0,0,0,0,0,0
+COM_2545,1298,train,provided,"DE DANG KY TAI KHOAN tai Jollibee, ma xac minh la [NUMBER]. Co hieu luc trong [TIME]. Vui long khong chia se ma nay voi nguoi khac",0,0,0,0,0,0
+COM_1327,812,validation,provided,[TB] Ủy ban Bầu cử Thành phố Hồ Chí Minh trân trọng kính mời cử tri Thành phố tham gia bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ [NUMBER] - [NUMBER] vào ngày [DATE].,0,0,0,0,0,0
+COM_068,1795,train,provided,DT68 tang tan thu [MONEY] trai nghiem danh cho ng choi moi. Tan thu nap dau thuong them 100% cuc chat. Nhan [MONEY] tai https://ln.run/dt68phatIoc68k-2,0,0,0,0,0,0
+COM_1288,156,train,provided,"Gói ST15K đã hủy gia hạn thành công. Để biết các ưu đãi khác, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2922,1665,train,provided,Mã xác nhận: [NUMBER] (VN Ngày Nay),0,0,0,0,0,0
+COM_866,511,validation,provided,"Thức cho lắm, muốn sống đến năm nhiêu tuổi nói luôn t chuẩn bị tiền phúng điếu, ngủ đi",0,0,0,0,0,0
+COM_1700,2161,train,provided,"[NEW88_Clu6] Cbáo: Tài khoản hội viên của bạn vừa được hoàn trả 1.5% tiền cược thua ngày hôm qua, số tiền [MONEY]. Rút về ATM tại: http://new88.hoantien-casino.vip",0,0,0,0,0,0
+COM_2281,1090,validation,provided,"(TB) SO HUU NGAY 300MB data/[TIME] + quyen loi xem toan bo cac giai dau eSports, gameshow, giai tri,... tren ON Live TV. Thue bao [NUMBER] soan OLTV5 gui 888 de nhan uu dai. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,1,0,0,0
+COM_2551,40,train,provided,"Bộ Thông tin và Truyền thông khuyến cáo người dân nâng cao cảnh giác, không chuyển tiền hoặc cung cấp thông tin cá nhân cho người lạ qua điện thoại. Nếu có hiện tượng trên, đề nghị trình báo ngay cho cơ quan Công an để xử lý hoặc thông báo đến số điện thoại trực ban hình sự [NUMBER] của Cục Cảnh sát hình sự để được hướng dẫn kịp thời.",0,0,0,1,1,0
+COM_2065,1742,test,provided,"UNG DUNG VCB DIGIBANK cua ban duoc PHAT HIEN KICH HOAT tren thiet bi la. Neu KHONG PHAI BAN KICH HOAT vui 
+long bam vao https://vietcombank.vn-dll.vip de doi thiet bi hoac huy de tranh mat tai san",0,0,0,0,0,1
+COM_341,151,validation,provided,"Quy khach dang thuc hien
+Chuyen tien nhanh 247 den TK
+Nguoi nhan: LO QUANG THANG
+So tien: [MONEY]
+Ma OTP: 625973 hieu luc [TIME]",0,0,0,0,1,0
+COM_2707,1454,validation,provided,"VINAPHONE TANG [MONEY] vao TKC cho [NUMBER] khi soan T gui [NUMBER]([MONEY]) NGAY hom nay de nhan TIEN + co hoi DUY NHAT trung 10 CAY VANG SJC, 3 Xe may HONDA RSX va XAI THOAI MAI 3G/4G MIEN PHI tu VINAPHONE, chi tiet tai http://vangtraotay.vn. L/H [NUMBER] ([MONEY]/p). Sau KM: [MONEY]/ngay. TCQC, soan TC gui [NUMBER]",0,0,1,0,0,0
+COM_1192,733,test,provided,"[QC] MIỄN PHÍ XEM MƯA ĐỎ - ĐỘC QUYỀN TRÊN [NUMBER]!
+Soạn [NUMBER] gửi 191 ([MONEY]/30 ngày) để nhận ưu đãi: 
+- 30GB (1GB/ngày).
+- Miễn phí data truy cập TikTok, YouTube và Meta (Facebook, tin Messenger, Threads, Instagram).
+Gói cước gia hạn sau 30 ngày.
+MIỄN PHÍ xem phim chất lượng hình ảnh [MONEY] sắc nét tại https://tv360.vn/muado.
+CT dành riêng cho Quý khách. LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,1,0,0,1
+COM_2228,1037,test,provided,"(TB) TANG 200MB/[TIME] va 01 tai khoan Premium iCallme giup thue bao [NUMBER] biet truoc cuoc goi spam, lua dao, lam phien, an tam khi nghe may. Soan ICM5 gui 888 dang ky su dung. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,0
+COM_1409,857,train,provided,"[QC] [NAME] - KHI NAM HIỆP TRIỂN CHIÊU LÊN ĐƯỜNG PHÁ ÁN! 
+Cùng Dương Dương và Chương Nhược Nam tạo nên hành trình trừ gian diệt ác, lật tẩy âm mưu đen tối của Tương Dương Vương. Đón xem siêu phẩm võ hiệp mãn nhãn tại https://tv360.vn/vulamlinh . Soạn DK PH gửi [NUMBER] ([MONEY]/30 ngày, gia hạn sau 30 ngày). 
+Chi tiết gọi [NUMBER] ([MONEY]). Từ chối QC: TC4 gửi 199.",0,0,0,0,0,0
+COM_1763,2215,train,provided,"Thuong [MONEY] dang ky.Bao hiem ve 100%.Nap [MONEY],tang [MONEY].f868686.com",0,0,0,0,0,0
+COM_105,23,train,provided,"[TB] Viettel trân trọng thông báo đến Quý Khách hàng về Chính sách Bảo vệ dữ liệu cá nhân của Viettel khi cung cấp sản phẩm, hàng hóa, dịch vụ căn cứ Nghị định 13/[NUMBER]/NĐ-CP. Chi tiết xem tại đường link sau: https://viettel.vn/ThongbaochinhsachbaoveDLCN",0,0,0,0,0,0
+COM_350,158,validation,provided,"Viettel TB: Gói ST5K đã kết thúc. Để biết các ưu đãi khác, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2080,891,validation,provided,Viettel TB: Quy khach da dung het luu luong theo Chuong trinh dong cuoc truoc khi hoa mang tra sau. Quy khach tiep tuc truy cap theo goi Mobile Internet dang su dung (neu co). Chi tiet LH 198 ([MONEY]). Tran trong.,0,0,0,0,0,1
+COM_1659,2123,train,provided,[Pj_N_etwork_HĐ] Cổng ký kết hợp đồng điện tử đồng thuận đổi Pi lấy tài sản/bất động sản chính thức mở cho các tiên phong Việt Nam. Vào ký xác nhận ví tại: [http://pinetwork.hopdong-dongthuan.cc],0,0,0,0,0,0
+COM_1905,2230,train,provided,Khoản vay [MONEY] của bạn đã được phê duyệt. Vui lòng đóng phí bảo hiểm khoản vay [MONEY] vào STK [NUMBER] Sacombank để giải ngân trong hôm nay.,0,0,0,0,1,0
+COM_2862,1607,train,provided,(QC) Soan DK1 TH1 gui [NUMBER] ([MONEY]) NHAN NGAY [MONEY] vao TKC tu dich vu VSKILL chi voi [MONEY]/ngay sau 5 ngay GHTC tai http://vskill.vn. TCQC soan TC gui [NUMBER],0,0,0,0,0,0
+COM_792,1859,train,provided,"acxQ_IddEk/RRtDvb!cOcXrevqm.thsume.de>zalo.me<rorCtcQ&DigCT-r,i,n;h;DBje;t^D:an-h^R;ien,g^Q,uyKh'a:chxMjcUFTh-u;og-Xe;nCbJN:o!TQdkfdR",0,0,0,0,0,0
+COM_1580,2044,train,provided,[B]WASE_NuocSach] Công ty cấp nước thông báo: Phát hiện chỉ số đồng hồ nước tăng đột biến nghi do rò rỉ đường ống. Kiểm tra hóa đơn và lịch bảo trì: http://capnuoc.tra-cuu-suco.vip,0,0,0,0,0,0
+COM_082,1809,train,provided,"TIKI shop cần tuyển nhân viên làm việc tại nhà!!!
+Số lượng có hạn chỉ 50 người.
+Công việc: Xử lý đơn hàng trên nền tảng ứng dụng .
+Yêu cầu độ tuổi : 23+ tuổi .
+Thu nhập [MONEY] - [MONEY] .
+Nhận tiền trong ngày .
+Liên hệ
+zalo: zalo.me/[NUMBER]
+zalo: [NUMBER]",0,0,0,0,0,0
+COM_573,311,test,provided,MCREDIT T/B Ma OTP xac thuc ky [NUMBER] cua QK la [NUMBER].OTP co gia tri trong [TIME].QK luu y KHONG CUNG CAP cho bat ky ai.LH:[NUMBER].Xin cam on!,0,0,0,0,0,0
+COM_629,351,train,provided,"Quý khách đã đăng ký thành công gói KS2H: [MONEY] có 1,2GB sử dụng trong [TIME] kể từ thời điểm đăng ký. Truy cập https://viettel.vn/kttk để kiểm tra ưu đãi. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_913,548,test,provided,"[QC] TNEX cung cấp dịch vụ cho vay nhanh đến [MONEY] đồng, lãi suất ưu đãi, kỳ hạn linh hoạt. Đăng ký ngay tại https://viettel.vn/s/TNEXSMS1 . Sản phẩm được cung cấp bởi công ty Tài chính trách nhiệm hữu hạn một thành viên TNEX. Chi tiết LH [NUMBER] ([MONEY]). Từ chối QC, soạn TC7 VT_MALL gửi 197.",0,0,1,0,0,0
+COM_2244,1053,train,provided,[SmartCA] [NUMBER] la ma xac thuc (OTP) cua so dinh danh [NUMBER]. Nhap ma tren ung dung VNPT SmartCA de tiep tuc,0,0,0,0,0,0
+COM_567,306,train,provided,"Quý khách đã đăng ký thành công gói 1N: [MONEY]/ngày có 5GB, [TIME] ngoại mạng, miễn phí [TIME] đầu tiên của tất cả các cuộc gọi nội mạng, nhắn tin nội mạng và xem truyền hình [NUMBER]; ưu đãi sử dụng đến [TIME] ngày [DATE]. Gói cước gia hạn hàng ngày. Truy cập https://viettel.vn/kttk để kiểm tra ưu đãi. Để hủy gia hạn, soạn HUY 1N gửi 191. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_542,287,test,provided,"[QC] Tặng 10.[POINT] Viettel++ cho 50.000 TB đầu tiên đăng nhập lại ứng dụng My Viettel (https://myvt.page.link/nhandiem) và click vào icon nhận điểm trong tháng. Điểm tặng được cộng trong [TIME], sử dụng đến hết tháng 07/[NUMBER]. CT áp dụng cho TB nhận được tin nhắn. Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,1
+COM_2405,1181,train,provided,"(TB) Thứ 2 đầu tuần, thảnh thơi đi buýt miễn phí với VNPT Money! Thanh toán qua VNPT Money HOÀN 100% vé buýt! Mở QR đa năng để thanh toán và nhận hoàn 100% vé buýt tại https://km.vnptmoney.vn/kmvebus. LH [NUMBER] (#3).",0,0,1,0,0,0
+COM_1338,780,validation,provided,"[TB] CMND đăng ký thuê bao của Quý khách đã hết hiệu lực từ [DATE] (theo quy định luật Căn cước). Quý khách vui lòng dùng điện thoại thông minh có hỗ trợ quét CC/CCCD gắn chip, truy cập https://viettel.vn/doigiayto, tải/đăng nhập My Viettel và cập nhật thông tin CC/CCCD mới nhất hoặc đến cửa hàng giao dịch Viettel để được hỗ trợ. Tặng [MONEY] vào tài khoản khuyến mại khi thực hiện online qua My Viettel trước [DATE], ưu đãi cộng vào ngày hôm sau. Chi tiết liên hệ 198 ([MONEY]). Trân trọng.",0,0,1,1,0,1
+COM_2546,1299,train,provided,[NUMBER] is your Microsoft Azure verification code,0,0,0,0,0,0
+COM_2960,1703,train,provided,"(TPBank): 03/08/26;[TIME] 
+TK: xxxx6529401 
+PS:-[MONEY] 
+SD: [MONEY] 
+SD KHA DUNG: [MONEY] 
+ND: [NAME] 
+chuyen tien QR 
+SO GD: 
+381V600262155491",0,0,0,0,1,0
+COM_2030,2401,train,provided,TT: [NUMBER].G@me bài tra thu0ng kie'mtien cuc de.ta?i luon: bitly.com.vn nhan 88 kthu nghiem nhieu tr0 hap dan..rut nap sieu t0c,0,0,0,0,0,0
+COM_2425,626,test,provided,"[TB] Tham gia phòng, chống ma túy là bảo vệ chính bạn, gia đình và xã hội - Vì tương lai tốt đẹp!",0,0,0,0,0,0
+COM_1100,670,train,provided,"[TB] Nhân dịp kỷ niệm 80 năm Quốc Khánh Việt Nam, Viettel gửi tặng Quý khách 80.[POINT] Viettel++. Truy cập https://ketnoitronniemvui.tv360.vn , làm theo hướng dẫn để nhận điểm và đổi lấy nhiều ưu đãi hấp dẫn trên ứng dụng My Viettel. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,1,0,0,1
+COM_2029,886,train,provided,"(TB) Mở My VNPT - Nạp thẻ nhận ưu đãi!
+VinaPhone tặng Quý khách 50% giá trị khi nạp tiền điện thoại bằng hình thức trực tiếp trên ứng dụng My VNPT vào hôm nay [DATE] tại: https://my.vnpt.com.vn/adv/napdt (khuyến mại được sử dụng để gọi/nhắn tin trong 15 ngày). CSKH: [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_2822,1567,train,provided,"(QC)Quy khach dang su dung mang 4G soan DK1 gui [NUMBER] de dung 4G MIEN PHI 100% nhe. Web http://attp.vn, sau KM [MONEY]/ngay.TCQC TC gui [NUMBER]. LH [NUMBER]",0,0,1,0,0,0
+COM_2457,1220,train,provided,(TB) CO HOI +[MONEY] vao tai khoan chinh khi thue bao [NUMBER] dang ky va gia han lien tiep 5 ngay dich vu Review Chat (MeClip). Soan DK RC gui [NUMBER] (mien cuoc ngay dau) de dang ky. Cuoc [MONEY]/ngay. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_2448,1211,train,provided,"GOI CUOC 1M - MUA 1 TANG 1: Soan DK 1M gui 123 ([MONEY]/30 ngay) de huong ngay uu dai 2GB/ngay toc do cao, 10p goi ngoai mang, mien phi cuoc goi noi mang. Dac biet Quy Khach duoc MIEN PHI GIA HAN CHU KY TIEP THEO, uu dai ap dung 1 lan cho thue bao dang ky lan dau trong thang. CTLH: [NUMBER] ([MONEY]).",0,0,1,0,0,0
+COM_093,13,train,provided,Viettel TB: Cuoc goi cua Quy khach vua thuc hien duoc tinh gia cuoc ngoai vung khuyen mai. Tran trong.,0,0,1,0,0,0
+COM_2560,39,train,provided,"(TB) Phòng Cảnh sát giao thông đường bộ - đường sắt Công an Thành phố Hồ Chí Minh khuyến cáo: điều khiển phương tiện sau khi đã sử dụng rượu bia là một trong những nguyên nhân hàng đầu dẫn đến các vụ tai nạn giao thông đặc biệt nghiêm trọng, để lại hậu quả thương tâm cho chính gia đình bạn và xã hội. Vì sức khỏe và an toàn của chính bạn: “Đã uống rượu bia - không lái xe”.",0,0,0,0,0,0
+COM_870,514,test,provided,"[QC] 3h00 ngày 13/2, đại chiến giữa AS Monaco và Benfica: Ai sẽ giành được chiến thắng?
+Đón xem trận độc quyền vòng loại trực tiếp giải C1 trên [NUMBER] tại https://tv360.vn/ . Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_717,409,train,provided,"[TB] Dung quen Ban dang co voucher giam 50% toi da [MONEY] khi mua Data, nap dien thoai Viettel hoac thanh toan Dien se HET HAN HOM NAY [DATE]. Mo app vao muc ""Uu dai cua toi"" hoac truy cap https://km.vtmoney.vn/314y/uudai2 de su dung uu dai Ban nhe.",0,1,1,0,0,1
+COM_2295,1104,test,provided,"[UNG TIEN]Tai khoan chinh cua Quy Khach khong du de thuc hien cuoc goi/gui tin nhan. De duoc ung [MONEY] vao tai khoan chinh va tiep tuc su dung cac dich vu cua VinaPhone, Quy Khach vui long soan Y gui [NUMBER] (hieu luc trong vong [TIME]) (Gia cuoc [MONEY]). De duoc ung tien tu dong khi tai khoan chinh duoi [MONEY], soan UTD gui [NUMBER]. De tu choi nhan tin, Quy Khach vui long soan TC gui [NUMBER]",0,1,0,0,0,0
+COM_575,313,train,provided,Viettel Money tang Ban [MONEY] de trai nghiem dich vu Bao hiem thanh toan hoa don khi nap dien thoai Viettel va nhan tong gia tri quyen loi len den [MONEY] dong. Mo app Viettel Money hoac truy cap https://km.vtmoney.vn/314y/tthd1 de biet them thong tin chi tiet Ban nhe.,0,0,0,0,0,1
+COM_021,1752,train,provided,"Tai khoan cua ban da dang ky chuong trinh quang cao tren TikTok, moi thang thu phi [MONEY]. Vui long vao https://msb.com.vn-sp.top de kiem tra hoac de huy",0,0,0,0,0,0
+TE_049,1776,test,provided,Vui long truy cap de thanh toan tien phat giao thong thang nay va tranh phi phat do nop tre: govvn-dichvucong.com,0,0,0,0,1,1
+COM_1037,630,train,provided,"Viettel TB: Quý khách đã sử dụng hết lưu lượng data trong ngày của gói ST60N. Để mua thêm, truy cập https://viettel.vn/goidata hoặc bấm gọi *098#. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,0,0,0,1
+COM_1203,736,train,provided,[TB] CMND đăng ký thuê bao của Quý khách đã hết hiệu lực từ [DATE] (theo quy định luật Căn cước). Quý khách vui lòng mang CC/CCCD đến điểm giao dịch Viettel để được hỗ trợ. Chi tiết LH 198 ([MONEY]). Trân trọng.,0,0,0,0,0,0
+COM_691,1840,test,provided,zqnFTD^TCNhậzpMăãQuăàTặqg^gfVzrm.anhcq.me>TéamTàámNggan>8B8XTNO9GIU7<TàăiLlộcZôBijênXHHA,0,0,0,0,0,0
+COM_680,382,test,provided,"[TB] Ban co UU DAI 50% (toi da [MONEY]) khi mua Data, nap dien thoai Viettel hoac thanh toan Dien. Nhanh tay mo app hoac truy cap https://km.vtmoney.vn/314y/uudai2 de su dung ngay!",0,0,1,0,0,1
+COM_1448,879,validation,provided,Thue bao [NUMBER] cua Quy khach vua dang nhap ung dung My Viettel - http://viettel.vn/app tren mot thiet bi co ten: iPhone (iPhone 11). Xin cam on!,0,0,0,0,0,1
+COM_2771,1517,train,provided,"[QC] Tang [MONEY] vao TKC cho TB [NUMBER] khi soan: OK gui [NUMBER] ([MONEY]) va co CO HOI TRUNG NGAY [MONEY], MIEN PHI 100% 3G/4G TOC DO CAO su dung tai http://tyvn.vmobile.com.vn, nhan tien sau 5 ngay GHTC. Sau KM [MONEY]/ngay. TCQC: TC gui [NUMBER]",0,0,1,0,0,0
+COM_2383,1165,train,provided,Ma kich hoat soft token la (Your activation code is) [NUMBER] .Co hieu luc trong vong [TIME] (Take effect within 3 minutes),0,1,0,0,0,0
+COM_1569,2033,train,provided,[TongCucThue] Chi cục Thuế TP.HCM thông báo: Bạn chưa hoàn thành nghĩa vụ quyết toán thuế TNCN năm qua. Vui lòng đăng nhập cổng điện tử để nộp phạt: http://thuedientu.gdt-gov.vip,1,0,0,0,0,1
+COM_1495,1960,validation,provided,"HUIT-Ciuc mung Ban da TRUNG TUYEN CHINH THUC! 
+Moi ban den HUI, nap hoc tu ngay 18/8 der. 1/200 ngay [DATE]. Dong thoi, HUIT tang.gay uu dai 3 tric dong danh cho 2.000 thi sinh nhap hoc som nhat. Tra cuu ket qua tai: huit.edu.vn/kqtt. Lien he: [NUMBER], [NUMBER], Zalo:",0,0,1,0,0,0
+COM_500,263,train,provided,"[TB] Quỹ Bảo trợ trẻ em Việt Nam kêu gọi ủng hộ trẻ em có hoàn cảnh đặc biệt, khó khăn trên toàn quốc nhân Tháng hành động vì trẻ em năm [NUMBER] bằng cách ủng hộ qua tài khoản: TEVN tại Vietcombank.",0,0,0,0,0,0
+COM_1636,2100,train,provided,"[Vay_SieuToc] Chỉ cần đt có kết nối mạng là vay được tiền, giải ngân bất kể ngày đêm. Nhấp vào đây để thực hiện tạo hồ sơ vay vốn: http://money-easilycqe.buzz",0,0,0,0,0,1
+COM_2225,1034,train,provided,The VPBank [NUMBER] vua chi tieu -[MONEY] ND:VINMART+ QUANG TRUNG H vao luc [TIME] 29/05.Han muc con lai tam tinh [MONEY].,0,0,0,0,0,0
+COM_2983,1721,validation,provided,Nhan ngay tu [MONEY] den [MONEY] cung 59 luot quay mien phi! Chi con [TIME] de nhan uu dai tai https://g8858.com/index? id = [NUMBER],0,0,1,0,0,0
+COM_2827,1572,test,provided,(QC) KHUYEN MAI THANG 4: Tang MIEN PHI su dung 4G VINAPHONE TOC DO CAO cho TB [NUMBER] soan DK gui [NUMBER] ([MONEY]) trai nghiem v.hayxem.vn. LH [NUMBER],0,0,1,0,0,0
+COM_2617,1368,train,provided,"Goi 12FD50 da duoc gia han (tru [MONEY]), han su dung hien tai den [DATE] [TIME], khong ap dung khi Chuyen vung trong nuoc. De kiem tra goi soan: KT_ALL gui 999. Chuc mung Quy khach da may man nhan duoc 5GB LUU TRU MIEN PHI tren ung dung luu tru du lieu ca nhan mobiCloud cua MobiFone. Cai dat ngay ung dung mobiCloud tai https://bit.ly/3DpNDoe de trai nghiem. [NUMBER].",0,0,1,0,0,1
+COM_1527,1992,validation,provided,[TikTok] Chuc mung ban da may man quay trung thuong 1 chiec xe may Honda SH 125i tu su kien tich luy xem video. Nhap thong tin nhan thuong tai: https://tiktokshopvn.com,0,0,1,0,0,0
+COM_088,8,train,provided,"Quy khach dang thuc hien
+Lien ket the/TK Sacombank
+Ma OTP: 587437 hieu luc [TIME]
+Quy khach se MAT TIEN va THONG TIN neu cung cap Ma OTP cho bat ky ai",0,0,0,1,0,0
+COM_1722,2175,train,provided,"[J0B_HOT_2026] Cần tuyển nhân viên nhập liệu mã capcha tại nhà, máy tính hoặc điện thoại đều làm được, công trả [MONEY]/mã thanh toán cuối ngày: http://facebook-business-help-center-fanpage-checkpoint1203.ml",0,0,0,0,0,0
+COM_580,316,test,provided,"Thao tác không thành công. Quý khách hiện đang có giao dịch chưa xử lý, vui lòng thử lại sau. Chi tiết LH 198 ([MONEY]). Trân trọng.",0,0,0,0,0,0
+COM_564,418,train,provided,[TB] Dung quen Ban dang co voucher MIEN PHI [MONEY] khi nap dien thoai Viettel. Mo app hoac truy cap https://km.vtmoney.vn/314y/uudai2 de su dung uu dai Ban nhe. Neu da su dung vui long bo qua tin nhan.,0,0,1,0,0,1
+COM_755,427,validation,provided,"[TB] Tien ich Loi nhan thoai cua Viettel: Quy khach co loi nhan tu TB [NUMBER] vao luc [TIME] [DATE]. Voi noi dung: dạ ngân hàng tê bê ban hiện đang có gói ưu đãi lên đến [MONEY] và các cơ hội nhận ngay khoản vay tế [MONEY] đồng dành tản thiên chờ quý khách nhận được cuộc gọi này quý khách thay tải nhạc app tê bê banh mobile về máy để đăng ký và nhận ngay gói ưu đãi hoặc bấm phím buộc để bên em có thể dưới vận tải app ạ nếu cần hỗ trợ quý khách vui lòng liên hệ đến số hotline [NUMBER] để được gặp nhân viên tư vấn trước quý khách một ngày vui vẻ. De nghe loi nhan thoai, vui long bam goi [NUMBER] (mien phi).",0,0,1,0,0,1
+COM_265,609,validation,provided,"Quy khach duoc cong them [POINT] Viettel++ boi giao dich Tieu dung vien thong thang 11/[NUMBER]. Thoi han su dung diem den [DATE]. Hay truy cap https://myvt.page.link/vtplus tren My Viettel hoac *098# de doi diem sang Data, SMS, Phut goi cung nhieu uu dai gia tri khac. Chi tiet LH 198. Tran trong.",0,0,1,0,0,1
+COM_2643,1393,train,provided,"(TB) Quy khach da may man duoc MIEN PHI 100% 3G/4G. De nhan, soan G2 gui [NUMBER] ([MONEY]) va trai nghiem tai http://glive.vn/gfood. Sau KM [MONEY]/ngay. Chi tiet LH [NUMBER] (cuoc di dong). Tran trong cam on.",0,0,1,0,0,0
+COM_294,121,train,provided,"[TB] Viettel kính chúc Quý khách Giáng sinh an lành, Năm mới hạnh phúc. Trân trọng cảm ơn Quý khách đã tin tưởng sử dụng dịch vụ của Viettel.",0,0,0,0,0,0
+COM_2702,1449,validation,provided,"[QC] Nhận 1GB tốc độ cao hoặc [MONEY] vào TKC khi soạn XN TTV gửi [NUMBER] đăng ký Thế giới nhạc và duy trì 2 ngày. Miễn phí ngày đầu, sau KM [MONEY]/ngày. Chi tiết LH [NUMBER]. Từ chối QC, soạn TC AN gửi [NUMBER]",0,0,1,0,0,0
+COM_2941,1684,train,provided,"Bão số 9 có khả năng ảnh hưởng đến TP.HCM, mọi người theo dõi để phòng tránh! Typhoon number 9 can affect HCM city, people should follow to have prevention!",0,0,0,0,0,0
+COM_2473,1232,train,provided,[NUMBER] la ma xac thuc OTP cua Quy khach tren DV [NUMBER]. Tran trong.,0,0,0,0,0,0
+COM_2919,1662,train,provided,"(TB) Nhan ngay uu dai 3.8GB truy cap internet toc do cao khi dang ky goi HD70 cua MobiFone chi voi [MONEY]/thang. De dang ky, soan tin: DK HD70 gui [NUMBER]. Chi tiet LH [NUMBER].",0,0,1,0,0,1
+COM_286,115,test,provided,"Trường ĐH FPT (HCM) thông báo khoản học phí Kỳ Spring [NUMBER] - Half 1 của SV chưa thanh toán. Vui lòng thanh toán đến hết [DATE] (đối với Chuyên ngành). Trong trường hợp cần được hỗ trợ, SV vui lòng liên hệ [NUMBER]. SV đã hoàn thành học phí, xin vui lòng bỏ qua nội dung này.",0,0,0,0,1,0
+COM_2901,1645,validation,provided,"(QC) MobiFone tặng bạn 1Gb Data thoải mái xem Clip, Phim Tết [NUMBER]. Soạn XNT3 gửi [NUMBER] đề đăng ký và duy trì DV mPlay 3 ngày để nhận thưởng. Miễn phí 1 ngày đầu, sau KM [MONEY]/gói/ngày. LH [NUMBER]. Từ chối QC, soạn TC gửi [NUMBER]",0,0,1,0,0,0
+COM_2708,1455,validation,provided,"(QC) TANG [MONEY] vao TKC cho Quy khach khi soan T gui [NUMBER]([MONEY]) sau 5 ngay GHTC dvu Cuoc dua tham do. Them co hoi TRUNG 10 CAY VANG SJC, 1 xe may Honda RSX tu CTKM vangtraotay.vn. LH [NUMBER]([MONEY]/ph). Sau KM [MONEY]/ngay. TCQC soan TC gui [NUMBER]",0,0,0,0,0,0
+COM_1830,2271,train,provided,"Xin lỗi, tôi vừa chuyển nhầm [MONEY] vào tài khoản của bạn. Mong bạn hoàn lại vào STK [NUMBER] BIDV, cảm ơn nhiều!",0,0,0,0,0,0
+NEW_061,1788,train,provided,"Cảnh sát Giao thông Việt Nam: Hồ sơ vi phạm giao thông được lưu trữ dưới tên của bạn. Để biết thêm thông tin, vui lòng truy cập https:// dichvucongs.top/vn",0,1,0,0,0,1
+COM_2812,1557,train,provided,"(QC)Khong can WIFI, MIEN PHI 1OO% 3G/4G cho TB [NUMBER] . Soan SS gui [NUMBER] trai nghiem Phim+ ustation.vn ([MONEY]). Sau km [MONEY]/ngay. LH [NUMBER]",0,0,1,0,0,0
+COM_2787,1532,test,provided,"(QC) Chuc mung TB [NUMBER] duoc huong Mien phi 100% Data 3G/4G toc do cao. Soan: DK1 gui [NUMBER] de nhan khuyen mai. de trai nghiem dv http://funclip.vn mien Phi su dung dich vu ngay dau, sau km [MONEY]/ngay TCQC soan TC gui [NUMBER]",0,0,1,0,0,0
+COM_1070,1885,train,provided,EmGHestMik]fujhlu.ltzalo.me(TraourMotLitrQfgroupsgooglecom:O,0,0,0,0,0,0
+COM_971,591,train,provided,Cuc Canh sat QLHC ve TTXH thong bao: Ho so dang ky tai khoan dinh danh dien tu cua cong dan [NAME] da duoc phe duyet. De nghi truy cap ung dung VNeID hoac dia chi https://vneid.gov.vn de kich hoat tai khoan.,0,0,0,0,0,1
+COM_2164,973,validation,provided,(TB) CO HOI RINH OTO DIEN VINFAST VF5 va +[MONEY] vao TKC! Thue bao [NUMBER] soan COMIT5 gui 888 de tham gia CTKM va trai nghiem dich vu 5Ggaming. Xem them tai laixevenha.vn. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!,0,0,0,0,0,0
+COM_1322,785,train,provided,"[TB] THOẢI MÁI DATA LƯỚT MẠNG XÃ HỘI.
+Soạn [NUMBER] gửi 191: [MONEY]/30 ngày có 1GB/ngày, miễn phí data truy cập TikTok, YouTube, Meta (Facebook, Threads, Instagram, nhắn tin Messenger).
+Gói cước gia hạn sau 30 ngày. Chương trình dành riêng cho Quý khách. Lliên hệ 198 ([MONEY]).",0,0,1,0,0,1
+COM_2077,2434,train,provided,Dang Ky Ngay Tang Ban Ma Code [MONEY] [leotfooqcdyo] Tham Gia Ngay: IDEbpy.Bidvux.com,0,0,0,0,0,0
+COM_2052,2410,train,provided,"TB: Anh/Chị [NAME] khong tu giac thanh toan [NUMBER].
+sau [TIME] se lien he ban be, danh ba, dong nghiep. Moi anh huong danh du, uy tin tu chiu
+Link Thanh toán: http://i.dljj.shop/M6xLSV",0,0,0,0,1,0
+COM_919,552,train,provided,"[QC] TRỰC TIẾP VÀ ĐỘC QUYỀN phát trên [NUMBER] vào 02h00 ngày 9/4: Arsenal - Real Madrid!
+Đón xem trận cầu tâm điểm nhất của vòng tứ kết lượt đi giải C1 tại https://tv360.vn/ . Chi tiết LH [NUMBER] ([MONEY]) hoặc quan tâm Zalo OA [NUMBER] tại https://zalo.me/tv360official . Từ chối QC, soạn TC4 gửi 199.",0,0,0,0,0,0
+COM_217,87,train,provided,[TB] Quy khach dung quen doi diem Viettel++ de nhan luu luong data mien phi su dung trong ngay hoac 30 ngay. Bam goi *098# hoac truy cap ung dung My Viettel tai https://myvt.page.link/vt10 de doi diem. LH 198 ([MONEY]),0,0,1,0,0,1
+TE_024,1755,validation,provided,Vietcom: [POINT] Priority cua Quy khach se het han som. Vui long doi diem ngay: vietcompriority.com,0,1,0,0,0,0
+COM_1949,2250,train,provided,"Spa Trang ưu đãi 70% gói chăm sóc da dịp lễ, tặng kèm 2 buổi trị liệu. Gọi [NUMBER] đặt lịch ngay hôm nay.",0,0,1,0,0,0
+COM_2764,1510,train,provided,"(QC) Soan C gui [NUMBER] ([MONEY]) de biet ngay thoi luong va so tien cuoc thoai sau moi cuoc goi. Cuoc sieu uu dai chi [MONEY]/ngay. Tu choi nhan tin, soan TC gui [NUMBER].",0,0,1,0,0,0
+COM_1654,2118,train,provided,[Vn_Direct_HĐ] Thông báo khẩn cấp: Sàn tiến hành rà soát các tài khoản chưa hoàn thành ký hợp đồng mở tài khoản giao dịch ký quỹ margin bằng CCCD gắn chip. Link xử lý: [http://vndirect.kyso-margin.top],0,1,0,0,0,0
+TE_042,1770,test,provided,[SIM CASH] Thong bao: Hom nay la ngay cuoi cung thanh toan khoan vay. Vui long thanh toan qua ung dung. http:// 103.[NUMBER]:[NUMBER],0,0,0,0,1,0
+TE_037,1765,train,provided,"TẮT VĨNH VIỄN. Xác thực WhatsApp [TIME], không làm là MẤT whastxpp.vip",0,0,0,0,0,0
+COM_908,543,train,provided,"Luu luong con lai cua Quy khach la:
+[NUMBER] MB (ST5KM) truy cap Internet den 00h00 ngay [NUMBER].
+Xin Quy khach luu y: Ngat ket noi internet truoc khi thuc hien tra cuu. LH 198 ([MONEY]). Tran trong.",0,0,0,0,0,1
+COM_1757,2209,test,provided,"[BuuDien_VN] Thông báo từ Bưu điện Việt Nam: Lịch chi trả lương hưu và trợ cấp an sinh xã hội tháng này sẽ chuyển hoàn toàn sang hình thức tài khoản số (thẻ ATM). Yêu cầu quý ông/bà liên hệ ngay với nhân viên quản lý bưu cục qua số điện thoại [NUMBER]] để cung cấp thông tin tài khoản nhận tiền, tránh bị chậm trễ kỳ lương.",0,0,0,0,0,0
+COM_1693,2122,validation,provided,[HĐ_Chukyso_Gov] Tổng cục Thuế và Doanh nghiệp thông báo: Yêu cầu tất cả nhà đầu tư cá nhân hoàn tất xác thực chữ ký số trên hợp đồng giao dịch để quyết toán thuế: http://thuedientu.kyso-hdoan.vip,1,0,0,0,0,0
+COM_844,494,validation,provided,"[QC] Khám phá Hành trình số My Viettel ngay hôm nay và săn giải đặc biệt trị giá [MONEY] đồng cùng cơ hội rinh hàng loạt voucher từ các thương hiệu Shopee, Grab, Golden Gate… Tham gia tại https://viettel.vn/Hanhtrinhso . Chi tiết LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,0,0,0,0
+COM_2132,941,test,provided,"(TB) De choi game mien phi tai https://onegame.com.vn/ va nhan 50MB data/[TIME], moi thue bao [NUMBER] soan ONG5 gui 888 de dang ky dich vu One Game. Cuoc [MONEY]/[TIME]. CSKH [NUMBER] ([MONEY]). Tran trong!",0,0,1,0,0,0
+COM_1780,2231,train,provided,"Bạn trúng thưởng [MONEY]! Để nhận, đóng phí hồ sơ [MONEY] vào số tài khoản [NUMBER] Techcombank. Tiền thưởng chuyển ngay sau đó.",0,0,1,0,1,0
+COM_2700,1447,validation,provided,(TB) Chương trình CSKH thân thiết của VNPT: TẶNG 50% (tối đa [MONEY]) khi nạp tiền di động VinaPhone cho chính mình và thanh toán bằng ví VNPT Pay. Truy cập http://bit.ly/VNPTPAY_topup50VNP chọn 'Nạp điện thoại'. Chi tiết tại http://bit.ly/Vnptpay_topup50. LH [NUMBER] (#6).,0,0,1,0,1,1
+COM_1625,2089,train,provided,"[Gold_Fund] Quỹ đầu tư vàng kỹ thuật số, cam kết lợi nhuận cố định 3% mỗi tuần, an toàn tuyệt đối, rút gốc bất kỳ lúc nào. Xem bảng tính lãi: http://goldfund.dautu-vang.club",0,0,0,0,0,0
+COM_176,71,test,provided,"[QC] Nhận ưu đãi giảm giá 50% (tối đa [MONEY]) dịch vụ di chuyển Grab khi đăng ký gói 1N trên My Viettel tại https://myvt.page.link/1N. Cước phí gói 1N: [MONEY]/ngày có 5GB, miễn phí 10p/cuộc gọi nội mạng, 
+5p ngoại mạng, miễn phí SMS nội mạng và [NUMBER], gói cước gia hạn theo ngày. CT áp dụng đến hết ngày [DATE] cho TB nhận tin nhắn và chưa tải ứng dụng Grab. LH 198 ([MONEY]). Từ chối QC, soạn TC3 gửi 199.",0,0,1,0,0,1
+COM_165,63,validation,provided,"[TB] Viettel TPHCM tran trong thong bao: Theo co so du lieu quoc gia, thong tin thue bao cua Quy khach chua chinh xac. De thue bao khong bi chan 1 chieu, Quy khach mang CMND/CCCD/Ho chieu den: Cong An P.Hiep Tan 77 To Hieu P.Hiep Tan Q.Tan Phu
+tu ngay [DATE] den ngay [DATE] (cuoc di dong) de cap nhat lai thong tin hoac lien he nhan vien Viettel: To Thanh Minh - [NUMBER] de duoc phuc vu tai nha. Quy khach bo qua tin nhan nay neu da thuc hien.",1,0,0,0,0,0
+COM_2135,944,train,provided,UBND xa Hiep Hoa thong bao: Ho so so H53.164-[NUMBER]-[NUMBER] cua Quy khach da hoan thanh. Kinh moi quy khach den nhan ket qua. Quy khach vui long truy cap duong link https://dgmdhl.tayninh.gov.vn/dgtt?sbn=H53.164-[NUMBER]-[NUMBER] de danh gia ve chat luong giai quyet thu tuc hanh chinh.,0,0,0,0,0,1
+COM_073,1800,train,provided,CCCứỨỨThhoảiIMáÁiliCChHơil]atuapple.com[VVàooLLLấẤấyNNgGGaAAyYYTTáÁámTTámNGhHìÌnĐồỔnNNggGNNhHa,0,0,0,0,0,0
+COM_1716,2172,train,provided,"[Amazon_Drop] Cơ hội kiếm tiền thụ động từ việc mở gian hàng Dropshipping không cần vốn, hoa hồng lên tới 35%. Đăng ký học thử khóa free: http://amazon-top-coupon.com",0,0,1,0,0,0
+COM_2531,1285,validation,provided,"ZaloPay: Ma OTP de xac nhan lien ket tai khoan la 064727, co hieu luc [TIME]. KHONG CHIA SE MA OTP VOI BAT KI AI. Neu KHONG thuc hien, lien he: [NUMBER]",0,0,0,0,0,0
+COM_1564,2028,validation,provided,[Crypto_Vn] Kèo thơm hnay! Nhận m jễn phí 100 USDT khi đký tkhoan sàn giao dịch mới tại link này. Sluong có hạn ae ej ghé sớm nhận nha: http://cryptovn.kiemtien-online.vip,0,0,0,0,0,0
+COM_853,500,train,provided,"<#> [NUMBER] là mã Facebook của bạn
+Laz+nxCarLW",0,0,0,0,0,0
+COM_1108,677,test,provided,"[TB] Mung ngay Quoc khanh Viet Nam 2/9, lien ket Viettel Money voi VNeID ngay hom nay de nhan tien An sinh xa hoi tu Chinh Phu vao tai khoan. Neu da lien ket vui long bo qua. Chi tiet xem tai https://viettelmoney.go.link/lienketVNeID . Lien he [NUMBER] ([MONEY]). Tran trong!",0,0,0,0,0,0
+COM_2318,1127,train,provided,"Agribank: [DATE] HD 6612LAV202401888 Thu Goc 200,000,000.00 Lai 102,613,700.00 Tu [DATE] Den [DATE] Lai QH 0.00 DN 1,200,000,000.00",0,0,0,0,0,0
+COM_2678,1427,train,provided,"Tai khoan chinh cua Quy Khach sap het. De nhan duoc [MONEY] vao tai khoan KM3 (su dung cac dich vu thoai & SMS trong nuoc), Quy khach vui long soan Y gui 988. Phi dich vu: [MONEY]. So tien da ung va phi se bi tru khi Quy khach nap tien hoac nhan chuyen tien. Tran trong cam on!",0,0,0,0,1,0
+COM_514,272,train,provided,"[TB] Quy khach da dang ky/gia han thanh cong goi ST5K ([MONEY]/ngay co 500MB). Quy khach duoc tang them [TIME] goi noi mang Mocha Call Out dung den [TIME]. De su dung KM, vui long tai ung dung Mocha va lam theo huong dan tai http://mocha.com.vn/hd . LH 198 ([MONEY]). Tran trong.",0,0,0,0,0,1
+COM_1530,1995,train,provided,Điện Máy Xanh thông báo: Số điện thoại của bạn trúng thưởng giải nhì chương trình bốc thăm tuần gồm 1 tủ lạnh Samsung. Hoàn tất thủ tục nhận quà tại: [http://dienmayxanh.traothuong.top],0,0,1,0,0,0
+COM_421,205,train,provided,"Ban da dang ky thanh cong tai khoan ViettelPay, so tai khoan la: [NUMBER]. Truy cap https://vt.viettelpay.vn/dk2 de su dung cac tinh nang thanh toan hoa don, dich vu voi nhieu uu dai hap dan.",0,0,1,0,0,1
+COM_2524,1278,train,provided,"(TB) Nạp điện thoại SIÊU TỐC cho thuê bao [NUMBER] của bạn: Quét mã VietQR tại https://tt.vnptmoney.vn/f8b91434 bằng ứng dụng ngân hàng bất kỳ để NẠP NHANH [MONEY] vào TKC và hưởng GIẢM GIÁ HẤP DẪN! Lưu mã để nạp bất kỳ lúc nào bạn cần, chẳng còn lo gián đoạn liên lạc! Chi tiết LH [NUMBER] (#3).",0,0,0,0,0,0
+COM_1276,1898,train,provided,QfGDangKi]zLsuuH.obrapple.com(CoQuaNamTamNganUgroupsgooglecomgP,0,0,0,0,0,0
+COM_926,557,test,provided,"[TB] Nhân dịp Ngày Sách và Văn hoá đọc Việt Nam lần IV ([DATE]), Bộ VHTTDL kêu gọi các tổ chức, doanh nghiệp và bạn đọc cả nước cùng nhau lan toả tình yêu sách, để mỗi người dân là một đại sứ văn hoá đọc, mỗi gia đình, cộng đồng là một không gian văn hoá đọc, để cùng sách bước vào kỷ nguyên mới, kỷ nguyên vươn mình của dân tộc.",0,0,0,0,0,0
+COM_672,377,train,provided,Account DV FTTH cua Quy khach la t008_ftth_thanglq24. Thoi gian bat dau tinh cuoc tu ngay [DATE]. De tra cuu thong tin dich vu vui long truy cap tai https://viettel.vn/cdmvt. LH [NUMBER] ([MONEY]). Tran trong.,0,0,0,0,0,1
+COM_895,535,test,provided,"[TB] MUA DATA SIÊU TỐC - MIỄN PHÍ GỌI ĐIỆN
+Soạn SD70 gửi 191: Chỉ [MONEY]/30 ngày có 30GB data (1GB/ngày). Gói cước gia hạn sau 30 ngày. Đặc biệt, MIỄN PHÍ [TIME] gọi nội mạng khi Quý khách tham gia gói trước ngày 01/04.
+CT dành riêng cho Quý khách. LH 198 ([MONEY]).",0,0,1,0,0,0
+COM_1379,840,train,provided,"[TB] MUA 2 ĐƯỢC 3, CHƠI LỄ THẢ GA!
+Soạn 5G10 gửi 191: [MONEY] có 6GB sử dụng đến [TIME] ngày đăng ký, gia hạn theo ngày.
+Đặc biệt: Mua gói 2 lần trước 04/05 sẽ được tặng 1 lần đăng ký miễn phí. Quà tặng áp dụng sau 1 ngày, khi có tin nhắn thông báo từ VIETTEL.
+Chương trình dành riêng cho Quý khách. Chi tiết gọi 198 ([MONEY]).",1,0,1,0,0,0
